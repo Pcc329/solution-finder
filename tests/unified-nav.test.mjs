@@ -73,6 +73,7 @@ function environment(replies, { nav = true, deferred = false } = {}) {
     querySelector(selector) { return this.querySelectorAll(selector)[0] ?? null; }
     setAttribute(name, value) { this.attributes[name] = String(value); }
     getAttribute(name) { return this.attributes[name] ?? null; }
+    removeAttribute(name) { delete this.attributes[name]; }
     focus() { document.activeElement = this; }
     click() { return this.fire('click'); }
     addEventListener(name, callback) {
@@ -281,7 +282,7 @@ for (const method of ['user', 'shared']) test('navigation logout ' + method + ' 
   assert.deepEqual(plain(env.calls[1]), { url: '/api/logout', method: 'POST', credentials: 'same-origin' });
   assert.equal(env.reloaded, 0);
   resolve(reply(204)); await action;
-  assert.equal(env.reloaded, 1); assert.equal(button.disabled, false);
+  assert.equal(env.reloaded, 1); assert.equal(button.disabled, true);
 });
 
 for (const [label, response] of [['500', reply(500)], ['network', new Error('synthetic network')]]) {

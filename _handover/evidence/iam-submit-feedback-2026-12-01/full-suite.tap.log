@@ -1,0 +1,4901 @@
+TAP version 13
+# (node:21256) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/api/ask.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: ask: success preserves response and safe single-write behavior
+ok 1 - ask: success preserves response and safe single-write behavior
+  ---
+  duration_ms: 7.6471
+  type: 'test'
+  ...
+# Subtest: ask: 400 preserves response and safe single-write behavior
+ok 2 - ask: 400 preserves response and safe single-write behavior
+  ---
+  duration_ms: 4.8208
+  type: 'test'
+  ...
+# Subtest: ask: 500 preserves response and safe single-write behavior
+ok 3 - ask: 500 preserves response and safe single-write behavior
+  ---
+  duration_ms: 1.3174
+  type: 'test'
+  ...
+# Subtest: ask: 429 preserves response and safe single-write behavior
+ok 4 - ask: 429 preserves response and safe single-write behavior
+  ---
+  duration_ms: 1.4922
+  type: 'test'
+  ...
+# Subtest: ask: network-error preserves response and safe single-write behavior
+ok 5 - ask: network-error preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.9671
+  type: 'test'
+  ...
+# Subtest: ask: invalid-json preserves response and safe single-write behavior
+ok 6 - ask: invalid-json preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.7812
+  type: 'test'
+  ...
+# Subtest: ask: unsafe-code preserves response and safe single-write behavior
+ok 7 - ask: unsafe-code preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.7895
+  type: 'test'
+  ...
+# Subtest: ask: missing-url preserves response and safe single-write behavior
+ok 8 - ask: missing-url preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.6874
+  type: 'test'
+  ...
+# Subtest: ask: missing-key preserves response and safe single-write behavior
+ok 9 - ask: missing-key preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.7982
+  type: 'test'
+  ...
+# Subtest: ask: requireAuth still blocks unauthenticated requests
+ok 10 - ask: requireAuth still blocks unauthenticated requests
+  ---
+  duration_ms: 0.5914
+  type: 'test'
+  ...
+# Subtest: claude: success preserves response and safe single-write behavior
+ok 11 - claude: success preserves response and safe single-write behavior
+  ---
+  duration_ms: 1.3884
+  type: 'test'
+  ...
+# Subtest: claude: 400 preserves response and safe single-write behavior
+ok 12 - claude: 400 preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.7209
+  type: 'test'
+  ...
+# Subtest: claude: 500 preserves response and safe single-write behavior
+ok 13 - claude: 500 preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.723
+  type: 'test'
+  ...
+# Subtest: claude: 429 preserves response and safe single-write behavior
+ok 14 - claude: 429 preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.6439
+  type: 'test'
+  ...
+# Subtest: claude: network-error preserves response and safe single-write behavior
+ok 15 - claude: network-error preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.7112
+  type: 'test'
+  ...
+# Subtest: claude: invalid-json preserves response and safe single-write behavior
+ok 16 - claude: invalid-json preserves response and safe single-write behavior
+  ---
+  duration_ms: 1.0029
+  type: 'test'
+  ...
+# Subtest: claude: unsafe-code preserves response and safe single-write behavior
+ok 17 - claude: unsafe-code preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.6834
+  type: 'test'
+  ...
+# Subtest: claude: missing-url preserves response and safe single-write behavior
+ok 18 - claude: missing-url preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.5882
+  type: 'test'
+  ...
+# Subtest: claude: missing-key preserves response and safe single-write behavior
+ok 19 - claude: missing-key preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.6962
+  type: 'test'
+  ...
+# Subtest: claude: requireAuth still blocks unauthenticated requests
+ok 20 - claude: requireAuth still blocks unauthenticated requests
+  ---
+  duration_ms: 0.3122
+  type: 'test'
+  ...
+# Subtest: feedback: success preserves response and safe single-write behavior
+ok 21 - feedback: success preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.8799
+  type: 'test'
+  ...
+# Subtest: feedback: 400 preserves response and safe single-write behavior
+ok 22 - feedback: 400 preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.6271
+  type: 'test'
+  ...
+# Subtest: feedback: 500 preserves response and safe single-write behavior
+ok 23 - feedback: 500 preserves response and safe single-write behavior
+  ---
+  duration_ms: 1.7119
+  type: 'test'
+  ...
+# Subtest: feedback: 429 preserves response and safe single-write behavior
+ok 24 - feedback: 429 preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.5263
+  type: 'test'
+  ...
+# Subtest: feedback: network-error preserves response and safe single-write behavior
+ok 25 - feedback: network-error preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.4903
+  type: 'test'
+  ...
+# Subtest: feedback: invalid-json preserves response and safe single-write behavior
+ok 26 - feedback: invalid-json preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.4874
+  type: 'test'
+  ...
+# Subtest: feedback: unsafe-code preserves response and safe single-write behavior
+ok 27 - feedback: unsafe-code preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.4546
+  type: 'test'
+  ...
+# Subtest: feedback: missing-url preserves response and safe single-write behavior
+ok 28 - feedback: missing-url preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.3774
+  type: 'test'
+  ...
+# Subtest: feedback: missing-key preserves response and safe single-write behavior
+ok 29 - feedback: missing-key preserves response and safe single-write behavior
+  ---
+  duration_ms: 0.3428
+  type: 'test'
+  ...
+# Subtest: feedback: requireAuth still blocks unauthenticated requests
+ok 30 - feedback: requireAuth still blocks unauthenticated requests
+  ---
+  duration_ms: 0.2913
+  type: 'test'
+  ...
+# Subtest: feedback: validated optional fields including zero remain intact
+ok 31 - feedback: validated optional fields including zero remain intact
+  ---
+  duration_ms: 0.492
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"name":""} before writing
+ok 32 - feedback: rejects {"name":""} before writing
+  ---
+  duration_ms: 0.4931
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"name":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"} before writing
+ok 33 - feedback: rejects {"name":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"} before writing
+  ---
+  duration_ms: 0.39
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"department":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"} before writing
+ok 34 - feedback: rejects {"department":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"} before writing
+  ---
+  duration_ms: 0.4265
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"milestone":""} before writing
+ok 35 - feedback: rejects {"milestone":""} before writing
+  ---
+  duration_ms: 0.3295
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"milestone":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"} before writing
+ok 36 - feedback: rejects {"milestone":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"} before writing
+  ---
+  duration_ms: 0.4107
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"milestone":"not-allowed"} before writing
+ok 37 - feedback: rejects {"milestone":"not-allowed"} before writing
+  ---
+  duration_ms: 0.3049
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"detail":""} before writing
+ok 38 - feedback: rejects {"detail":""} before writing
+  ---
+  duration_ms: 0.3048
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"detail":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx before writing
+ok 39 - feedback: rejects {"detail":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx before writing
+  ---
+  duration_ms: 0.359
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"score":0} before writing
+ok 40 - feedback: rejects {"score":0} before writing
+  ---
+  duration_ms: 0.4006
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"score":6} before writing
+ok 41 - feedback: rejects {"score":6} before writing
+  ---
+  duration_ms: 0.7875
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"score":1.5} before writing
+ok 42 - feedback: rejects {"score":1.5} before writing
+  ---
+  duration_ms: 0.4086
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"relevant_count":-1} before writing
+ok 43 - feedback: rejects {"relevant_count":-1} before writing
+  ---
+  duration_ms: 0.3463
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"relevant_count":6} before writing
+ok 44 - feedback: rejects {"relevant_count":6} before writing
+  ---
+  duration_ms: 0.4103
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"path_choice":"not-allowed"} before writing
+ok 45 - feedback: rejects {"path_choice":"not-allowed"} before writing
+  ---
+  duration_ms: 0.3582
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"path_choice":"xxxxxxxxxxxxxxxxxxxxx"} before writing
+ok 46 - feedback: rejects {"path_choice":"xxxxxxxxxxxxxxxxxxxxx"} before writing
+  ---
+  duration_ms: 0.3472
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"would_cite":"not-allowed"} before writing
+ok 47 - feedback: rejects {"would_cite":"not-allowed"} before writing
+  ---
+  duration_ms: 0.3111
+  type: 'test'
+  ...
+# Subtest: feedback: rejects {"would_cite":"xxxxxxxxxxx"} before writing
+ok 48 - feedback: rejects {"would_cite":"xxxxxxxxxxx"} before writing
+  ---
+  duration_ms: 0.3935
+  type: 'test'
+  ...
+# Subtest: feedback: malformed JSON still returns 400
+ok 49 - feedback: malformed JSON still returns 400
+  ---
+  duration_ms: 0.4854
+  type: 'test'
+  ...
+# Subtest: feedback: same-IP fourth request is rate limited; another IP is allowed
+ok 50 - feedback: same-IP fourth request is rate limited; another IP is allowed
+  ---
+  duration_ms: 1.5345
+  type: 'test'
+  ...
+# Subtest: ask: OPTIONS stays available without auth
+ok 51 - ask: OPTIONS stays available without auth
+  ---
+  duration_ms: 0.3862
+  type: 'test'
+  ...
+# Subtest: claude: OPTIONS stays available without auth
+ok 52 - claude: OPTIONS stays available without auth
+  ---
+  duration_ms: 0.2553
+  type: 'test'
+  ...
+# Subtest: ask: absent search query remains an empty string in storage
+ok 53 - ask: absent search query remains an empty string in storage
+  ---
+  duration_ms: 0.9287
+  type: 'test'
+  ...
+# Subtest: migration is byte-for-byte identical to the supplied SQL
+ok 54 - migration is byte-for-byte identical to the supplied SQL
+  ---
+  duration_ms: 1.1386
+  type: 'test'
+  ...
+# (node:1760) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/_lib/company-search.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 1. tax ID exact match returns whitelisted company, all solutions and summary
+ok 55 - 1. tax ID exact match returns whitelisted company, all solutions and summary
+  ---
+  duration_ms: 78.6786
+  type: 'test'
+  ...
+# Subtest: 2. statuses use prefixes, preserve labels and normalize nullable numeric values
+ok 56 - 2. statuses use prefixes, preserve labels and normalize nullable numeric values
+  ---
+  duration_ms: 2.793
+  type: 'test'
+  ...
+# Subtest: 3. full-width digits, letters and spaces normalize; separated tax IDs match
+ok 57 - 3. full-width digits, letters and spaces normalize; separated tax IDs match
+  ---
+  duration_ms: 4.0439
+  type: 'test'
+  ...
+# Subtest: 4. seven- or nine-digit numeric input is rejected before reads and writes
+ok 58 - 4. seven- or nine-digit numeric input is rejected before reads and writes
+  ---
+  duration_ms: 1.224
+  type: 'test'
+  ...
+# Subtest: 5. a single equal name core is exact with or without suffix; optional reads fail independently
+ok 59 - 5. a single equal name core is exact with or without suffix; optional reads fail independently
+  ---
+  duration_ms: 14.9847
+  type: 'test'
+  ...
+# Subtest: 6. partial matches return at most ten ordered candidates and count with one batched solutions query
+ok 60 - 6. partial matches return at most ten ordered candidates and count with one batched solutions query
+  ---
+  duration_ms: 2.6199
+  type: 'test'
+  ...
+# Subtest: 7. no match returns zero results and at most five prefix hints; tax ID misses never query hints
+ok 61 - 7. no match returns zero results and at most five prefix hints; tax ID misses never query hints
+  ---
+  duration_ms: 4.4787
+  type: 'test'
+  ...
+# Subtest: 8. user-supplied PostgREST metacharacters are removed from name and prefix filters
+ok 62 - 8. user-supplied PostgREST metacharacters are removed from name and prefix filters
+  ---
+  duration_ms: 2.6025
+  type: 'test'
+  ...
+# Subtest: 9. invalid lengths and short cores return exact validation messages without storage
+ok 63 - 9. invalid lengths and short cores return exact validation messages without storage
+  ---
+  duration_ms: 3.7877
+  type: 'test'
+  ...
+# Subtest: 10. every response path omits contact-related fields and never reads contacts
+ok 64 - 10. every response path omits contact-related fields and never reads contacts
+  ---
+  duration_ms: 4.5555
+  type: 'test'
+  ...
+# Subtest: 11. each 200 awaits one complete search log; storage errors preserve payload and non-200 never writes
+ok 65 - 11. each 200 awaits one complete search log; storage errors preserve payload and non-200 never writes
+  ---
+  duration_ms: 12.8204
+  type: 'test'
+  ...
+# Subtest: 12. every business read uses anon credentials; v2 role lookup alone uses service role
+ok 66 - 12. every business read uses anon credentials; v2 role lookup alone uses service role
+  ---
+  duration_ms: 6.7446
+  type: 'test'
+  ...
+# Subtest: 13. the sixty-first request is limited before auth; methods precede limiting and expired windows reset
+ok 67 - 13. the sixty-first request is limited before auth; methods precede limiting and expired windows reset
+  ---
+  duration_ms: 12.2944
+  type: 'test'
+  ...
+# Subtest: 14. companies without search action preserves main graph response and reads with private cache policy
+ok 68 - 14. companies without search action preserves main graph response and reads with private cache policy
+  ---
+  duration_ms: 164.2155
+  type: 'test'
+  ...
+# Subtest: 15. companies search action dispatches q before graph headers and performs one search log write
+ok 69 - 15. companies search action dispatches q before graph headers and performs one search log write
+  ---
+  duration_ms: 2.5773
+  type: 'test'
+  ...
+# Subtest: two mixed sources: normal count outranks total count; rows sort by status then missing name, stably
+ok 70 - two mixed sources: normal count outranks total count; rows sort by status then missing name, stably
+  ---
+  duration_ms: 5.8754
+  type: 'test'
+  ...
+# Subtest: equal normal counts use suspected count descending, ignoring delisted counts
+ok 71 - equal normal counts use suspected count descending, ignoring delisted counts
+  ---
+  duration_ms: 2.0605
+  type: 'test'
+  ...
+# Subtest: equal normal and suspected counts keep first-seen source order, not alphabetical order
+ok 72 - equal normal and suspected counts keep first-seen source order, not alphabetical order
+  ---
+  duration_ms: 1.7071
+  type: 'test'
+  ...
+# Subtest: suspected-only and delisted-only sources follow sources with normal solutions
+ok 73 - suspected-only and delisted-only sources follow sources with normal solutions
+  ---
+  duration_ms: 1.6828
+  type: 'test'
+  ...
+# Subtest: sorting preserves statistics and filtered group counts when delisted rows are toggled
+ok 74 - sorting preserves statistics and filtered group counts when delisted rows are toggled
+  ---
+  duration_ms: 4.2544
+  type: 'test'
+  ...
+# (node:27652) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/api/company-detail.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 1. success awaits one contact log plus one usage log with complete typed fields from filtered contacts
+ok 75 - 1. success awaits one contact log plus one usage log with complete typed fields from filtered contacts
+  ---
+  duration_ms: 15.817
+  type: 'test'
+  ...
+# Subtest: 2. POST body and logs never contain raw IP, session, email or mobile
+ok 76 - 2. POST body and logs never contain raw IP, session, email or mobile
+  ---
+  duration_ms: 2.4509
+  type: 'test'
+  ...
+# Subtest: 3. HMAC uses the first forwarded IP or socket fallback and changes with salt
+ok 77 - 3. HMAC uses the first forwarded IP or socket fallback and changes with salt
+  ---
+  duration_ms: 4.6932
+  type: 'test'
+  ...
+# Subtest: 4. missing or empty salt writes null hashes, emits one safe error and preserves 200 payload
+ok 78 - 4. missing or empty salt writes null hashes, emits one safe error and preserves 200 payload
+  ---
+  duration_ms: 3.6209
+  type: 'test'
+  ...
+# Subtest: 5. POST 500, missing table or network failure preserves the entire baseline response
+ok 79 - 5. POST 500, missing table or network failure preserves the entire baseline response
+  ---
+  duration_ms: 7.8534
+  type: 'test'
+  ...
+# Subtest: 6. non-200 responses never POST; the thirty-first request retains the existing rate limit
+ok 80 - 6. non-200 responses never POST; the thirty-first request retains the existing rate limit
+  ---
+  duration_ms: 14.2667
+  type: 'test'
+  ...
+# Subtest: 7. API-key authentication has no session hash; a valid session takes precedence when both exist
+ok 81 - 7. API-key authentication has no session hash; a valid session takes precedence when both exist
+  ---
+  duration_ms: 2.2769
+  type: 'test'
+  ...
+# Subtest: 8. explicitly enabled shared v1 session remains compatible with contact and usage logging
+ok 82 - 8. explicitly enabled shared v1 session remains compatible with contact and usage logging
+  ---
+  duration_ms: 4.9973
+  type: 'test'
+  ...
+# Subtest: requires ten normal matching rows and maps example regions to search regions
+ok 83 - requires ten normal matching rows and maps example regions to search regions
+  ---
+  duration_ms: 3.9363
+  type: 'test'
+  ...
+# Subtest: counts normal solutions across all regions for 全台灣
+ok 84 - counts normal solutions across all regions for 全台灣
+  ---
+  duration_ms: 0.3788
+  type: 'test'
+  ...
+# Subtest: excludes suspected, delisted, and missing statuses from the threshold
+ok 85 - excludes suspected, delisted, and missing statuses from the threshold
+  ---
+  duration_ms: 0.235
+  type: 'test'
+  ...
+# Subtest: selects at most three examples and never repeats a category
+ok 86 - selects at most three examples and never repeats a category
+  ---
+  duration_ms: 0.2771
+  type: 'test'
+  ...
+# Subtest: homepage conversation never advertises a company scale
+ok 87 - homepage conversation never advertises a company scale
+  ---
+  duration_ms: 6.5616
+  type: 'test'
+  ...
+# Subtest: homepage conversation uses the actual filter region in its question and search parameters
+ok 88 - homepage conversation uses the actual filter region in its question and search parameters
+  ---
+  duration_ms: 9.6126
+  type: 'test'
+  ...
+# Subtest: eligible chip candidates deduplicate the same filter region and category
+ok 89 - eligible chip candidates deduplicate the same filter region and category
+  ---
+  duration_ms: 0.3226
+  type: 'test'
+  ...
+# Subtest: statusLabel fallback: null
+ok 90 - statusLabel fallback: null
+  ---
+  duration_ms: 2.7232
+  type: 'test'
+  ...
+# Subtest: statusLabel fallback: undefined
+ok 91 - statusLabel fallback: undefined
+  ---
+  duration_ms: 0.2218
+  type: 'test'
+  ...
+# Subtest: statusLabel fallback: ""
+ok 92 - statusLabel fallback: ""
+  ---
+  duration_ms: 0.1603
+  type: 'test'
+  ...
+# Subtest: statusLabel fallback: "疑似已下架"
+ok 93 - statusLabel fallback: "疑似已下架"
+  ---
+  duration_ms: 0.1409
+  type: 'test'
+  ...
+# Subtest: statusLabel fallback: "其他狀態"
+ok 94 - statusLabel fallback: "其他狀態"
+  ---
+  duration_ms: 0.1416
+  type: 'test'
+  ...
+# Subtest: statusLabel Phase A: 疑似已下架_平台停止服務未逐筆驗證
+ok 95 - statusLabel Phase A: 疑似已下架_平台停止服務未逐筆驗證
+  ---
+  duration_ms: 0.2489
+  type: 'test'
+  ...
+# Subtest: statusLabel Phase A: 疑似已下架_雲市集工業館平台方案未持續上架未逐筆驗證
+ok 96 - statusLabel Phase A: 疑似已下架_雲市集工業館平台方案未持續上架未逐筆驗證
+  ---
+  duration_ms: 0.1406
+  type: 'test'
+  ...
+# Subtest: statusLabel Phase A: 已下架_平台停止服務
+ok 97 - statusLabel Phase A: 已下架_平台停止服務
+  ---
+  duration_ms: 0.1074
+  type: 'test'
+  ...
+# Subtest: statusLabel Phase A: 已下架_資料異常
+ok 98 - statusLabel Phase A: 已下架_資料異常
+  ---
+  duration_ms: 0.1259
+  type: 'test'
+  ...
+# Subtest: statusLabel Phase A: 疑似待查
+ok 99 - statusLabel Phase A: 疑似待查
+  ---
+  duration_ms: 0.2034
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 正常
+ok 100 - statusLabel recorded value: 正常
+  ---
+  duration_ms: 0.1873
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 疑似已下架_平台停止服務未逐筆驗證
+ok 101 - statusLabel recorded value: 疑似已下架_平台停止服務未逐筆驗證
+  ---
+  duration_ms: 0.1232
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 疑似已下架_雲市集工業館平台方案未持續上架未逐筆驗證
+ok 102 - statusLabel recorded value: 疑似已下架_雲市集工業館平台方案未持續上架未逐筆驗證
+  ---
+  duration_ms: 0.0821
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 疑似已下架_SME AI平台方案未持續上架未逐筆驗證
+ok 103 - statusLabel recorded value: 疑似已下架_SME AI平台方案未持續上架未逐筆驗證
+  ---
+  duration_ms: 0.0647
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 疑似已下架_農業雲市集數位館方案未持續上架未逐筆驗證
+ok 104 - statusLabel recorded value: 疑似已下架_農業雲市集數位館方案未持續上架未逐筆驗證
+  ---
+  duration_ms: 0.0557
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 已下架_平台停止服務
+ok 105 - statusLabel recorded value: 已下架_平台停止服務
+  ---
+  duration_ms: 0.058
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 已下架_資料異常
+ok 106 - statusLabel recorded value: 已下架_資料異常
+  ---
+  duration_ms: 0.0534
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 已下架_公司歇業佐證
+ok 107 - statusLabel recorded value: 已下架_公司歇業佐證
+  ---
+  duration_ms: 0.0597
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 已下架_商品頁失效已逐筆驗證
+ok 108 - statusLabel recorded value: 已下架_商品頁失效已逐筆驗證
+  ---
+  duration_ms: 0.1085
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 已下架_新創嚴選網官網完整清單連續三次未出現
+ok 109 - statusLabel recorded value: 已下架_新創嚴選網官網完整清單連續三次未出現
+  ---
+  duration_ms: 0.056
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 已下架_個別方案下架已人工查證
+ok 110 - statusLabel recorded value: 已下架_個別方案下架已人工查證
+  ---
+  duration_ms: 0.0537
+  type: 'test'
+  ...
+# Subtest: statusLabel recorded value: 已下架_重複資料
+ok 111 - statusLabel recorded value: 已下架_重複資料
+  ---
+  duration_ms: 0.0486
+  type: 'test'
+  ...
+# Subtest: NFKC, whitespace and case normalize equally; different names remain different
+ok 112 - NFKC, whitespace and case normalize equally; different names remain different
+  ---
+  duration_ms: 0.3718
+  type: 'test'
+  ...
+# Subtest: same company and normalized name merge; platforms retain first appearance
+ok 113 - same company and normalized name merge; platforms retain first appearance
+  ---
+  duration_ms: 27.5331
+  type: 'test'
+  ...
+# Subtest: different company or different product name never merge
+ok 114 - different company or different product name never merge
+  ---
+  duration_ms: 0.5335
+  type: 'test'
+  ...
+# Subtest: missing or whitespace company identifiers never merge
+ok 115 - missing or whitespace company identifiers never merge
+  ---
+  duration_ms: 0.5392
+  type: 'test'
+  ...
+# Subtest: empty normalized names never merge, even with the same company
+ok 116 - empty normalized names never merge, even with the same company
+  ---
+  duration_ms: 0.4659
+  type: 'test'
+  ...
+# Subtest: merged statuses count each normalized label in first-appearance order
+ok 117 - merged statuses count each normalized label in first-appearance order
+  ---
+  duration_ms: 0.2679
+  type: 'test'
+  ...
+# Subtest: prices: range, equal, zero, partial and entirely empty
+ok 118 - prices: range, equal, zero, partial and entirely empty
+  ---
+  duration_ms: 0.2608
+  type: 'test'
+  ...
+# Subtest: same-company count follows output rows, leaving missing cid blank without mutation
+ok 119 - same-company count follows output rows, leaving missing cid blank without mutation
+  ---
+  duration_ms: 0.4275
+  type: 'test'
+  ...
+# Subtest: CSV BOM, CRLF, escaping and query metadata order
+ok 120 - CSV BOM, CRLF, escaping and query metadata order
+  ---
+  duration_ms: 2.2024
+  type: 'test'
+  ...
+# Subtest: CSV protects leading formula marker "=SUM(A1)"
+ok 121 - CSV protects leading formula marker "=SUM(A1)"
+  ---
+  duration_ms: 0.5861
+  type: 'test'
+  ...
+# Subtest: CSV protects leading formula marker "+886"
+ok 122 - CSV protects leading formula marker "+886"
+  ---
+  duration_ms: 0.4139
+  type: 'test'
+  ...
+# Subtest: CSV protects leading formula marker "@x"
+ok 123 - CSV protects leading formula marker "@x"
+  ---
+  duration_ms: 0.1279
+  type: 'test'
+  ...
+# Subtest: CSV protects leading formula marker "-1"
+ok 124 - CSV protects leading formula marker "-1"
+  ---
+  duration_ms: 0.0685
+  type: 'test'
+  ...
+# Subtest: CSV protects leading formula marker "\\tformula"
+ok 125 - CSV protects leading formula marker "\\tformula"
+  ---
+  duration_ms: 0.0923
+  type: 'test'
+  ...
+# Subtest: CSV protects leading formula marker "\\rformula"
+ok 126 - CSV protects leading formula marker "\\rformula"
+  ---
+  duration_ms: 0.1251
+  type: 'test'
+  ...
+# Subtest: CSV sanitizes before escaping and also protects headers
+ok 127 - CSV sanitizes before escaping and also protects headers
+  ---
+  duration_ms: 0.1882
+  type: 'test'
+  ...
+# Subtest: query explanation covers every filter and existing homepage sort labels
+ok 128 - query explanation covers every filter and existing homepage sort labels
+  ---
+  duration_ms: 0.6
+  type: 'test'
+  ...
+# Subtest: output whitelist uses the existing missing-name helper and excludes private fields
+ok 129 - output whitelist uses the existing missing-name helper and excludes private fields
+  ---
+  duration_ms: 0.7425
+  type: 'test'
+  ...
+# Subtest: normal-only filtering happens before merging; unavailable statuses stay blank
+ok 130 - normal-only filtering happens before merging; unavailable statuses stay blank
+  ---
+  duration_ms: 0.5028
+  type: 'test'
+  ...
+# Subtest: output columns preserve selected order in CSV
+ok 131 - output columns preserve selected order in CSV
+  ---
+  duration_ms: 0.2636
+  type: 'test'
+  ...
+# Subtest: PDF and Word allow 500 output rows, reject 501; CSV stays unlimited
+ok 132 - PDF and Word allow 500 output rows, reject 501; CSV stays unlimited
+  ---
+  duration_ms: 0.1863
+  type: 'test'
+  ...
+# Subtest: filename sanitizes forbidden characters and has an empty-keyword fallback
+ok 133 - filename sanitizes forbidden characters and has an empty-keyword fallback
+  ---
+  duration_ms: 2.1328
+  type: 'test'
+  ...
+# Subtest: metadata has ROC time and correct merged/unmerged counts
+ok 134 - metadata has ROC time and correct merged/unmerged counts
+  ---
+  duration_ms: 0.395
+  type: 'test'
+  ...
+# Subtest: preview summary uses records when unmerged and omits the merged suffix
+ok 135 - preview summary uses records when unmerged and omits the merged suffix
+  ---
+  duration_ms: 0.1975
+  type: 'test'
+  ...
+# Subtest: preview summary uses products and adds a suffix only for positive merged counts
+ok 136 - preview summary uses products and adds a suffix only for positive merged counts
+  ---
+  duration_ms: 0.1213
+  type: 'test'
+  ...
+# Subtest: metadata explicitly reports unavailable status in both merged and unmerged exports
+ok 137 - metadata explicitly reports unavailable status in both merged and unmerged exports
+  ---
+  duration_ms: 0.1748
+  type: 'test'
+  ...
+# Subtest: trigger synchronization is idempotent and never invokes React rendering
+ok 138 - trigger synchronization is idempotent and never invokes React rendering
+  ---
+  duration_ms: 0.2827
+  type: 'test'
+  ...
+# Subtest: PDF rejects zero size with the failing page number
+ok 139 - PDF rejects zero size with the failing page number
+  ---
+  duration_ms: 0.6008
+  type: 'test'
+  ...
+# Subtest: PDF rejects short image with the failing page number
+ok 140 - PDF rejects short image with the failing page number
+  ---
+  duration_ms: 0.1734
+  type: 'test'
+  ...
+# Subtest: PDF rejects all white with the failing page number
+ok 141 - PDF rejects all white with the failing page number
+  ---
+  duration_ms: 0.1074
+  type: 'test'
+  ...
+# Subtest: PDF rejects too large with the failing page number
+ok 142 - PDF rejects too large with the failing page number
+  ---
+  duration_ms: 0.075
+  type: 'test'
+  ...
+# Subtest: PDF accepts a valid non-white canvas
+ok 143 - PDF accepts a valid non-white canvas
+  ---
+  duration_ms: 0.2128
+  type: 'test'
+  ...
+# Subtest: 500-row PDF rasterizes 25 separate pages with 20 rows, first-page metadata and continuous page numbers
+ok 144 - 500-row PDF rasterizes 25 separate pages with 20 rows, first-page metadata and continuous page numbers
+  ---
+  duration_ms: 253.2938
+  type: 'test'
+  ...
+# Subtest: PDF fails on page 2 without producing a blob or continuing to page 3
+ok 145 - PDF fails on page 2 without producing a blob or continuing to page 3
+  ---
+  duration_ms: 14.1108
+  type: 'test'
+  ...
+# Subtest: PDF scales a tall page proportionally without cropping and cleans up on abort
+ok 146 - PDF scales a tall page proportionally without cropping and cleans up on abort
+  ---
+  duration_ms: 35.0721
+  type: 'test'
+  ...
+# Subtest: Word builds A4 landscape, repeating colored headers and Microsoft JhengHei
+ok 147 - Word builds A4 landscape, repeating colored headers and Microsoft JhengHei
+  ---
+  duration_ms: 1.6291
+  type: 'test'
+  ...
+# Subtest: Sortable head: onEnd defers destroy and DOM rebuild to the next tick
+ok 148 - Sortable head: onEnd defers destroy and DOM rebuild to the next tick
+  ---
+  duration_ms: 6.8716
+  type: 'test'
+  ...
+# Subtest: Sortable head: a render request during dragging preserves nodes until drop
+ok 149 - Sortable head: a render request during dragging preserves nodes until drop
+  ---
+  duration_ms: 4.0736
+  type: 'test'
+  ...
+# Subtest: Sortable columns: onEnd defers destroy and DOM rebuild to the next tick
+ok 150 - Sortable columns: onEnd defers destroy and DOM rebuild to the next tick
+  ---
+  duration_ms: 2.8349
+  type: 'test'
+  ...
+# Subtest: Sortable columns: a render request during dragging preserves nodes until drop
+ok 151 - Sortable columns: a render request during dragging preserves nodes until drop
+  ---
+  duration_ms: 2.3645
+  type: 'test'
+  ...
+# Subtest: closing after drop makes a pending deferred render harmless
+ok 152 - closing after drop makes a pending deferred render harmless
+  ---
+  duration_ms: 2.4408
+  type: 'test'
+  ...
+# Subtest: CDN scripts use anonymous CORS before they are attached
+ok 153 - CDN scripts use anonymous CORS before they are attached
+  ---
+  duration_ms: 2.2621
+  type: 'test'
+  ...
+# Subtest: index renders the shared disclosure navigation
+ok 154 - index renders the shared disclosure navigation
+  ---
+  duration_ms: 4.8807
+  type: 'test'
+  ...
+# Subtest: sources renders the shared disclosure navigation
+ok 155 - sources renders the shared disclosure navigation
+  ---
+  duration_ms: 3.8097
+  type: 'test'
+  ...
+# Subtest: dashboard renders the shared disclosure navigation
+ok 156 - dashboard renders the shared disclosure navigation
+  ---
+  duration_ms: 3.5333
+  type: 'test'
+  ...
+# Subtest: manufacturing renders the shared disclosure navigation
+ok 157 - manufacturing renders the shared disclosure navigation
+  ---
+  duration_ms: 3.0965
+  type: 'test'
+  ...
+# Subtest: compare renders the shared disclosure navigation
+ok 158 - compare renders the shared disclosure navigation
+  ---
+  duration_ms: 0.7605
+  type: 'test'
+  ...
+# Subtest: strategy-guide renders the shared disclosure navigation
+ok 159 - strategy-guide renders the shared disclosure navigation
+  ---
+  duration_ms: 0.7787
+  type: 'test'
+  ...
+# Subtest: diagnosis renders the shared disclosure navigation
+ok 160 - diagnosis renders the shared disclosure navigation
+  ---
+  duration_ms: 1.0335
+  type: 'test'
+  ...
+# Subtest: prefers 中部 × 生產物流 by filterRegion even when another region has more normal rows
+ok 161 - prefers 中部 × 生產物流 by filterRegion even when another region has more normal rows
+  ---
+  duration_ms: 19.154
+  type: 'test'
+  ...
+# Subtest: falls back to the largest regional combo before a larger nationwide combo
+ok 162 - falls back to the largest regional combo before a larger nationwide combo
+  ---
+  duration_ms: 0.5857
+  type: 'test'
+  ...
+# Subtest: falls back to the largest nationwide combo and returns null without any eligible combo
+ok 163 - falls back to the largest nationwide combo and returns null without any eligible combo
+  ---
+  duration_ms: 0.42
+  type: 'test'
+  ...
+# Subtest: counts every matching status for results while eligibility counts only normal rows
+ok 164 - counts every matching status for results while eligibility counts only normal rows
+  ---
+  duration_ms: 0.4045
+  type: 'test'
+  ...
+# Subtest: takes the first two normal rows by ascending id and reports the first row source
+ok 165 - takes the first two normal rows by ascending id and reports the first row source
+  ---
+  duration_ms: 1.4262
+  type: 'test'
+  ...
+# Subtest: omits missing names from the first two rows, including when both are missing
+ok 166 - omits missing names from the first two rows, including when both are missing
+  ---
+  duration_ms: 0.3447
+  type: 'test'
+  ...
+# Subtest: summarizes sources by count descending then name, limits to seven, and ignores empty sources
+ok 167 - summarizes sources by count descending then name, limits to seven, and ignores empty sources
+  ---
+  duration_ms: 0.9185
+  type: 'test'
+  ...
+# Subtest: mock /api/solutions HTTP 500: catch clears loading, count stays unknown
+ok 168 - mock /api/solutions HTTP 500: catch clears loading, count stays unknown
+  ---
+  duration_ms: 3.3933
+  type: 'test'
+  ...
+# Subtest: network rejection also leaves the count unknown
+ok 169 - network rejection also leaves the count unknown
+  ---
+  duration_ms: 1.4332
+  type: 'test'
+  ...
+# Subtest: pending request is unknown even with existing data
+ok 170 - pending request is unknown even with existing data
+  ---
+  duration_ms: 1.3273
+  type: 'test'
+  ...
+# Subtest: successful empty response displays a genuine zero
+ok 171 - successful empty response displays a genuine zero
+  ---
+  duration_ms: 27.5466
+  type: 'test'
+  ...
+# Subtest: successful response displays the formatted length
+ok 172 - successful response displays the formatted length
+  ---
+  duration_ms: 1.9071
+  type: 'test'
+  ...
+# Subtest: personal session creates menu with text email, actions, one fetch and no gate
+ok 173 - personal session creates menu with text email, actions, one fetch and no gate
+  ---
+  duration_ms: 8.5907
+  type: 'test'
+  ...
+# Subtest: HTML characters in email remain literal text and never enter assigned markup
+ok 174 - HTML characters in email remain literal text and never enter assigned markup
+  ---
+  duration_ms: 2.0636
+  type: 'test'
+  ...
+# Subtest: shared session has shared label and logout without change password
+ok 175 - shared session has shared label and logout without change password
+  ---
+  duration_ms: 1.6191
+  type: 'test'
+  ...
+# Subtest: no account menu for forced password change
+ok 176 - no account menu for forced password change
+  ---
+  duration_ms: 2.4704
+  type: 'test'
+  ...
+# Subtest: no account menu for 401
+ok 177 - no account menu for 401
+  ---
+  duration_ms: 1.4977
+  type: 'test'
+  ...
+# Subtest: no account menu for 503
+ok 178 - no account menu for 503
+  ---
+  duration_ms: 1.4743
+  type: 'test'
+  ...
+# Subtest: no account menu for network error
+ok 179 - no account menu for network error
+  ---
+  duration_ms: 1.46
+  type: 'test'
+  ...
+# Subtest: no account menu for api key
+ok 180 - no account menu for api key
+  ---
+  duration_ms: 1.1709
+  type: 'test'
+  ...
+# Subtest: no account menu for missing method
+ok 181 - no account menu for missing method
+  ---
+  duration_ms: 1.2335
+  type: 'test'
+  ...
+# Subtest: no account menu for missing email
+ok 182 - no account menu for missing email
+  ---
+  duration_ms: 1.9489
+  type: 'test'
+  ...
+# Subtest: no account menu for empty email
+ok 183 - no account menu for empty email
+  ---
+  duration_ms: 1.1232
+  type: 'test'
+  ...
+# Subtest: no account menu for whitespace email
+ok 184 - no account menu for whitespace email
+  ---
+  duration_ms: 1.3372
+  type: 'test'
+  ...
+# Subtest: no account menu for non-string email
+ok 185 - no account menu for non-string email
+  ---
+  duration_ms: 1.0062
+  type: 'test'
+  ...
+# Subtest: no account menu for unknown method
+ok 186 - no account menu for unknown method
+  ---
+  duration_ms: 1.1747
+  type: 'test'
+  ...
+# Subtest: no account menu for unauthenticated
+ok 187 - no account menu for unauthenticated
+  ---
+  duration_ms: 4.1664
+  type: 'test'
+  ...
+# Subtest: toggle, outside click, Escape focus and unrelated keys follow panel state
+ok 188 - toggle, outside click, Escape focus and unrelated keys follow panel state
+  ---
+  duration_ms: 7.4769
+  type: 'test'
+  ...
+# Subtest: recreating menu replaces old element and document listeners without duplicates
+ok 189 - recreating menu replaces old element and document listeners without duplicates
+  ---
+  duration_ms: 2.254
+  type: 'test'
+  ...
+# Subtest: logout user disables while pending, posts without body and reloads on 204
+ok 190 - logout user disables while pending, posts without body and reloads on 204
+  ---
+  duration_ms: 1.894
+  type: 'test'
+  ...
+# Subtest: logout shared disables while pending, posts without body and reloads on 204
+ok 191 - logout shared disables while pending, posts without body and reloads on 204
+  ---
+  duration_ms: 1.5686
+  type: 'test'
+  ...
+# Subtest: logout 500 keeps page, reports fixed text and re-enables retry
+ok 192 - logout 500 keeps page, reports fixed text and re-enables retry
+  ---
+  duration_ms: 1.8448
+  type: 'test'
+  ...
+# Subtest: logout network keeps page, reports fixed text and re-enables retry
+ok 193 - logout network keeps page, reports fixed text and re-enables retry
+  ---
+  duration_ms: 3.0812
+  type: 'test'
+  ...
+# Subtest: voluntary change closes menu and opens three-password dialog with notice and cancel only
+ok 194 - voluntary change closes menu and opens three-password dialog with notice and cancel only
+  ---
+  duration_ms: 3.3455
+  type: 'test'
+  ...
+# Subtest: cancel removes voluntary gate with no request or reload; menu can open it again
+ok 195 - cancel removes voluntary gate with no request or reload; menu can open it again
+  ---
+  duration_ms: 2.0342
+  type: 'test'
+  ...
+# Subtest: voluntary mismatched new passwords show text and do not fetch
+ok 196 - voluntary mismatched new passwords show text and do not fetch
+  ---
+  duration_ms: 2.0292
+  type: 'test'
+  ...
+# Subtest: voluntary success posts exact body, keeps page, replaces card and closes without fetch
+ok 197 - voluntary success posts exact body, keeps page, replaces card and closes without fetch
+  ---
+  duration_ms: 2.6744
+  type: 'test'
+  ...
+# Subtest: voluntary wrong current password shows literal error, keeps dialog and enables button
+ok 198 - voluntary wrong current password shows literal error, keeps dialog and enables button
+  ---
+  duration_ms: 1.7715
+  type: 'test'
+  ...
+# Subtest: voluntary HTML policy message shows literal error, keeps dialog and enables button
+ok 199 - voluntary HTML policy message shows literal error, keeps dialog and enables button
+  ---
+  duration_ms: 1.6831
+  type: 'test'
+  ...
+# Subtest: voluntary network shows literal error, keeps dialog and enables button
+ok 200 - voluntary network shows literal error, keeps dialog and enables button
+  ---
+  duration_ms: 2.2072
+  type: 'test'
+  ...
+# Subtest: forced change retains original title, explanation, notice, no cancel, reload on success
+ok 201 - forced change retains original title, explanation, notice, no cancel, reload on success
+  ---
+  duration_ms: 2.2555
+  type: 'test'
+  ...
+# Subtest: scoped menu styles, fixed low stacking order, responsive width, print and pure JS
+ok 202 - scoped menu styles, fixed low stacking order, responsive width, print and pure JS
+  ---
+  duration_ms: 0.5956
+  type: 'test'
+  ...
+# Subtest: floating user logout feedback stays busy while pending and disabled after reload
+ok 203 - floating user logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 1.5707
+  type: 'test'
+  ...
+# Subtest: floating shared logout feedback stays busy while pending and disabled after reload
+ok 204 - floating shared logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 2.1804
+  type: 'test'
+  ...
+# Subtest: navigation user logout feedback stays busy while pending and disabled after reload
+ok 205 - navigation user logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 1.6781
+  type: 'test'
+  ...
+# Subtest: navigation shared logout feedback stays busy while pending and disabled after reload
+ok 206 - navigation shared logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 1.1401
+  type: 'test'
+  ...
+# Subtest: floating logout 500 restores button text and removes busy state
+ok 207 - floating logout 500 restores button text and removes busy state
+  ---
+  duration_ms: 1.3852
+  type: 'test'
+  ...
+# Subtest: floating logout network restores button text and removes busy state
+ok 208 - floating logout network restores button text and removes busy state
+  ---
+  duration_ms: 1.291
+  type: 'test'
+  ...
+# Subtest: navigation logout 500 restores button text and removes busy state
+ok 209 - navigation logout 500 restores button text and removes busy state
+  ---
+  duration_ms: 1.1922
+  type: 'test'
+  ...
+# Subtest: navigation logout network restores button text and removes busy state
+ok 210 - navigation logout network restores button text and removes busy state
+  ---
+  duration_ms: 1.5547
+  type: 'test'
+  ...
+# Subtest: voluntary password change shows pending feedback and replaces the card on success
+ok 211 - voluntary password change shows pending feedback and replaces the card on success
+  ---
+  duration_ms: 2.0379
+  type: 'test'
+  ...
+# Subtest: voluntary password change 400 restores button text and removes busy state
+ok 212 - voluntary password change 400 restores button text and removes busy state
+  ---
+  duration_ms: 1.8601
+  type: 'test'
+  ...
+# Subtest: voluntary password change network restores button text and removes busy state
+ok 213 - voluntary password change network restores button text and removes busy state
+  ---
+  duration_ms: 1.8439
+  type: 'test'
+  ...
+# Subtest: voluntary password mismatch leaves button unchanged and makes no submit request
+ok 214 - voluntary password mismatch leaves button unchanged and makes no submit request
+  ---
+  duration_ms: 1.7661
+  type: 'test'
+  ...
+# Subtest: gate preserves exact notice, personal email/password form, title, pure JS and no inline events
+ok 215 - gate preserves exact notice, personal email/password form, title, pure JS and no inline events
+  ---
+  duration_ms: 4.2036
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for undefined
+ok 216 - gate does not expose shared entry for undefined
+  ---
+  duration_ms: 1.2677
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for false
+ok 217 - gate does not expose shared entry for false
+  ---
+  duration_ms: 1.1775
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for true
+ok 218 - gate does not expose shared entry for true
+  ---
+  duration_ms: 1.5631
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for 1
+ok 219 - gate does not expose shared entry for 1
+  ---
+  duration_ms: 2.6559
+  type: 'test'
+  ...
+# Subtest: shared entry appears only after explicit server flag; toggled request contains password only
+ok 220 - shared entry appears only after explicit server flag; toggled request contains password only
+  ---
+  duration_ms: 2.8568
+  type: 'test'
+  ...
+# Subtest: login must-change opens change form and only reloads after successful update
+ok 221 - login must-change opens change form and only reloads after successful update
+  ---
+  duration_ms: 1.8215
+  type: 'test'
+  ...
+# Subtest: session-check must-change opens change form and only reloads after successful update
+ok 222 - session-check must-change opens change form and only reloads after successful update
+  ---
+  duration_ms: 1.3536
+  type: 'test'
+  ...
+# Subtest: authenticated normal session leaves page accessible without a gate
+ok 223 - authenticated normal session leaves page accessible without a gate
+  ---
+  duration_ms: 1.1794
+  type: 'test'
+  ...
+# Subtest: server errors appear as text, including password policy errors; network errors use fixed message
+ok 224 - server errors appear as text, including password policy errors; network errors use fixed message
+  ---
+  duration_ms: 1.5541
+  type: 'test'
+  ...
+# Subtest: session-check network failure gives login gate with fixed service message and no shared entry
+ok 225 - session-check network failure gives login gate with fixed service message and no shared entry
+  ---
+  duration_ms: 1.1733
+  type: 'test'
+  ...
+# Subtest: personal login feedback stays busy while pending and disabled after reload
+ok 226 - personal login feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 1.3638
+  type: 'test'
+  ...
+# Subtest: shared login feedback stays busy while pending and disabled after reload
+ok 227 - shared login feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 1.1682
+  type: 'test'
+  ...
+# Subtest: personal login 400 restores button text and removes busy state
+ok 228 - personal login 400 restores button text and removes busy state
+  ---
+  duration_ms: 1.7388
+  type: 'test'
+  ...
+# Subtest: personal login network restores button text and removes busy state
+ok 229 - personal login network restores button text and removes busy state
+  ---
+  duration_ms: 1.5452
+  type: 'test'
+  ...
+# Subtest: forced password change feedback stays busy while pending and disabled after reload
+ok 230 - forced password change feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 1.3835
+  type: 'test'
+  ...
+# Subtest: forced password change 400 restores button text and removes busy state
+ok 231 - forced password change 400 restores button text and removes busy state
+  ---
+  duration_ms: 1.1873
+  type: 'test'
+  ...
+# Subtest: forced password change network restores button text and removes busy state
+ok 232 - forced password change network restores button text and removes busy state
+  ---
+  duration_ms: 1.0197
+  type: 'test'
+  ...
+# Subtest: forced password mismatch leaves button unchanged and makes no submit request
+ok 233 - forced password mismatch leaves button unchanged and makes no submit request
+  ---
+  duration_ms: 1.4146
+  type: 'test'
+  ...
+# Subtest: login requiring password change replaces the pending form without reloading
+ok 234 - login requiring password change replaces the pending form without reloading
+  ---
+  duration_ms: 3.7615
+  type: 'test'
+  ...
+# (node:24632) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/api/auth.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: signup creates confirmed auth user then exact pending role with service role, no session or usage
+ok 235 - signup creates confirmed auth user then exact pending role with service role, no session or usage
+  ---
+  duration_ms: 5.3476
+  type: 'test'
+  ...
+# Subtest: signup rejects GET without fetch
+ok 236 - signup rejects GET without fetch
+  ---
+  duration_ms: 0.5598
+  type: 'test'
+  ...
+# Subtest: signup rejects PUT without fetch
+ok 237 - signup rejects PUT without fetch
+  ---
+  duration_ms: 0.4631
+  type: 'test'
+  ...
+# Subtest: signup rejects DELETE without fetch
+ok 238 - signup rejects DELETE without fetch
+  ---
+  duration_ms: 0.5598
+  type: 'test'
+  ...
+# Subtest: signup rejects OPTIONS without fetch
+ok 239 - signup rejects OPTIONS without fetch
+  ---
+  duration_ms: 0.434
+  type: 'test'
+  ...
+# Subtest: signup validation: blank name returns 400 without fetch
+ok 240 - signup validation: blank name returns 400 without fetch
+  ---
+  duration_ms: 0.5556
+  type: 'test'
+  ...
+# Subtest: signup validation: non-string name returns 400 without fetch
+ok 241 - signup validation: non-string name returns 400 without fetch
+  ---
+  duration_ms: 0.3385
+  type: 'test'
+  ...
+# Subtest: signup validation: 51 code points returns 400 without fetch
+ok 242 - signup validation: 51 code points returns 400 without fetch
+  ---
+  duration_ms: 0.4694
+  type: 'test'
+  ...
+# Subtest: signup validation: missing name returns 400 without fetch
+ok 243 - signup validation: missing name returns 400 without fetch
+  ---
+  duration_ms: 0.3737
+  type: 'test'
+  ...
+# Subtest: signup validation: invalid email returns 400 without fetch
+ok 244 - signup validation: invalid email returns 400 without fetch
+  ---
+  duration_ms: 0.5135
+  type: 'test'
+  ...
+# Subtest: signup validation: non-string email returns 400 without fetch
+ok 245 - signup validation: non-string email returns 400 without fetch
+  ---
+  duration_ms: 0.3037
+  type: 'test'
+  ...
+# Subtest: signup validation: gmail domain returns 400 without fetch
+ok 246 - signup validation: gmail domain returns 400 without fetch
+  ---
+  duration_ms: 0.2952
+  type: 'test'
+  ...
+# Subtest: signup validation: suffix spoof returns 400 without fetch
+ok 247 - signup validation: suffix spoof returns 400 without fetch
+  ---
+  duration_ms: 0.2552
+  type: 'test'
+  ...
+# Subtest: signup validation: subdomain returns 400 without fetch
+ok 248 - signup validation: subdomain returns 400 without fetch
+  ---
+  duration_ms: 0.289
+  type: 'test'
+  ...
+# Subtest: signup validation: seven characters returns 400 without fetch
+ok 249 - signup validation: seven characters returns 400 without fetch
+  ---
+  duration_ms: 0.2364
+  type: 'test'
+  ...
+# Subtest: signup validation: non-string password returns 400 without fetch
+ok 250 - signup validation: non-string password returns 400 without fetch
+  ---
+  duration_ms: 0.1456
+  type: 'test'
+  ...
+# Subtest: signup validation: blacklist returns 400 without fetch
+ok 251 - signup validation: blacklist returns 400 without fetch
+  ---
+  duration_ms: 1.1824
+  type: 'test'
+  ...
+# Subtest: signup validation: account in password returns 400 without fetch
+ok 252 - signup validation: account in password returns 400 without fetch
+  ---
+  duration_ms: 0.217
+  type: 'test'
+  ...
+# Subtest: signup validation: over 72 bytes returns 400 without fetch
+ok 253 - signup validation: over 72 bytes returns 400 without fetch
+  ---
+  duration_ms: 0.3018
+  type: 'test'
+  ...
+# Subtest: signup rejects a Chinese password before any fetch and exposes no password in responses or logs
+ok 254 - signup rejects a Chinese password before any fetch and exposes no password in responses or logs
+  ---
+  duration_ms: 0.4334
+  type: 'test'
+  ...
+# Subtest: signup normalizes uppercase and whitespace for iii.org.tw
+ok 255 - signup normalizes uppercase and whitespace for iii.org.tw
+  ---
+  duration_ms: 0.7001
+  type: 'test'
+  ...
+# Subtest: signup normalizes uppercase and whitespace for isd4.biz
+ok 256 - signup normalizes uppercase and whitespace for isd4.biz
+  ---
+  duration_ms: 0.4422
+  type: 'test'
+  ...
+# Subtest: signup sixth request blocked through 59:59.999, recovers at exactly 60 minutes
+ok 257 - signup sixth request blocked through 59:59.999, recovers at exactly 60 minutes
+  ---
+  duration_ms: 1.1304
+  type: 'test'
+  ...
+# Subtest: invalid signup counts; signup, login and change-password IP limits are independent
+ok 258 - invalid signup counts; signup, login and change-password IP limits are independent
+  ---
+  duration_ms: 1.9959
+  type: 'test'
+  ...
+# Subtest: signup IP extraction shares trimmed first forwarded address and socket fallback with login
+ok 259 - signup IP extraction shares trimmed first forwarded address and socket fallback with login
+  ---
+  duration_ms: 0.7287
+  type: 'test'
+  ...
+# Subtest: signup duplicate code=email_exists returns 409 without role insert
+ok 260 - signup duplicate code=email_exists returns 409 without role insert
+  ---
+  duration_ms: 0.5312
+  type: 'test'
+  ...
+# Subtest: signup duplicate error_code=email_exists returns 409 without role insert
+ok 261 - signup duplicate error_code=email_exists returns 409 without role insert
+  ---
+  duration_ms: 0.4775
+  type: 'test'
+  ...
+# Subtest: signup duplicate code=user_already_exists returns 409 without role insert
+ok 262 - signup duplicate code=user_already_exists returns 409 without role insert
+  ---
+  duration_ms: 0.5544
+  type: 'test'
+  ...
+# Subtest: signup duplicate error_code=user_already_exists returns 409 without role insert
+ok 263 - signup duplicate error_code=user_already_exists returns 409 without role insert
+  ---
+  duration_ms: 0.6599
+  type: 'test'
+  ...
+# Subtest: signup duplicate code is recognized independently of HTTP 422
+ok 264 - signup duplicate code is recognized independently of HTTP 422
+  ---
+  duration_ms: 0.4154
+  type: 'test'
+  ...
+# Subtest: signup other 422 weak_password returns safe 400 without role insert
+ok 265 - signup other 422 weak_password returns safe 400 without role insert
+  ---
+  duration_ms: 0.6298
+  type: 'test'
+  ...
+# Subtest: signup other 422 validation_failed returns safe 400 without role insert
+ok 266 - signup other 422 validation_failed returns safe 400 without role insert
+  ---
+  duration_ms: 0.3573
+  type: 'test'
+  ...
+# Subtest: signup other 422 unrecognized returns safe 400 without role insert
+ok 267 - signup other 422 unrecognized returns safe 400 without role insert
+  ---
+  duration_ms: 0.3649
+  type: 'test'
+  ...
+# Subtest: signup admin 500 returns safe 503 without role insert
+ok 268 - signup admin 500 returns safe 503 without role insert
+  ---
+  duration_ms: 0.6416
+  type: 'test'
+  ...
+# Subtest: signup admin 503 returns safe 503 without role insert
+ok 269 - signup admin 503 returns safe 503 without role insert
+  ---
+  duration_ms: 0.4292
+  type: 'test'
+  ...
+# Subtest: signup admin 429 returns safe 503 without role insert
+ok 270 - signup admin 429 returns safe 503 without role insert
+  ---
+  duration_ms: 1.0128
+  type: 'test'
+  ...
+# Subtest: signup admin 400 returns safe 503 without role insert
+ok 271 - signup admin 400 returns safe 503 without role insert
+  ---
+  duration_ms: 0.5945
+  type: 'test'
+  ...
+# Subtest: signup admin network returns safe 503 without role insert
+ok 272 - signup admin network returns safe 503 without role insert
+  ---
+  duration_ms: 6.1904
+  type: 'test'
+  ...
+# Subtest: signup admin invalid-uuid returns safe 503 without role insert
+ok 273 - signup admin invalid-uuid returns safe 503 without role insert
+  ---
+  duration_ms: 0.5297
+  type: 'test'
+  ...
+# Subtest: signup admin missing-id returns safe 503 without role insert
+ok 274 - signup admin missing-id returns safe 503 without role insert
+  ---
+  duration_ms: 2.1448
+  type: 'test'
+  ...
+# Subtest: signup admin null-json returns safe 503 without role insert
+ok 275 - signup admin null-json returns safe 503 without role insert
+  ---
+  duration_ms: 0.5304
+  type: 'test'
+  ...
+# Subtest: signup admin invalid-json returns safe 503 without role insert
+ok 276 - signup admin invalid-json returns safe 503 without role insert
+  ---
+  duration_ms: 6.3394
+  type: 'test'
+  ...
+# Subtest: signup admin missing-url returns safe 503 without role insert
+ok 277 - signup admin missing-url returns safe 503 without role insert
+  ---
+  duration_ms: 0.4635
+  type: 'test'
+  ...
+# Subtest: signup admin missing-key returns safe 503 without role insert
+ok 278 - signup admin missing-key returns safe 503 without role insert
+  ---
+  duration_ms: 0.3631
+  type: 'test'
+  ...
+# Subtest: role insert 500 compensates with exactly one service role DELETE
+ok 279 - role insert 500 compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.8127
+  type: 'test'
+  ...
+# Subtest: role insert network compensates with exactly one service role DELETE
+ok 280 - role insert network compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.5852
+  type: 'test'
+  ...
+# Subtest: role insert invalid-json compensates with exactly one service role DELETE
+ok 281 - role insert invalid-json compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.8122
+  type: 'test'
+  ...
+# Subtest: role insert unrelated-constraint compensates with exactly one service role DELETE
+ok 282 - role insert unrelated-constraint compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.4903
+  type: 'test'
+  ...
+# Subtest: pending queue constraint compensates and returns specific safe error
+ok 283 - pending queue constraint compensates and returns specific safe error
+  ---
+  duration_ms: 0.5192
+  type: 'test'
+  ...
+# Subtest: queue classification requires both code and message: wrong-code
+ok 284 - queue classification requires both code and message: wrong-code
+  ---
+  duration_ms: 0.5256
+  type: 'test'
+  ...
+# Subtest: queue classification requires both code and message: wrong-message
+ok 285 - queue classification requires both code and message: wrong-message
+  ---
+  duration_ms: 0.5006
+  type: 'test'
+  ...
+# Subtest: failed cleanup 500, queue-full=false: only fixed orphan code is logged
+ok 286 - failed cleanup 500, queue-full=false: only fixed orphan code is logged
+  ---
+  duration_ms: 0.6081
+  type: 'test'
+  ...
+# Subtest: failed cleanup 500, queue-full=true: only fixed orphan code is logged
+ok 287 - failed cleanup 500, queue-full=true: only fixed orphan code is logged
+  ---
+  duration_ms: 0.4208
+  type: 'test'
+  ...
+# Subtest: failed cleanup network, queue-full=false: only fixed orphan code is logged
+ok 288 - failed cleanup network, queue-full=false: only fixed orphan code is logged
+  ---
+  duration_ms: 0.4216
+  type: 'test'
+  ...
+# Subtest: failed cleanup network, queue-full=true: only fixed orphan code is logged
+ok 289 - failed cleanup network, queue-full=true: only fixed orphan code is logged
+  ---
+  duration_ms: 0.5349
+  type: 'test'
+  ...
+# Subtest: login pending denies without cookie
+ok 290 - login pending denies without cookie
+  ---
+  duration_ms: 1.042
+  type: 'test'
+  ...
+# Subtest: login suspended-self denies without cookie
+ok 291 - login suspended-self denies without cookie
+  ---
+  duration_ms: 0.4962
+  type: 'test'
+  ...
+# Subtest: login inactive-super denies without cookie
+ok 292 - login inactive-super denies without cookie
+  ---
+  duration_ms: 0.5594
+  type: 'test'
+  ...
+# Subtest: login missing denies without cookie
+ok 293 - login missing denies without cookie
+  ---
+  duration_ms: 0.5255
+  type: 'test'
+  ...
+# Subtest: getUserRole source unknown fails closed with 503 and no cache
+ok 294 - getUserRole source unknown fails closed with 503 and no cache
+  ---
+  duration_ms: 2.2874
+  type: 'test'
+  ...
+# Subtest: getUserRole source missing fails closed with 503 and no cache
+ok 295 - getUserRole source missing fails closed with 503 and no cache
+  ---
+  duration_ms: 1.2155
+  type: 'test'
+  ...
+# Subtest: getUserRole source null fails closed with 503 and no cache
+ok 296 - getUserRole source null fails closed with 503 and no cache
+  ---
+  duration_ms: 0.9303
+  type: 'test'
+  ...
+# Subtest: getUserRole approved number fails closed with 503 and no cache
+ok 297 - getUserRole approved number fails closed with 503 and no cache
+  ---
+  duration_ms: 0.6137
+  type: 'test'
+  ...
+# Subtest: getUserRole approved missing fails closed with 503 and no cache
+ok 298 - getUserRole approved missing fails closed with 503 and no cache
+  ---
+  duration_ms: 0.6423
+  type: 'test'
+  ...
+# Subtest: getUserRole approved boolean fails closed with 503 and no cache
+ok 299 - getUserRole approved boolean fails closed with 503 and no cache
+  ---
+  duration_ms: 1.8054
+  type: 'test'
+  ...
+# Subtest: getUserRole approved object fails closed with 503 and no cache
+ok 300 - getUserRole approved object fails closed with 503 and no cache
+  ---
+  duration_ms: 0.6369
+  type: 'test'
+  ...
+# Subtest: getUserRole exposes new fields while requireAuth identity remains unchanged
+ok 301 - getUserRole exposes new fields while requireAuth identity remains unchanged
+  ---
+  duration_ms: 0.4506
+  type: 'test'
+  ...
+# Subtest: pending role remains unauthorized under requireAuth and never gets identity fields
+ok 302 - pending role remains unauthorized under requireAuth and never gets identity fields
+  ---
+  duration_ms: 5.816
+  type: 'test'
+  ...
+# Subtest: gate personal signup entry opens exact fields, title, description, policy and full notice; back restores personal
+ok 303 - gate personal signup entry opens exact fields, title, description, policy and full notice; back restores personal
+  ---
+  duration_ms: 5.9892
+  type: 'test'
+  ...
+# Subtest: gate login change-password mode has no signup entry
+ok 304 - gate login change-password mode has no signup entry
+  ---
+  duration_ms: 2.2775
+  type: 'test'
+  ...
+# Subtest: gate session-check change-password mode has no signup entry
+ok 305 - gate session-check change-password mode has no signup entry
+  ---
+  duration_ms: 1.7971
+  type: 'test'
+  ...
+# Subtest: gate password mismatch makes no request; 201 shows completion without form or reload; back restores personal
+ok 306 - gate password mismatch makes no request; 201 shows completion without form or reload; back restores personal
+  ---
+  duration_ms: 1.9833
+  type: 'test'
+  ...
+# Subtest: gate signup 400 uses textContent and keeps retry enabled
+ok 307 - gate signup 400 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 1.9673
+  type: 'test'
+  ...
+# Subtest: gate signup 409 uses textContent and keeps retry enabled
+ok 308 - gate signup 409 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 1.5333
+  type: 'test'
+  ...
+# Subtest: gate signup 429 uses textContent and keeps retry enabled
+ok 309 - gate signup 429 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 1.4908
+  type: 'test'
+  ...
+# Subtest: gate signup 503 uses textContent and keeps retry enabled
+ok 310 - gate signup 503 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 1.413
+  type: 'test'
+  ...
+# Subtest: gate pending login displays exact server message without reload
+ok 311 - gate pending login displays exact server message without reload
+  ---
+  duration_ms: 1.5265
+  type: 'test'
+  ...
+# Subtest: signup feedback stays busy while pending then replaces the form on success
+ok 312 - signup feedback stays busy while pending then replaces the form on success
+  ---
+  duration_ms: 2.0562
+  type: 'test'
+  ...
+# Subtest: signup 400 restores button text and removes busy state
+ok 313 - signup 400 restores button text and removes busy state
+  ---
+  duration_ms: 1.472
+  type: 'test'
+  ...
+# Subtest: signup network restores button text and removes busy state
+ok 314 - signup network restores button text and removes busy state
+  ---
+  duration_ms: 1.3248
+  type: 'test'
+  ...
+# Subtest: signup password mismatch leaves button unchanged and makes no submit request
+ok 315 - signup password mismatch leaves button unchanged and makes no submit request
+  ---
+  duration_ms: 1.5798
+  type: 'test'
+  ...
+# Subtest: P2.1 protected sources byte-match d9f1529 and config adds exactly one signup rewrite
+ok 316 - P2.1 protected sources byte-match d9f1529 and config adds exactly one signup rewrite
+  ---
+  duration_ms: 837.7094
+  type: 'test'
+  ...
+# (node:13952) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/api/auth.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: v2 signs exactly the version, expiry and UUID; v1 wire format stays identical
+ok 317 - v2 signs exactly the version, expiry and UUID; v1 wire format stays identical
+  ---
+  duration_ms: 11.6098
+  type: 'test'
+  ...
+# Subtest: v2 rejects user-tamper before looking up roles
+ok 318 - v2 rejects user-tamper before looking up roles
+  ---
+  duration_ms: 1.4742
+  type: 'test'
+  ...
+# Subtest: v2 rejects signature-tamper before looking up roles
+ok 319 - v2 rejects signature-tamper before looking up roles
+  ---
+  duration_ms: 1.0493
+  type: 'test'
+  ...
+# Subtest: v2 rejects expired before looking up roles
+ok 320 - v2 rejects expired before looking up roles
+  ---
+  duration_ms: 1.1413
+  type: 'test'
+  ...
+# Subtest: v2 rejects non-uuid before looking up roles
+ok 321 - v2 rejects non-uuid before looking up roles
+  ---
+  duration_ms: 0.8664
+  type: 'test'
+  ...
+# Subtest: v2 rejects extra before looking up roles
+ok 322 - v2 rejects extra before looking up roles
+  ---
+  duration_ms: 0.4681
+  type: 'test'
+  ...
+# Subtest: v2 rejects missing-secret before looking up roles
+ok 323 - v2 rejects missing-secret before looking up roles
+  ---
+  duration_ms: 0.8706
+  type: 'test'
+  ...
+# Subtest: v2 rejects missing-cookie before looking up roles
+ok 324 - v2 rejects missing-cookie before looking up roles
+  ---
+  duration_ms: 0.5613
+  type: 'test'
+  ...
+# Subtest: active v2 returns user identity; status cache refreshes at 60 seconds
+ok 325 - active v2 returns user identity; status cache refreshes at 60 seconds
+  ---
+  duration_ms: 3.4667
+  type: 'test'
+  ...
+# Subtest: suspension remains cached inside TTL and is denied after expiry with cookie cleared
+ok 326 - suspension remains cached inside TTL and is denied after expiry with cookie cleared
+  ---
+  duration_ms: 1.371
+  type: 'test'
+  ...
+# Subtest: role inactive denies and clears session
+ok 327 - role inactive denies and clears session
+  ---
+  duration_ms: 4.9959
+  type: 'test'
+  ...
+# Subtest: role missing denies and clears session
+ok 328 - role missing denies and clears session
+  ---
+  duration_ms: 0.9246
+  type: 'test'
+  ...
+# Subtest: role lookup non-2xx fails closed and is never cached
+ok 329 - role lookup non-2xx fails closed and is never cached
+  ---
+  duration_ms: 1.47
+  type: 'test'
+  ...
+# Subtest: role lookup throw fails closed and is never cached
+ok 330 - role lookup throw fails closed and is never cached
+  ---
+  duration_ms: 1.1499
+  type: 'test'
+  ...
+# Subtest: role lookup missing-url fails closed and is never cached
+ok 331 - role lookup missing-url fails closed and is never cached
+  ---
+  duration_ms: 1.7329
+  type: 'test'
+  ...
+# Subtest: role lookup missing-key fails closed and is never cached
+ok 332 - role lookup missing-key fails closed and is never cached
+  ---
+  duration_ms: 1.775
+  type: 'test'
+  ...
+# Subtest: role lookup malformed fails closed and is never cached
+ok 333 - role lookup malformed fails closed and is never cached
+  ---
+  duration_ms: 2.9717
+  type: 'test'
+  ...
+# Subtest: expired cached status is not served after failed revalidation
+ok 334 - expired cached status is not served after failed revalidation
+  ---
+  duration_ms: 1.2984
+  type: 'test'
+  ...
+# Subtest: must-change-password blocks business API and is allowed explicitly for auth actions
+ok 335 - must-change-password blocks business API and is allowed explicitly for auth actions
+  ---
+  duration_ms: 1.0978
+  type: 'test'
+  ...
+# Subtest: shared v1 switch is strict: undefined
+ok 336 - shared v1 switch is strict: undefined
+  ---
+  duration_ms: 0.5835
+  type: 'test'
+  ...
+# Subtest: shared v1 switch is strict: ""
+ok 337 - shared v1 switch is strict: ""
+  ---
+  duration_ms: 0.3981
+  type: 'test'
+  ...
+# Subtest: shared v1 switch is strict: "TRUE"
+ok 338 - shared v1 switch is strict: "TRUE"
+  ---
+  duration_ms: 0.3981
+  type: 'test'
+  ...
+# Subtest: shared v1 switch is strict: "1"
+ok 339 - shared v1 switch is strict: "1"
+  ---
+  duration_ms: 0.3963
+  type: 'test'
+  ...
+# Subtest: shared v1 switch is strict: "false"
+ok 340 - shared v1 switch is strict: "false"
+  ---
+  duration_ms: 0.4515
+  type: 'test'
+  ...
+# Subtest: shared v1 switch is strict: "true"
+ok 341 - shared v1 switch is strict: "true"
+  ---
+  duration_ms: 0.4041
+  type: 'test'
+  ...
+# Subtest: allowlisted API key bypasses role database even when unavailable
+ok 342 - allowlisted API key bypasses role database even when unavailable
+  ---
+  duration_ms: 0.3915
+  type: 'test'
+  ...
+# Subtest: login normalizes email, issues a 7-day v2 cookie, and exposes no Supabase tokens
+ok 343 - login normalizes email, issues a 7-day v2 cookie, and exposes no Supabase tokens
+  ---
+  duration_ms: 2.4854
+  type: 'test'
+  ...
+# Subtest: login keeps nonexistent and incorrect-password errors indistinguishable
+ok 344 - login keeps nonexistent and incorrect-password errors indistinguishable
+  ---
+  duration_ms: 0.8172
+  type: 'test'
+  ...
+# Subtest: login denies inactive account
+ok 345 - login denies inactive account
+  ---
+  duration_ms: 1.1209
+  type: 'test'
+  ...
+# Subtest: login denies missing account
+ok 346 - login denies missing account
+  ---
+  duration_ms: 0.4188
+  type: 'test'
+  ...
+# Subtest: login refreshes cached inactive status after account reactivation
+ok 347 - login refreshes cached inactive status after account reactivation
+  ---
+  duration_ms: 0.7218
+  type: 'test'
+  ...
+# Subtest: login IP request 21 is limited; method check precedes limiter; 60-second window expires
+ok 348 - login IP request 21 is limited; method check precedes limiter; 60-second window expires
+  ---
+  duration_ms: 2.5579
+  type: 'test'
+  ...
+# Subtest: login: six Supabase 429 grants return 503 without account lock
+ok 349 - login: six Supabase 429 grants return 503 without account lock
+  ---
+  duration_ms: 1.2103
+  type: 'test'
+  ...
+# Subtest: login: six Supabase 500 grants return 503 without account lock
+ok 350 - login: six Supabase 500 grants return 503 without account lock
+  ---
+  duration_ms: 1.1617
+  type: 'test'
+  ...
+# Subtest: login: six Supabase 503 grants return 503 without account lock
+ok 351 - login: six Supabase 503 grants return 503 without account lock
+  ---
+  duration_ms: 0.945
+  type: 'test'
+  ...
+# Subtest: login: five credential failures (400) lock account; sixth avoids Supabase; unlocks after 15 minutes
+ok 352 - login: five credential failures (400) lock account; sixth avoids Supabase; unlocks after 15 minutes
+  ---
+  duration_ms: 1.0078
+  type: 'test'
+  ...
+# Subtest: login: five credential failures (401) lock account; sixth avoids Supabase; unlocks after 15 minutes
+ok 353 - login: five credential failures (401) lock account; sixth avoids Supabase; unlocks after 15 minutes
+  ---
+  duration_ms: 1.7097
+  type: 'test'
+  ...
+# Subtest: login: five credential failures (403) lock account; sixth avoids Supabase; unlocks after 15 minutes
+ok 354 - login: five credential failures (403) lock account; sixth avoids Supabase; unlocks after 15 minutes
+  ---
+  duration_ms: 1.4162
+  type: 'test'
+  ...
+# Subtest: login: grant network failure gives 503 without leaking upstream error
+ok 355 - login: grant network failure gives 503 without leaking upstream error
+  ---
+  duration_ms: 2.2305
+  type: 'test'
+  ...
+# Subtest: change-password: six Supabase 429 grants return 503 without account lock
+ok 356 - change-password: six Supabase 429 grants return 503 without account lock
+  ---
+  duration_ms: 2.2565
+  type: 'test'
+  ...
+# Subtest: change-password: six Supabase 500 grants return 503 without account lock
+ok 357 - change-password: six Supabase 500 grants return 503 without account lock
+  ---
+  duration_ms: 1.8264
+  type: 'test'
+  ...
+# Subtest: change-password: six Supabase 503 grants return 503 without account lock
+ok 358 - change-password: six Supabase 503 grants return 503 without account lock
+  ---
+  duration_ms: 1.232
+  type: 'test'
+  ...
+# Subtest: change-password: five credential failures (400) lock account; sixth avoids Supabase; unlocks after 15 minutes
+ok 359 - change-password: five credential failures (400) lock account; sixth avoids Supabase; unlocks after 15 minutes
+  ---
+  duration_ms: 1.2293
+  type: 'test'
+  ...
+# Subtest: change-password: five credential failures (401) lock account; sixth avoids Supabase; unlocks after 15 minutes
+ok 360 - change-password: five credential failures (401) lock account; sixth avoids Supabase; unlocks after 15 minutes
+  ---
+  duration_ms: 1.3949
+  type: 'test'
+  ...
+# Subtest: change-password: five credential failures (403) lock account; sixth avoids Supabase; unlocks after 15 minutes
+ok 361 - change-password: five credential failures (403) lock account; sixth avoids Supabase; unlocks after 15 minutes
+  ---
+  duration_ms: 1.4827
+  type: 'test'
+  ...
+# Subtest: change-password: grant network failure gives 503 without leaking upstream error
+ok 362 - change-password: grant network failure gives 503 without leaking upstream error
+  ---
+  duration_ms: 0.659
+  type: 'test'
+  ...
+# Subtest: successful login clears accumulated account failures
+ok 363 - successful login clears accumulated account failures
+  ---
+  duration_ms: 1.2659
+  type: 'test'
+  ...
+# Subtest: change-password IP limiter is separate from login; socket fallback works
+ok 364 - change-password IP limiter is separate from login; socket fallback works
+  ---
+  duration_ms: 2.054
+  type: 'test'
+  ...
+# Subtest: login account failures do not lock the separate change-password account counter
+ok 365 - login account failures do not lock the separate change-password account counter
+  ---
+  duration_ms: 1.1033
+  type: 'test'
+  ...
+# Subtest: shared login requires exact enabled switch; personal login validates email before fetch
+ok 366 - shared login requires exact enabled switch; personal login validates email before fetch
+  ---
+  duration_ms: 0.7601
+  type: 'test'
+  ...
+# Subtest: change-password rejects shared credentials
+ok 367 - change-password rejects shared credentials
+  ---
+  duration_ms: 7.3531
+  type: 'test'
+  ...
+# Subtest: change-password rejects api_key credentials
+ok 368 - change-password rejects api_key credentials
+  ---
+  duration_ms: 0.4939
+  type: 'test'
+  ...
+# Subtest: change-password rejects none credentials
+ok 369 - change-password rejects none credentials
+  ---
+  duration_ms: 0.3432
+  type: 'test'
+  ...
+# Subtest: change-password rejects seven characters before password grant
+ok 370 - change-password rejects seven characters before password grant
+  ---
+  duration_ms: 0.577
+  type: 'test'
+  ...
+# Subtest: change-password rejects over 72 bytes before password grant
+ok 371 - change-password rejects over 72 bytes before password grant
+  ---
+  duration_ms: 0.5526
+  type: 'test'
+  ...
+# Subtest: change-password rejects same password before password grant
+ok 372 - change-password rejects same password before password grant
+  ---
+  duration_ms: 0.6237
+  type: 'test'
+  ...
+# Subtest: change-password rejects account name ignoring case before password grant
+ok 373 - change-password rejects account name ignoring case before password grant
+  ---
+  duration_ms: 3.6229
+  type: 'test'
+  ...
+# Subtest: change-password rejects blacklist ignoring case before password grant
+ok 374 - change-password rejects blacklist ignoring case before password grant
+  ---
+  duration_ms: 1.5454
+  type: 'test'
+  ...
+# Subtest: password policy rejects non-ASCII characters
+ok 375 - password policy rejects non-ASCII characters
+  ---
+  duration_ms: 1.1023
+  type: 'test'
+  ...
+# Subtest: password policy rejects Chinese without transforming input
+ok 376 - password policy rejects Chinese without transforming input
+  ---
+  duration_ms: 0.2774
+  type: 'test'
+  ...
+# Subtest: password policy rejects fullwidth letters and digits without transforming input
+ok 377 - password policy rejects fullwidth letters and digits without transforming input
+  ---
+  duration_ms: 0.2308
+  type: 'test'
+  ...
+# Subtest: password policy rejects space without transforming input
+ok 378 - password policy rejects space without transforming input
+  ---
+  duration_ms: 0.2105
+  type: 'test'
+  ...
+# Subtest: password policy rejects tab without transforming input
+ok 379 - password policy rejects tab without transforming input
+  ---
+  duration_ms: 0.2154
+  type: 'test'
+  ...
+# Subtest: password policy rejects emoji without transforming input
+ok 380 - password policy rejects emoji without transforming input
+  ---
+  duration_ms: 0.2031
+  type: 'test'
+  ...
+# Subtest: password policy rejects mixed Chinese without transforming input
+ok 381 - password policy rejects mixed Chinese without transforming input
+  ---
+  duration_ms: 0.2041
+  type: 'test'
+  ...
+# Subtest: password policy rejects leading space without transforming input
+ok 382 - password policy rejects leading space without transforming input
+  ---
+  duration_ms: 0.2123
+  type: 'test'
+  ...
+# Subtest: password policy rejects trailing space without transforming input
+ok 383 - password policy rejects trailing space without transforming input
+  ---
+  duration_ms: 0.2211
+  type: 'test'
+  ...
+# Subtest: password policy rejects newline without transforming input
+ok 384 - password policy rejects newline without transforming input
+  ---
+  duration_ms: 0.222
+  type: 'test'
+  ...
+# Subtest: password policy rejects carriage return without transforming input
+ok 385 - password policy rejects carriage return without transforming input
+  ---
+  duration_ms: 0.3569
+  type: 'test'
+  ...
+# Subtest: password policy rejects NUL without transforming input
+ok 386 - password policy rejects NUL without transforming input
+  ---
+  duration_ms: 0.2412
+  type: 'test'
+  ...
+# Subtest: password policy rejects DEL without transforming input
+ok 387 - password policy rejects DEL without transforming input
+  ---
+  duration_ms: 0.4698
+  type: 'test'
+  ...
+# Subtest: password policy rejects nonbreaking space without transforming input
+ok 388 - password policy rejects nonbreaking space without transforming input
+  ---
+  duration_ms: 0.2156
+  type: 'test'
+  ...
+# Subtest: password policy rejects combining accent without transforming input
+ok 389 - password policy rejects combining accent without transforming input
+  ---
+  duration_ms: 0.2445
+  type: 'test'
+  ...
+# Subtest: password policy accepts letters digits and symbol
+ok 390 - password policy accepts letters digits and symbol
+  ---
+  duration_ms: 0.3619
+  type: 'test'
+  ...
+# Subtest: password policy accepts all 32 symbols
+ok 391 - password policy accepts all 32 symbols
+  ---
+  duration_ms: 0.2491
+  type: 'test'
+  ...
+# Subtest: password policy accepts exactly 72 bytes
+ok 392 - password policy accepts exactly 72 bytes
+  ---
+  duration_ms: 0.2319
+  type: 'test'
+  ...
+# Subtest: login accepts an existing Chinese password exactly like an ASCII password (P3)
+ok 393 - login accepts an existing Chinese password exactly like an ASCII password (P3)
+  ---
+  duration_ms: 1.1933
+  type: 'test'
+  ...
+# Subtest: change-password accepts a Chinese current password and an ASCII new password; must-change=false (P4)
+ok 394 - change-password accepts a Chinese current password and an ASCII new password; must-change=false (P4)
+  ---
+  duration_ms: 0.8813
+  type: 'test'
+  ...
+# Subtest: change-password accepts a Chinese current password and an ASCII new password; must-change=true (P4)
+ok 395 - change-password accepts a Chinese current password and an ASCII new password; must-change=true (P4)
+  ---
+  duration_ms: 0.6319
+  type: 'test'
+  ...
+# Subtest: legacy Chinese password grant errors expose no passwords in responses or logs
+ok 396 - legacy Chinese password grant errors expose no passwords in responses or logs
+  ---
+  duration_ms: 0.7351
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: 12345678
+ok 397 - required common-password blacklist: 12345678
+  ---
+  duration_ms: 0.324
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: 123456789
+ok 398 - required common-password blacklist: 123456789
+  ---
+  duration_ms: 0.2239
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: 1234567890
+ok 399 - required common-password blacklist: 1234567890
+  ---
+  duration_ms: 0.2014
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: 87654321
+ok 400 - required common-password blacklist: 87654321
+  ---
+  duration_ms: 0.2578
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: 11111111
+ok 401 - required common-password blacklist: 11111111
+  ---
+  duration_ms: 0.3691
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: 00000000
+ok 402 - required common-password blacklist: 00000000
+  ---
+  duration_ms: 1.6291
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: password
+ok 403 - required common-password blacklist: password
+  ---
+  duration_ms: 0.2503
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: password1
+ok 404 - required common-password blacklist: password1
+  ---
+  duration_ms: 0.2111
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: passw0rd
+ok 405 - required common-password blacklist: passw0rd
+  ---
+  duration_ms: 0.2144
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: qwertyui
+ok 406 - required common-password blacklist: qwertyui
+  ---
+  duration_ms: 0.2204
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: qwerty123
+ok 407 - required common-password blacklist: qwerty123
+  ---
+  duration_ms: 0.3246
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: abcd1234
+ok 408 - required common-password blacklist: abcd1234
+  ---
+  duration_ms: 0.2364
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: 1qaz2wsx
+ok 409 - required common-password blacklist: 1qaz2wsx
+  ---
+  duration_ms: 0.3964
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: iloveyou
+ok 410 - required common-password blacklist: iloveyou
+  ---
+  duration_ms: 0.2366
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: a1234567
+ok 411 - required common-password blacklist: a1234567
+  ---
+  duration_ms: 0.2575
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: aa123456
+ok 412 - required common-password blacklist: aa123456
+  ---
+  duration_ms: 0.2159
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: iii12345
+ok 413 - required common-password blacklist: iii12345
+  ---
+  duration_ms: 0.2571
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: iii@1234
+ok 414 - required common-password blacklist: iii@1234
+  ---
+  duration_ms: 0.2939
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: solution
+ok 415 - required common-password blacklist: solution
+  ---
+  duration_ms: 0.226
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: solution1
+ok 416 - required common-password blacklist: solution1
+  ---
+  duration_ms: 0.3398
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: sf123456
+ok 417 - required common-password blacklist: sf123456
+  ---
+  duration_ms: 0.2362
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: admin123
+ok 418 - required common-password blacklist: admin123
+  ---
+  duration_ms: 0.2623
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: welcome1
+ok 419 - required common-password blacklist: welcome1
+  ---
+  duration_ms: 0.2267
+  type: 'test'
+  ...
+# Subtest: required common-password blacklist: taiwan123
+ok 420 - required common-password blacklist: taiwan123
+  ---
+  duration_ms: 0.2778
+  type: 'test'
+  ...
+# Subtest: password change grants, updates with ephemeral Bearer, clears flag and invalidates cache without replacing session
+ok 421 - password change grants, updates with ephemeral Bearer, clears flag and invalidates cache without replacing session
+  ---
+  duration_ms: 1.3029
+  type: 'test'
+  ...
+# Subtest: password put-status failure is a safe 502 and preserves must-change restriction
+ok 422 - password put-status failure is a safe 502 and preserves must-change restriction
+  ---
+  duration_ms: 1.212
+  type: 'test'
+  ...
+# Subtest: password put-throw failure is a safe 502 and preserves must-change restriction
+ok 423 - password put-throw failure is a safe 502 and preserves must-change restriction
+  ---
+  duration_ms: 0.7553
+  type: 'test'
+  ...
+# Subtest: password patch-status failure is a safe 502 and preserves must-change restriction
+ok 424 - password patch-status failure is a safe 502 and preserves must-change restriction
+  ---
+  duration_ms: 0.6598
+  type: 'test'
+  ...
+# Subtest: password patch-throw failure is a safe 502 and preserves must-change restriction
+ok 425 - password patch-throw failure is a safe 502 and preserves must-change restriction
+  ---
+  duration_ms: 0.7276
+  type: 'test'
+  ...
+# Subtest: password change rejects password grant for a different user
+ok 426 - password change rejects password grant for a different user
+  ---
+  duration_ms: 0.6899
+  type: 'test'
+  ...
+# Subtest: session-check provides user-only identity and allows must-change-password
+ok 427 - session-check provides user-only identity and allows must-change-password
+  ---
+  duration_ms: 0.7335
+  type: 'test'
+  ...
+# Subtest: session-check distinguishes unauthorized from unavailable; logout still expires cookie
+ok 428 - session-check distinguishes unauthorized from unavailable; logout still expires cookie
+  ---
+  duration_ms: 0.9594
+  type: 'test'
+  ...
+# Subtest: claude: one user usage row with correct identity and no content
+ok 429 - claude: one user usage row with correct identity and no content
+  ---
+  duration_ms: 82.3801
+  type: 'test'
+  ...
+# Subtest: claude: one api_key usage row with correct identity and no content
+ok 430 - claude: one api_key usage row with correct identity and no content
+  ---
+  duration_ms: 1.6699
+  type: 'test'
+  ...
+# Subtest: claude: one shared usage row with correct identity and no content
+ok 431 - claude: one shared usage row with correct identity and no content
+  ---
+  duration_ms: 1.1944
+  type: 'test'
+  ...
+# Subtest: claude: usage storage rejection and throw both preserve complete endpoint response
+ok 432 - claude: usage storage rejection and throw both preserve complete endpoint response
+  ---
+  duration_ms: 11.4067
+  type: 'test'
+  ...
+# Subtest: claude: non-2xx Anthropic response still meters exactly once
+ok 433 - claude: non-2xx Anthropic response still meters exactly once
+  ---
+  duration_ms: 1.8196
+  type: 'test'
+  ...
+# Subtest: claude: Anthropic network exception does not meter
+ok 434 - claude: Anthropic network exception does not meter
+  ---
+  duration_ms: 0.9767
+  type: 'test'
+  ...
+# Subtest: ask: one user usage row with correct identity and no content
+ok 435 - ask: one user usage row with correct identity and no content
+  ---
+  duration_ms: 3.8131
+  type: 'test'
+  ...
+# Subtest: ask: one api_key usage row with correct identity and no content
+ok 436 - ask: one api_key usage row with correct identity and no content
+  ---
+  duration_ms: 3.2714
+  type: 'test'
+  ...
+# Subtest: ask: one shared usage row with correct identity and no content
+ok 437 - ask: one shared usage row with correct identity and no content
+  ---
+  duration_ms: 1.5991
+  type: 'test'
+  ...
+# Subtest: ask: usage storage rejection and throw both preserve complete endpoint response
+ok 438 - ask: usage storage rejection and throw both preserve complete endpoint response
+  ---
+  duration_ms: 2.2658
+  type: 'test'
+  ...
+# Subtest: ask: non-2xx Anthropic response still meters exactly once
+ok 439 - ask: non-2xx Anthropic response still meters exactly once
+  ---
+  duration_ms: 1.1966
+  type: 'test'
+  ...
+# Subtest: ask: Anthropic network exception does not meter
+ok 440 - ask: Anthropic network exception does not meter
+  ---
+  duration_ms: 0.6232
+  type: 'test'
+  ...
+# Subtest: manufacturing-analyze: one user usage row with correct identity and no content
+ok 441 - manufacturing-analyze: one user usage row with correct identity and no content
+  ---
+  duration_ms: 1.888
+  type: 'test'
+  ...
+# Subtest: manufacturing-analyze: one api_key usage row with correct identity and no content
+ok 442 - manufacturing-analyze: one api_key usage row with correct identity and no content
+  ---
+  duration_ms: 1.2391
+  type: 'test'
+  ...
+# Subtest: manufacturing-analyze: one shared usage row with correct identity and no content
+ok 443 - manufacturing-analyze: one shared usage row with correct identity and no content
+  ---
+  duration_ms: 1.1239
+  type: 'test'
+  ...
+# Subtest: manufacturing-analyze: usage storage rejection and throw both preserve complete endpoint response
+ok 444 - manufacturing-analyze: usage storage rejection and throw both preserve complete endpoint response
+  ---
+  duration_ms: 1.5294
+  type: 'test'
+  ...
+# Subtest: manufacturing-analyze: non-2xx Anthropic response still meters exactly once
+ok 445 - manufacturing-analyze: non-2xx Anthropic response still meters exactly once
+  ---
+  duration_ms: 1.1109
+  type: 'test'
+  ...
+# Subtest: manufacturing-analyze: Anthropic network exception does not meter
+ok 446 - manufacturing-analyze: Anthropic network exception does not meter
+  ---
+  duration_ms: 0.6003
+  type: 'test'
+  ...
+# Subtest: manufacturing-recommend: one user usage row with correct identity and no content
+ok 447 - manufacturing-recommend: one user usage row with correct identity and no content
+  ---
+  duration_ms: 1.6356
+  type: 'test'
+  ...
+# Subtest: manufacturing-recommend: one api_key usage row with correct identity and no content
+ok 448 - manufacturing-recommend: one api_key usage row with correct identity and no content
+  ---
+  duration_ms: 0.8118
+  type: 'test'
+  ...
+# Subtest: manufacturing-recommend: one shared usage row with correct identity and no content
+ok 449 - manufacturing-recommend: one shared usage row with correct identity and no content
+  ---
+  duration_ms: 0.9047
+  type: 'test'
+  ...
+# Subtest: manufacturing-recommend: usage storage rejection and throw both preserve complete endpoint response
+ok 450 - manufacturing-recommend: usage storage rejection and throw both preserve complete endpoint response
+  ---
+  duration_ms: 1.9784
+  type: 'test'
+  ...
+# Subtest: manufacturing-recommend: non-2xx Anthropic response still meters exactly once
+ok 451 - manufacturing-recommend: non-2xx Anthropic response still meters exactly once
+  ---
+  duration_ms: 1.0106
+  type: 'test'
+  ...
+# Subtest: manufacturing-recommend: Anthropic network exception does not meter
+ok 452 - manufacturing-recommend: Anthropic network exception does not meter
+  ---
+  duration_ms: 0.6034
+  type: 'test'
+  ...
+# Subtest: company-detail: one user usage row with correct identity and no content
+ok 453 - company-detail: one user usage row with correct identity and no content
+  ---
+  duration_ms: 2.6986
+  type: 'test'
+  ...
+# Subtest: company-detail: one api_key usage row with correct identity and no content
+ok 454 - company-detail: one api_key usage row with correct identity and no content
+  ---
+  duration_ms: 1.2641
+  type: 'test'
+  ...
+# Subtest: company-detail: one shared usage row with correct identity and no content
+ok 455 - company-detail: one shared usage row with correct identity and no content
+  ---
+  duration_ms: 1.1233
+  type: 'test'
+  ...
+# Subtest: company-detail: usage storage rejection and throw both preserve complete endpoint response
+ok 456 - company-detail: usage storage rejection and throw both preserve complete endpoint response
+  ---
+  duration_ms: 2.0611
+  type: 'test'
+  ...
+# Subtest: recordUsage strips non-allowlisted keys and non-primitive values; hash fallback is unchanged
+ok 457 - recordUsage strips non-allowlisted keys and non-primitive values; hash fallback is unchanged
+  ---
+  duration_ms: 1.5941
+  type: 'test'
+  ...
+# Subtest: static guard: every requireAuth call awaits; business 10, auth actions 2, total 12
+ok 458 - static guard: every requireAuth call awaits; business 10, auth actions 2, total 12
+  ---
+  duration_ms: 12.2461
+  type: 'test'
+  ...
+# Subtest: restricted sources match main 2675eb5 exactly after only explicitly permitted edits
+ok 459 - restricted sources match main 2675eb5 exactly after only explicitly permitted edits
+  ---
+  duration_ms: 852.6123
+  type: 'test'
+  ...
+# Subtest: 旅宿觀光 matches solution text with an empty iv
+ok 460 - 旅宿觀光 matches solution text with an empty iv
+  ---
+  duration_ms: 1.7239
+  type: 'test'
+  ...
+# Subtest: 製造業 matches solution text with an empty iv
+ok 461 - 製造業 matches solution text with an empty iv
+  ---
+  duration_ms: 0.2154
+  type: 'test'
+  ...
+# Subtest: 醫療照護 matches solution text with an empty iv
+ok 462 - 醫療照護 matches solution text with an empty iv
+  ---
+  duration_ms: 0.1518
+  type: 'test'
+  ...
+# Subtest: 建築營造 matches solution text with an empty iv
+ok 463 - 建築營造 matches solution text with an empty iv
+  ---
+  duration_ms: 0.1464
+  type: 'test'
+  ...
+# Subtest: 文化創意 matches solution text with an empty iv
+ok 464 - 文化創意 matches solution text with an empty iv
+  ---
+  duration_ms: 0.1685
+  type: 'test'
+  ...
+# Subtest: English acronyms require uppercase and word boundaries
+ok 465 - English acronyms require uppercase and word boundaries
+  ---
+  duration_ms: 0.5823
+  type: 'test'
+  ...
+# Subtest: missing fields are safe and unknown verticals do not exclude solutions
+ok 466 - missing fields are safe and unknown verticals do not exclude solutions
+  ---
+  duration_ms: 0.2906
+  type: 'test'
+  ...
+# Subtest: the page keeps either selected vertical and still applies its other filters
+ok 467 - the page keeps either selected vertical and still applies its other filters
+  ---
+  duration_ms: 5.517
+  type: 'test'
+  ...
+# Subtest: target industry earns one boost using the shared vocabulary and word boundaries
+ok 468 - target industry earns one boost using the shared vocabulary and word boundaries
+  ---
+  duration_ms: 0.5578
+  type: 'test'
+  ...
+# Subtest: a vertical alone triggers relevance sorting without changing results or price ordering
+ok 469 - a vertical alone triggers relevance sorting without changing results or price ordering
+  ---
+  duration_ms: 3.6201
+  type: 'test'
+  ...
+# (node:24348) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/_lib/auth.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: seven-day HMAC tokens match the existing password gate format
+ok 470 - seven-day HMAC tokens match the existing password gate format
+  ---
+  duration_ms: 17.5591
+  type: 'test'
+  ...
+# Subtest: login rejects malformed payloads and wrong passwords without touching data
+ok 471 - login rejects malformed payloads and wrong passwords without touching data
+  ---
+  duration_ms: 47.9468
+  type: 'test'
+  ...
+# Subtest: missing, expired and tampered tokens return no data and never query Supabase
+ok 472 - missing, expired and tampered tokens return no data and never query Supabase
+  ---
+  duration_ms: 18.7786
+  type: 'test'
+  ...
+# Subtest: service-role read pagination is complete, retains IDs and reflects updates
+ok 473 - service-role read pagination is complete, retains IDs and reflects updates
+  ---
+  duration_ms: 17.3928
+  type: 'test'
+  ...
+# Subtest: upstream failure fails closed without leaking service credentials or partial data
+ok 474 - upstream failure fails closed without leaking service credentials or partial data
+  ---
+  duration_ms: 2.4378
+  type: 'test'
+  ...
+# Subtest: AI shares show reviewed pending ranges and handle missing/zero denominators
+ok 475 - AI shares show reviewed pending ranges and handle missing/zero denominators
+  ---
+  duration_ms: 1.5656
+  type: 'test'
+  ...
+# Subtest: real booleans drive heatmap, dot matrix and first-wave selection
+ok 476 - real booleans drive heatmap, dot matrix and first-wave selection
+  ---
+  duration_ms: 31.8135
+  type: 'test'
+  ...
+# Subtest: profiles produce two tables with eight platforms, nine dimensions, safe notes and dates
+ok 477 - profiles produce two tables with eight platforms, nine dimensions, safe notes and dates
+  ---
+  duration_ms: 1.7955
+  type: 'test'
+  ...
+# Subtest: CORS accepts only the exact production origin and rejects all preview origins
+ok 478 - CORS accepts only the exact production origin and rejects all preview origins
+  ---
+  duration_ms: 2.5084
+  type: 'test'
+  ...
+# Subtest: CORS preflight allows only the endpoint method and explicit authentication/content headers
+ok 479 - CORS preflight allows only the endpoint method and explicit authentication/content headers
+  ---
+  duration_ms: 1.8898
+  type: 'test'
+  ...
+# Subtest: all four negative-auth cases stay 401 without data for production and requests without Origin
+ok 480 - all four negative-auth cases stay 401 without data for production and requests without Origin
+  ---
+  duration_ms: 7.8164
+  type: 'test'
+  ...
+# Subtest: no token: no requests, no numbers or data in the dashboard DOM
+ok 481 - no token: no requests, no numbers or data in the dashboard DOM
+  ---
+  duration_ms: 6.7941
+  type: 'test'
+  ...
+# Subtest: frontend login and data requests go directly to Edge with no cookies or API key
+ok 482 - frontend login and data requests go directly to Edge with no cookies or API key
+  ---
+  duration_ms: 14.3195
+  type: 'test'
+  ...
+# Subtest: expired or rejected token: return to password screen and erase localStorage
+ok 483 - expired or rejected token: return to password screen and erase localStorage
+  ---
+  duration_ms: 4.3952
+  type: 'test'
+  ...
+# Subtest: authenticated data appears only after verification; expiry erases all rendered data
+ok 484 - authenticated data appears only after verification; expiry erases all rendered data
+  ---
+  duration_ms: 4.4172
+  type: 'test'
+  ...
+# Subtest: logout while a data request is in flight cannot redisplay a stale response
+ok 485 - logout while a data request is in flight cannot redisplay a stale response
+  ---
+  duration_ms: 5.83
+  type: 'test'
+  ...
+# Subtest: leaving the page clears data and cancels any in-flight rendering
+ok 486 - leaving the page clears data and cancels any in-flight rendering
+  ---
+  duration_ms: 11.4879
+  type: 'test'
+  ...
+# Subtest: reference view switches, pair filters, search and sortable columns compose
+ok 487 - reference view switches, pair filters, search and sortable columns compose
+  ---
+  duration_ms: 2.1404
+  type: 'test'
+  ...
+# Subtest: reference summary, warning, AI badges and static next steps retain their meaning
+ok 488 - reference summary, warning, AI badges and static next steps retain their meaning
+  ---
+  duration_ms: 0.7247
+  type: 'test'
+  ...
+# Subtest: heatmap cells expose keyboard buttons, symmetric selection and disabled empty intersections
+ok 489 - heatmap cells expose keyboard buttons, symmetric selection and disabled empty intersections
+  ---
+  duration_ms: 1.123
+  type: 'test'
+  ...
+# Subtest: frontend heatmap, view, chip and column handlers update the vendor list
+ok 490 - frontend heatmap, view, chip and column handlers update the vendor list
+  ---
+  duration_ms: 7.9443
+  type: 'test'
+  ...
+# Subtest: invitation labels are authoritative even when counts contradict historical thresholds
+ok 491 - invitation labels are authoritative even when counts contradict historical thresholds
+  ---
+  duration_ms: 0.5236
+  type: 'test'
+  ...
+# Subtest: missing or invalid invitation tiers show unknown cumulative KPIs without inferring a tier
+ok 492 - missing or invalid invitation tiers show unknown cumulative KPIs without inferring a tier
+  ---
+  duration_ms: 1.7429
+  type: 'test'
+  ...
+# Subtest: exclusive invitation tiers partition cross-platform vendors and produce cumulative cards
+ok 493 - exclusive invitation tiers partition cross-platform vendors and produce cumulative cards
+  ---
+  duration_ms: 0.6189
+  type: 'test'
+  ...
+# Subtest: trial caps the top bucket, splits platform counts, and accumulates down to all cross-platform vendors
+ok 494 - trial caps the top bucket, splits platform counts, and accumulates down to all cross-platform vendors
+  ---
+  duration_ms: 0.5732
+  type: 'test'
+  ...
+# Subtest: tier sorting, exclusive filters, search, pair filters and pagination compose
+ok 495 - tier sorting, exclusive filters, search, pair filters and pagination compose
+  ---
+  duration_ms: 1.5735
+  type: 'test'
+  ...
+# Subtest: dedicated tier cells escape database reasons and labels including attribute injection
+ok 496 - dedicated tier cells escape database reasons and labels including attribute injection
+  ---
+  duration_ms: 0.3555
+  type: 'test'
+  ...
+# Subtest: seven platform source badges classify three survey and four database sources exactly
+ok 497 - seven platform source badges classify three survey and four database sources exactly
+  ---
+  duration_ms: 0.9987
+  type: 'test'
+  ...
+# Subtest: missing survey names warn with exact missing names and leave static scope notes intact
+ok 498 - missing survey names warn with exact missing names and leave static scope notes intact
+  ---
+  duration_ms: 0.878
+  type: 'test'
+  ...
+# Subtest: missing platform names return escaped plain text and never classify unknown vendor columns
+ok 499 - missing platform names return escaped plain text and never classify unknown vendor columns
+  ---
+  duration_ms: 0.8159
+  type: 'test'
+  ...
+# Subtest: coverage explanations use plain platform names without source badges
+ok 500 - coverage explanations use plain platform names without source badges
+  ---
+  duration_ms: 0.2107
+  type: 'test'
+  ...
+# Subtest: AI methods and nonzero missing-ID counts are generated dynamically without duplicated notes
+ok 501 - AI methods and nonzero missing-ID counts are generated dynamically without duplicated notes
+  ---
+  duration_ms: 0.435
+  type: 'test'
+  ...
+# Subtest: data response timestamps use fixed Taipei minute format including midnight and date rollover
+ok 502 - data response timestamps use fixed Taipei minute format including midnight and date rollover
+  ---
+  duration_ms: 0.6647
+  type: 'test'
+  ...
+# Subtest: frontend wave controls, default sorting and trial section render together and refresh from new tiers
+ok 503 - frontend wave controls, default sorting and trial section render together and refresh from new tiers
+  ---
+  duration_ms: 14.8064
+  type: 'test'
+  ...
+# Subtest: frontend puts version warning above KPI and preserves notes when a survey name is absent
+ok 504 - frontend puts version warning above KPI and preserves notes when a survey name is absent
+  ---
+  duration_ms: 5.0246
+  type: 'test'
+  ...
+# Subtest: new public notes and labels contain no personal, client or database identifiers
+ok 505 - new public notes and labels contain no personal, client or database identifiers
+  ---
+  duration_ms: 3.2038
+  type: 'test'
+  ...
+# (node:13848) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/api/solutions.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cloud marketplace plus III survey counts only one evidenced program
+ok 506 - cloud marketplace plus III survey counts only one evidenced program
+  ---
+  duration_ms: 7.0398
+  type: 'test'
+  ...
+# Subtest: government platform listings and procurement qualification do not add programs
+ok 507 - government platform listings and procurement qualification do not add programs
+  ---
+  duration_ms: 1.8738
+  type: 'test'
+  ...
+# Subtest: two evidenced programs survive while SME platform is excluded
+ok 508 - two evidenced programs survive while SME platform is excluded
+  ---
+  duration_ms: 1.4714
+  type: 'test'
+  ...
+# Subtest: all six allowed names count; all four excluded names and future names do not
+ok 509 - all six allowed names count; all four excluded names and future names do not
+  ---
+  duration_ms: 1.5616
+  type: 'test'
+  ...
+# Subtest: only excluded or unknown sources return zero and an empty detail list
+ok 510 - only excluded or unknown sources return zero and an empty detail list
+  ---
+  duration_ms: 1.0042
+  type: 'test'
+  ...
+# Subtest: deduplicates trimmed names without normalizing 台 to 臺
+ok 511 - deduplicates trimmed names without normalizing 台 to 臺
+  ---
+  duration_ms: 1.0535
+  type: 'test'
+  ...
+# Subtest: existing query excludes confirmed retired prefixes but retains suspected retirement and NULL
+ok 512 - existing query excludes confirmed retired prefixes but retains suspected retirement and NULL
+  ---
+  duration_ms: 1.0234
+  type: 'test'
+  ...
+# Subtest: unlinked companies and empty sources cannot contribute to another company
+ok 513 - unlinked companies and empty sources cannot contribute to another company
+  ---
+  duration_ms: 1.0691
+  type: 'test'
+  ...
+# Subtest: p labels and solution rows remain present even when sources do not count
+ok 514 - p labels and solution rows remain present even when sources do not count
+  ---
+  duration_ms: 1.1832
+  type: 'test'
+  ...
+# Subtest: legacy Airtable source flag is ignored; the same Supabase program evidence is returned
+ok 515 - legacy Airtable source flag is ignored; the same Supabase program evidence is returned
+  ---
+  duration_ms: 1.1988
+  type: 'test'
+  ...
+# Subtest: agricultural digital hall alone keeps its label and counts once
+ok 516 - agricultural digital hall alone keeps its label and counts once
+  ---
+  duration_ms: 2.0543
+  type: 'test'
+  ...
+# Subtest: agricultural AI hall alone keeps its label and counts once
+ok 517 - agricultural AI hall alone keeps its label and counts once
+  ---
+  duration_ms: 0.9894
+  type: 'test'
+  ...
+# Subtest: both agricultural halls count once with digital input first: true
+ok 518 - both agricultural halls count once with digital input first: true
+  ---
+  duration_ms: 0.9588
+  type: 'test'
+  ...
+# Subtest: agricultural group retains its first position with digital input first: true
+ok 519 - agricultural group retains its first position with digital input first: true
+  ---
+  duration_ms: 2.3553
+  type: 'test'
+  ...
+# Subtest: agricultural group follows an earlier program with digital input first: true
+ok 520 - agricultural group follows an earlier program with digital input first: true
+  ---
+  duration_ms: 1.0605
+  type: 'test'
+  ...
+# Subtest: both agricultural halls count once with digital input first: false
+ok 521 - both agricultural halls count once with digital input first: false
+  ---
+  duration_ms: 0.9404
+  type: 'test'
+  ...
+# Subtest: agricultural group retains its first position with digital input first: false
+ok 522 - agricultural group retains its first position with digital input first: false
+  ---
+  duration_ms: 0.7491
+  type: 'test'
+  ...
+# Subtest: agricultural group follows an earlier program with digital input first: false
+ok 523 - agricultural group follows an earlier program with digital input first: false
+  ---
+  duration_ms: 0.9424
+  type: 'test'
+  ...
+# Subtest: AI hall does not allow excluded, unknown or display-only source names
+ok 524 - AI hall does not allow excluded, unknown or display-only source names
+  ---
+  duration_ms: 6.7834
+  type: 'test'
+  ...
+# Subtest: all eight allowed source names form exactly seven ordered program groups
+ok 525 - all eight allowed source names form exactly seven ordered program groups
+  ---
+  duration_ms: 0.9866
+  type: 'test'
+  ...
+# Subtest: rainforest keeps its exact source label and counts one evidenced program per company
+ok 526 - rainforest keeps its exact source label and counts one evidenced program per company
+  ---
+  duration_ms: 1.1986
+  type: 'test'
+  ...
+# Subtest: agricultural hall grouping stays within each linked company
+ok 527 - agricultural hall grouping stays within each linked company
+  ---
+  duration_ms: 0.9926
+  type: 'test'
+  ...
+# Subtest: public copy uses the current database brand
+ok 528 - public copy uses the current database brand
+  ---
+  duration_ms: 45.1267
+  type: 'test'
+  ...
+# [sf-mcp] search_companies 失敗： 資本額涵蓋率查詢未回傳計數
+# (node:16364) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: standalone Edge Function imports only npm/jsr packages, with no local or dynamic imports
+ok 529 - standalone Edge Function imports only npm/jsr packages, with no local or dynamic imports
+  ---
+  duration_ms: 4.2705
+  type: 'test'
+  ...
+# Subtest: browser and inline MCP definitions independently load identical placeholder lists and behavior
+ok 530 - browser and inline MCP definitions independently load identical placeholder lists and behavior
+  ---
+  duration_ms: 4.3252
+  type: 'test'
+  ...
+# Subtest: eight real SDK registrations advertise Chinese title and object output schemas
+ok 531 - eight real SDK registrations advertise Chinese title and object output schemas
+  ---
+  duration_ms: 58.1578
+  type: 'test'
+  ...
+# Subtest: real SDK HTTP tools/list and tools/call preserve structured/text responses
+ok 532 - real SDK HTTP tools/list and tools/call preserve structured/text responses
+  ---
+  duration_ms: 126.3566
+  type: 'test'
+  ...
+# Subtest: describe_data: success validates against actual outputSchema; touch exactly once before queries
+ok 533 - describe_data: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 26.1879
+  type: 'test'
+  ...
+# Subtest: search_solutions: success validates against actual outputSchema; touch exactly once before queries
+ok 534 - search_solutions: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 11.7052
+  type: 'test'
+  ...
+# Subtest: search_companies: success validates against actual outputSchema; touch exactly once before queries
+ok 535 - search_companies: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 7.5514
+  type: 'test'
+  ...
+# Subtest: get_solution: success validates against actual outputSchema; touch exactly once before queries
+ok 536 - get_solution: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 12.5627
+  type: 'test'
+  ...
+# Subtest: get_solutions: success validates against actual outputSchema; touch exactly once before queries
+ok 537 - get_solutions: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 12.9607
+  type: 'test'
+  ...
+# Subtest: data_status: success validates against actual outputSchema; touch exactly once before queries
+ok 538 - data_status: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 8.153
+  type: 'test'
+  ...
+# Subtest: whoami: success validates against actual outputSchema; touch exactly once before queries
+ok 539 - whoami: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 5.5498
+  type: 'test'
+  ...
+# Subtest: count_solutions: success validates against actual outputSchema; touch exactly once before queries
+ok 540 - count_solutions: success validates against actual outputSchema; touch exactly once before queries
+  ---
+  duration_ms: 5.6195
+  type: 'test'
+  ...
+# Subtest: search_solutions: one search RPC with city=undefined, global totals and page-only enrichment
+ok 541 - search_solutions: one search RPC with city=undefined, global totals and page-only enrichment
+  ---
+  duration_ms: 8.4468
+  type: 'test'
+  ...
+# Subtest: search_solutions: one search RPC with city=["台北市"], global totals and page-only enrichment
+ok 542 - search_solutions: one search RPC with city=["台北市"], global totals and page-only enrichment
+  ---
+  duration_ms: 16.1259
+  type: 'test'
+  ...
+# Subtest: search_companies: one RPC, totals beyond former cap, sentinel excluded, per-company counts not five previews
+ok 543 - search_companies: one RPC, totals beyond former cap, sentinel excluded, per-company counts not five previews
+  ---
+  duration_ms: 8.1229
+  type: 'test'
+  ...
+# Subtest: company count-only sentinel preserves totals, including empty out-of-range page
+ok 544 - company count-only sentinel preserves totals, including empty out-of-range page
+  ---
+  duration_ms: 11.446
+  type: 'test'
+  ...
+# Subtest: normal_only wins, forwarded unchanged; notes retain city, conflict, partial failure and suspect instruction in <=3 entries
+ok 545 - normal_only wins, forwarded unchanged; notes retain city, conflict, partial failure and suspect instruction in <=3 entries
+  ---
+  duration_ms: 14.7409
+  type: 'test'
+  ...
+# Subtest: include_delisted scope does not mislabel confirmed delisted as normal in summary
+ok 546 - include_delisted scope does not mislabel confirmed delisted as normal in summary
+  ---
+  duration_ms: 7.3123
+  type: 'test'
+  ...
+# Subtest: no next page at final row; omit empty summary context and unknown clause
+ok 547 - no next page at final row; omit empty summary context and unknown clause
+  ---
+  duration_ms: 15.5091
+  type: 'test'
+  ...
+# Subtest: zero result is not error and suggests next step: {"keyword":"入住自動化"}
+ok 548 - zero result is not error and suggests next step: {"keyword":"入住自動化"}
+  ---
+  duration_ms: 6.5814
+  type: 'test'
+  ...
+# Subtest: zero result is not error and suggests next step: {"city":["臺北市"]}
+ok 549 - zero result is not error and suggests next step: {"city":["臺北市"]}
+  ---
+  duration_ms: 5.2197
+  type: 'test'
+  ...
+# Subtest: zero result is not error and suggests next step: {"category":["資安"],"program":["來源"],"max_price":0,"is_ai":false,"is_gov":true,"is_startup":false}
+ok 550 - zero result is not error and suggests next step: {"category":["資安"],"program":["來源"],"max_price":0,"is_ai":false,"is_gov":true,"is_startup":false}
+  ---
+  duration_ms: 6.9924
+  type: 'test'
+  ...
+# Subtest: zero result is not error and suggests next step: {"normal_only":true}
+ok 551 - zero result is not error and suggests next step: {"normal_only":true}
+  ---
+  duration_ms: 5.008
+  type: 'test'
+  ...
+# Subtest: zero companies keeps city unknown count and suggests unknown records
+ok 552 - zero companies keeps city unknown count and suggests unknown records
+  ---
+  duration_ms: 7.8425
+  type: 'test'
+  ...
+# Subtest: solution empty RPC page reports counting limitation without extra RPC
+ok 553 - solution empty RPC page reports counting limitation without extra RPC
+  ---
+  duration_ms: 8.6243
+  type: 'test'
+  ...
+# Subtest: handler error is sanitized Chinese JSON; actual SDK skips output validation for isError
+ok 554 - handler error is sanitized Chinese JSON; actual SDK skips output validation for isError
+  ---
+  duration_ms: 6.9737
+  type: 'test'
+  ...
+# Subtest: handler failure logs the actual error only to console, not to the user response
+ok 555 - handler failure logs the actual error only to console, not to the user response
+  ---
+  duration_ms: 4.8207
+  type: 'test'
+  ...
+# Subtest: non-Error handler failure is logged using String(err), while response remains sanitized
+ok 556 - non-Error handler failure is logged using String(err), while response remains sanitized
+  ---
+  duration_ms: 4.1309
+  type: 'test'
+  ...
+# Subtest: touch fail-open / observe-only: {"touch":{"error":{"message":"private"},"data":null}}
+ok 557 - touch fail-open / observe-only: {"touch":{"error":{"message":"private"},"data":null}}
+  ---
+  duration_ms: 15.7077
+  type: 'test'
+  ...
+# Subtest: touch fail-open / observe-only: {"throwTouch":true}
+ok 558 - touch fail-open / observe-only: {"throwTouch":true}
+  ---
+  duration_ms: 7.0373
+  type: 'test'
+  ...
+# Subtest: touch fail-open / observe-only: {"touch":{"data":[{"over_limit":true,"limit_per_minute":30}],"error":null}}
+ok 559 - touch fail-open / observe-only: {"touch":{"data":[{"over_limit":true,"limit_per_minute":30}],"error":null}}
+  ---
+  duration_ms: 6.0056
+  type: 'test'
+  ...
+# Subtest: injected enforce=true blocks before handler, with deterministic retry seconds
+ok 560 - injected enforce=true blocks before handler, with deterministic retry seconds
+  ---
+  duration_ms: 10.7523
+  type: 'test'
+  ...
+# Subtest: describe topics index/default, all and every section preserve v1.1 except specified edits
+ok 561 - describe topics index/default, all and every section preserve v1.1 except specified edits
+  ---
+  duration_ms: 597.8857
+  type: 'test'
+  ...
+# Subtest: three handlers without capital retain query/body logic
+ok 562 - three handlers without capital retain query/body logic
+  ---
+  duration_ms: 310.6223
+  type: 'test'
+  ...
+# Subtest: migration hash pinned, skill exact appendix hash, old scanning removed, no business writes/private RPC
+ok 563 - migration hash pinned, skill exact appendix hash, old scanning removed, no business writes/private RPC
+  ---
+  duration_ms: 4.0492
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: null
+ok 564 - all four name outputs and actual schemas: null
+  ---
+  duration_ms: 37.87
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: undefined
+ok 565 - all four name outputs and actual schemas: undefined
+  ---
+  duration_ms: 19.7209
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: ""
+ok 566 - all four name outputs and actual schemas: ""
+  ---
+  duration_ms: 56.046
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "  "
+ok 567 - all four name outputs and actual schemas: "  "
+  ---
+  duration_ms: 23.2845
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "缺"
+ok 568 - all four name outputs and actual schemas: "缺"
+  ---
+  duration_ms: 39.3928
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: " 缺 "
+ok 569 - all four name outputs and actual schemas: " 缺 "
+  ---
+  duration_ms: 64.463
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "缺漏"
+ok 570 - all four name outputs and actual schemas: "缺漏"
+  ---
+  duration_ms: 33.4954
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "待補"
+ok 571 - all four name outputs and actual schemas: "待補"
+  ---
+  duration_ms: 21.4396
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "無"
+ok 572 - all four name outputs and actual schemas: "無"
+  ---
+  duration_ms: 28.1051
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "-"
+ok 573 - all four name outputs and actual schemas: "-"
+  ---
+  duration_ms: 119.0674
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "—"
+ok 574 - all four name outputs and actual schemas: "—"
+  ---
+  duration_ms: 27.3803
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "N/A"
+ok 575 - all four name outputs and actual schemas: "N/A"
+  ---
+  duration_ms: 60.2662
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "NA"
+ok 576 - all four name outputs and actual schemas: "NA"
+  ---
+  duration_ms: 69.0758
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "null"
+ok 577 - all four name outputs and actual schemas: "null"
+  ---
+  duration_ms: 112.725
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "?"
+ok 578 - all four name outputs and actual schemas: "?"
+  ---
+  duration_ms: 49.7025
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "？"
+ok 579 - all four name outputs and actual schemas: "？"
+  ---
+  duration_ms: 31.1909
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "律果簽"
+ok 580 - all four name outputs and actual schemas: "律果簽"
+  ---
+  duration_ms: 23.495
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "HackMD"
+ok 581 - all four name outputs and actual schemas: "HackMD"
+  ---
+  duration_ms: 19.4288
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: "AI"
+ok 582 - all four name outputs and actual schemas: "AI"
+  ---
+  duration_ms: 22.9196
+  type: 'test'
+  ...
+# Subtest: all four name outputs and actual schemas: " AI "
+ok 583 - all four name outputs and actual schemas: " AI "
+  ---
+  duration_ms: 26.5071
+  type: 'test'
+  ...
+# Subtest: describe_data: 42501 denies access before any query or handler and logs server-side
+ok 584 - describe_data: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 3.9022
+  type: 'test'
+  ...
+# Subtest: search_solutions: 42501 denies access before any query or handler and logs server-side
+ok 585 - search_solutions: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 15.9907
+  type: 'test'
+  ...
+# Subtest: search_companies: 42501 denies access before any query or handler and logs server-side
+ok 586 - search_companies: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 5.7299
+  type: 'test'
+  ...
+# Subtest: get_solution: 42501 denies access before any query or handler and logs server-side
+ok 587 - get_solution: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 10.9737
+  type: 'test'
+  ...
+# Subtest: get_solutions: 42501 denies access before any query or handler and logs server-side
+ok 588 - get_solutions: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 5.053
+  type: 'test'
+  ...
+# Subtest: data_status: 42501 denies access before any query or handler and logs server-side
+ok 589 - data_status: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 5.3876
+  type: 'test'
+  ...
+# Subtest: whoami: 42501 denies access before any query or handler and logs server-side
+ok 590 - whoami: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 4.3237
+  type: 'test'
+  ...
+# Subtest: count_solutions: 42501 denies access before any query or handler and logs server-side
+ok 591 - count_solutions: 42501 denies access before any query or handler and logs server-side
+  ---
+  duration_ms: 4.8053
+  type: 'test'
+  ...
+# Subtest: summary city text uses official 臺 while RPC parameters and keyword stay unchanged
+ok 592 - summary city text uses official 臺 while RPC parameters and keyword stay unchanged
+  ---
+  duration_ms: 10.5616
+  type: 'test'
+  ...
+# Subtest: describe_data index uses the first complete sentence, not a list heading fragment
+ok 593 - describe_data index uses the first complete sentence, not a list heading fragment
+  ---
+  duration_ms: 4.5168
+  type: 'test'
+  ...
+# Subtest: name display preserves RPC page order, scores, totals and request parameters
+ok 594 - name display preserves RPC page order, scores, totals and request parameters
+  ---
+  duration_ms: 4.7273
+  type: 'test'
+  ...
+# Subtest: capital schema is limited to search_companies and validates bounds
+ok 595 - capital schema is limited to search_companies and validates bounds
+  ---
+  duration_ms: 4.7784
+  type: 'test'
+  ...
+# Subtest: capital bounds and sorting reach the DB with city, normal_only and pagination
+ok 596 - capital bounds and sorting reach the DB with city, normal_only and pagination
+  ---
+  duration_ms: 4.636
+  type: 'test'
+  ...
+# Subtest: capital remains null through search and both detail tools
+ok 597 - capital remains null through search and both detail tools
+  ---
+  duration_ms: 21.5144
+  type: 'test'
+  ...
+# Subtest: capital remains 0 through search and both detail tools
+ok 598 - capital remains 0 through search and both detail tools
+  ---
+  duration_ms: 26.4158
+  type: 'test'
+  ...
+# Subtest: capital remains 100000000 through search and both detail tools
+ok 599 - capital remains 100000000 through search and both detail tools
+  ---
+  duration_ms: 20.1368
+  type: 'test'
+  ...
+# Subtest: capital unknown count survives empty pages and counts remain server totals
+ok 600 - capital unknown count survives empty pages and counts remain server totals
+  ---
+  duration_ms: 4.6363
+  type: 'test'
+  ...
+# Subtest: coverage refreshes for every call, includes zero as known and handles empty denominator
+ok 601 - coverage refreshes for every call, includes zero as known and handles empty denominator
+  ---
+  duration_ms: 13.1102
+  type: 'test'
+  ...
+# Subtest: missing coverage fails without publishing capital with fabricated disclosure
+ok 602 - missing coverage fails without publishing capital with fabricated disclosure
+  ---
+  duration_ms: 5.3743
+  type: 'test'
+  ...
+# Subtest: unaffected search and missing detail results do not fetch or expose capital
+ok 603 - unaffected search and missing detail results do not fetch or expose capital
+  ---
+  duration_ms: 15.0409
+  type: 'test'
+  ...
+# Subtest: describe_data capital topic and index disclose definition and denominator
+ok 604 - describe_data capital topic and index disclose definition and denominator
+  ---
+  duration_ms: 10.2379
+  type: 'test'
+  ...
+# Subtest: capital migration executes in PostgreSQL with legacy parity, DB filtering, sorting and live coverage
+    # Subtest: six legacy queries preserve every old column, row and order
+    ok 1 - six legacy queries preserve every old column, row and order
+      ---
+      duration_ms: 43.1255
+      type: 'test'
+      ...
+    # Subtest: bounds filter before counts and pagination; full-table scope differs
+    ok 2 - bounds filter before counts and pagination; full-table scope differs
+      ---
+      duration_ms: 35.0466
+      type: 'test'
+      ...
+    # Subtest: sorting is global, stable across pages, NULL last; previews remain capped at five
+    ok 3 - sorting is global, stable across pages, NULL last; previews remain capped at five
+      ---
+      duration_ms: 10.863
+      type: 'test'
+      ...
+    # Subtest: sentinel preserves totals and unknowns for empty and out-of-range pages
+    ok 4 - sentinel preserves totals and unknowns for empty and out-of-range pages
+      ---
+      duration_ms: 7.6721
+      type: 'test'
+      ...
+    # Subtest: coverage counts all companies, counts zero, refreshes after isolated test update
+    ok 5 - coverage counts all companies, counts zero, refreshes after isolated test update
+      ---
+      duration_ms: 2.9069
+      type: 'test'
+      ...
+    # Subtest: anonymous denied, authenticated read-only invoker allowed, overload removed
+    ok 6 - anonymous denied, authenticated read-only invoker allowed, overload removed
+      ---
+      duration_ms: 8.1889
+      type: 'test'
+      ...
+    # Subtest: all handoff verification queries are SELECT statements and execute before deployment
+    ok 7 - all handoff verification queries are SELECT statements and execute before deployment
+      ---
+      duration_ms: 21.2846
+      type: 'test'
+      ...
+    1..7
+ok 605 - capital migration executes in PostgreSQL with legacy parity, DB filtering, sorting and live coverage
+  ---
+  duration_ms: 4162.7596
+  type: 'test'
+  ...
+# (node:14624) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: quota migration checks grants and defaults, isolates accounts and aggregates by Taipei day and tool
+ok 606 - quota migration checks grants and defaults, isolates accounts and aggregates by Taipei day and tool
+  ---
+  duration_ms: 4030.7191
+  type: 'test'
+  ...
+# 自檢通過：白名單 2 筆，既有帳號預設 human／300，用量表 RLS 與函式權限正確
+# 資料筆數前後一致（solutions: 2，sf_mcp_users: 2）
+# Subtest: negative migrations fail self-check and roll back all schema changes
+    # Subtest: RLS
+    ok 1 - RLS
+      ---
+      duration_ms: 31.2242
+      type: 'test'
+      ...
+    # Subtest: SECURITY DEFINER
+    ok 2 - SECURITY DEFINER
+      ---
+      duration_ms: 16.6625
+      type: 'test'
+      ...
+    # Subtest: default table privileges
+    ok 3 - default table privileges
+      ---
+      duration_ms: 13.475
+      type: 'test'
+      ...
+    1..3
+ok 607 - negative migrations fail self-check and roll back all schema changes
+  ---
+  duration_ms: 1568.8502
+  type: 'test'
+  ...
+# 自檢失敗：sf_mcp_daily_usage 未啟用 RLS
+# 自檢失敗：sf_mcp_quota_check() 必須使用 SECURITY DEFINER
+# 自檢失敗：anon 有 sf_mcp_daily_usage 的直接存取權
+# Subtest: MCP calls with real local SQL stop at 300 rows and at an account-specific limit of 20
+ok 608 - MCP calls with real local SQL stop at 300 rows and at an account-specific limit of 20
+  ---
+  duration_ms: 1369.8546
+  type: 'test'
+  ...
+# 第 7 次查詢（第 301 筆）被擋。 今日查詢明細已達上限（300 筆），每日 00:00 重置。如有盤點需求，請洽資料維護者。
+# 第 3 次查詢（第 21 筆）被擋。 今日查詢明細已達上限（20 筆），每日 00:00 重置。如有盤點需求，請洽資料維護者。
+# (node:27748) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: over-limit check blocks all four detail handlers and skips consumption
+ok 609 - over-limit check blocks all four detail handlers and skips consumption
+  ---
+  duration_ms: 104.8787
+  type: 'test'
+  ...
+# Subtest: quota check 42501 blocks; other errors log and let the handler run
+ok 610 - quota check 42501 blocks; other errors log and let the handler run
+  ---
+  duration_ms: 33.092
+  type: 'test'
+  ...
+# Subtest: all eight successful handlers record exactly one call and their actual row usage
+ok 611 - all eight successful handlers record exactly one call and their actual row usage
+  ---
+  duration_ms: 116.2765
+  type: 'test'
+  ...
+# Subtest: handler failures skip consumption and consume failures keep the successful result
+ok 612 - handler failures skip consumption and consume failures keep the successful result
+  ---
+  duration_ms: 48.78
+  type: 'test'
+  ...
+# Subtest: offset caps and company page size validate, forward the limit and stop pagination at the boundary
+ok 613 - offset caps and company page size validate, forward the limit and stop pagination at the boundary
+  ---
+  duration_ms: 124.8991
+  type: 'test'
+  ...
+# Subtest: price ranges cover every boundary, lists omit exact values and details retain them
+ok 614 - price ranges cover every boundary, lists omit exact values and details retain them
+  ---
+  duration_ms: 6.9268
+  type: 'test'
+  ...
+# Subtest: whoami includes usage on success and omits it when quota lookup fails
+ok 615 - whoami includes usage on success and omits it when quota lookup fails
+  ---
+  duration_ms: 9.3701
+  type: 'test'
+  ...
+# Subtest: per-minute enforcement is on by default and runs before the daily check
+ok 616 - per-minute enforcement is on by default and runs before the daily check
+  ---
+  duration_ms: 35.6855
+  type: 'test'
+  ...
+# Subtest: missing name null uses the unified label
+ok 617 - missing name null uses the unified label
+  ---
+  duration_ms: 8.857
+  type: 'test'
+  ...
+# Subtest: missing name undefined uses the unified label
+ok 618 - missing name undefined uses the unified label
+  ---
+  duration_ms: 0.2521
+  type: 'test'
+  ...
+# Subtest: missing name "" uses the unified label
+ok 619 - missing name "" uses the unified label
+  ---
+  duration_ms: 0.172
+  type: 'test'
+  ...
+# Subtest: missing name "  " uses the unified label
+ok 620 - missing name "  " uses the unified label
+  ---
+  duration_ms: 0.1584
+  type: 'test'
+  ...
+# Subtest: missing name "缺" uses the unified label
+ok 621 - missing name "缺" uses the unified label
+  ---
+  duration_ms: 0.407
+  type: 'test'
+  ...
+# Subtest: missing name " 缺 " uses the unified label
+ok 622 - missing name " 缺 " uses the unified label
+  ---
+  duration_ms: 0.27
+  type: 'test'
+  ...
+# Subtest: missing name "缺漏" uses the unified label
+ok 623 - missing name "缺漏" uses the unified label
+  ---
+  duration_ms: 0.1386
+  type: 'test'
+  ...
+# Subtest: missing name "待補" uses the unified label
+ok 624 - missing name "待補" uses the unified label
+  ---
+  duration_ms: 0.1091
+  type: 'test'
+  ...
+# Subtest: missing name "無" uses the unified label
+ok 625 - missing name "無" uses the unified label
+  ---
+  duration_ms: 1.8372
+  type: 'test'
+  ...
+# Subtest: missing name "-" uses the unified label
+ok 626 - missing name "-" uses the unified label
+  ---
+  duration_ms: 0.3615
+  type: 'test'
+  ...
+# Subtest: missing name "—" uses the unified label
+ok 627 - missing name "—" uses the unified label
+  ---
+  duration_ms: 0.1259
+  type: 'test'
+  ...
+# Subtest: missing name "N/A" uses the unified label
+ok 628 - missing name "N/A" uses the unified label
+  ---
+  duration_ms: 0.1112
+  type: 'test'
+  ...
+# Subtest: missing name "NA" uses the unified label
+ok 629 - missing name "NA" uses the unified label
+  ---
+  duration_ms: 0.0599
+  type: 'test'
+  ...
+# Subtest: missing name "null" uses the unified label
+ok 630 - missing name "null" uses the unified label
+  ---
+  duration_ms: 0.0488
+  type: 'test'
+  ...
+# Subtest: missing name "?" uses the unified label
+ok 631 - missing name "?" uses the unified label
+  ---
+  duration_ms: 0.0924
+  type: 'test'
+  ...
+# Subtest: missing name "？" uses the unified label
+ok 632 - missing name "？" uses the unified label
+  ---
+  duration_ms: 0.0671
+  type: 'test'
+  ...
+# Subtest: provided name "律果簽" is preserved exactly
+ok 633 - provided name "律果簽" is preserved exactly
+  ---
+  duration_ms: 0.1927
+  type: 'test'
+  ...
+# Subtest: provided name "HackMD" is preserved exactly
+ok 634 - provided name "HackMD" is preserved exactly
+  ---
+  duration_ms: 0.114
+  type: 'test'
+  ...
+# Subtest: provided name "AI" is preserved exactly
+ok 635 - provided name "AI" is preserved exactly
+  ---
+  duration_ms: 0.0663
+  type: 'test'
+  ...
+# Subtest: provided name " AI " is preserved exactly
+ok 636 - provided name " AI " is preserved exactly
+  ---
+  duration_ms: 0.0862
+  type: 'test'
+  ...
+# Subtest: provided name "缺工管理" is preserved exactly
+ok 637 - provided name "缺工管理" is preserved exactly
+  ---
+  duration_ms: 0.0623
+  type: 'test'
+  ...
+# Subtest: provided name "NA 平台" is preserved exactly
+ok 638 - provided name "NA 平台" is preserved exactly
+  ---
+  duration_ms: 0.0734
+  type: 'test'
+  ...
+# Subtest: provided name "Null Analytics" is preserved exactly
+ok 639 - provided name "Null Analytics" is preserved exactly
+  ---
+  duration_ms: 0.064
+  type: 'test'
+  ...
+# Subtest: name A-Z keeps missing names last, stable, without sorting by the fallback label
+ok 640 - name A-Z keeps missing names last, stable, without sorting by the fallback label
+  ---
+  duration_ms: 18.5384
+  type: 'test'
+  ...
+# Subtest: all pages rendering solution names load the same helper and stylesheet
+ok 641 - all pages rendering solution names load the same helper and stylesheet
+  ---
+  duration_ms: 7.5119
+  type: 'test'
+  ...
+# Subtest: same-score groups put missing names last without changing relevance priority
+ok 642 - same-score groups put missing names last without changing relevance priority
+  ---
+  duration_ms: 1.4395
+  type: 'test'
+  ...
+# Subtest: price and company groups put missing names last without reordering the groups
+ok 643 - price and company groups put missing names last without reordering the groups
+  ---
+  duration_ms: 1.7629
+  type: 'test'
+  ...
+# Subtest: openROIModal normalizes stored names and preserves the missing style flag
+ok 644 - openROIModal normalizes stored names and preserves the missing style flag
+  ---
+  duration_ms: 4.3958
+  type: 'test'
+  ...
+# Subtest: company solution list button: null renders （名稱未提供） with correct missing style
+ok 645 - company solution list button: null renders （名稱未提供） with correct missing style
+  ---
+  duration_ms: 0.5347
+  type: 'test'
+  ...
+# Subtest: company solution list p: null renders （名稱未提供） with correct missing style
+ok 646 - company solution list p: null renders （名稱未提供） with correct missing style
+  ---
+  duration_ms: 0.2683
+  type: 'test'
+  ...
+# Subtest: company solution list button: "缺" renders （名稱未提供） with correct missing style
+ok 647 - company solution list button: "缺" renders （名稱未提供） with correct missing style
+  ---
+  duration_ms: 0.1427
+  type: 'test'
+  ...
+# Subtest: company solution list p: "缺" renders （名稱未提供） with correct missing style
+ok 648 - company solution list p: "缺" renders （名稱未提供） with correct missing style
+  ---
+  duration_ms: 0.1271
+  type: 'test'
+  ...
+# Subtest: company solution list button: "HackMD" renders HackMD with correct missing style
+ok 649 - company solution list button: "HackMD" renders HackMD with correct missing style
+  ---
+  duration_ms: 0.182
+  type: 'test'
+  ...
+# Subtest: company solution list p: "HackMD" renders HackMD with correct missing style
+ok 650 - company solution list p: "HackMD" renders HackMD with correct missing style
+  ---
+  duration_ms: 0.1563
+  type: 'test'
+  ...
+# Subtest: company solution list keeps the delisted filter and stable missing-last order within each source
+ok 651 - company solution list keeps the delisted filter and stable missing-last order within each source
+  ---
+  duration_ms: 0.5496
+  type: 'test'
+  ...
+# Subtest: source cards define exactly eleven distinct program types
+ok 652 - source cards define exactly eleven distinct program types
+  ---
+  duration_ms: 2.2859
+  type: 'test'
+  ...
+# Subtest: agri digital and AI halls each have a source card
+ok 653 - agri digital and AI halls each have a source card
+  ---
+  duration_ms: 0.2561
+  type: 'test'
+  ...
+# Subtest: rainforest has its own source card with the manual verification disclosure
+ok 654 - rainforest has its own source card with the manual verification disclosure
+  ---
+  duration_ms: 1.5215
+  type: 'test'
+  ...
+# Subtest: subtitle and structure source counts match the number of source cards
+ok 655 - subtitle and structure source counts match the number of source cards
+  ---
+  duration_ms: 0.4783
+  type: 'test'
+  ...
+# Subtest: unclassified note refers to the listed sources
+ok 656 - unclassified note refers to the listed sources
+  ---
+  duration_ms: 1.8058
+  type: 'test'
+  ...
+# Subtest: delistedReason: 已下架_平台停止服務
+ok 657 - delistedReason: 已下架_平台停止服務
+  ---
+  duration_ms: 3.5233
+  type: 'test'
+  ...
+# Subtest: delistedReason: 已下架_資料異常
+ok 658 - delistedReason: 已下架_資料異常
+  ---
+  duration_ms: 0.2766
+  type: 'test'
+  ...
+# Subtest: delistedReason: 已下架_公司歇業佐證
+ok 659 - delistedReason: 已下架_公司歇業佐證
+  ---
+  duration_ms: 0.1462
+  type: 'test'
+  ...
+# Subtest: delistedReason: 已下架_商品頁失效已逐筆驗證
+ok 660 - delistedReason: 已下架_商品頁失效已逐筆驗證
+  ---
+  duration_ms: 0.1718
+  type: 'test'
+  ...
+# Subtest: delistedReason: 已下架_新創嚴選網官網完整清單連續三次未出現
+ok 661 - delistedReason: 已下架_新創嚴選網官網完整清單連續三次未出現
+  ---
+  duration_ms: 0.1992
+  type: 'test'
+  ...
+# Subtest: delistedReason: 已下架_個別方案下架已人工查證
+ok 662 - delistedReason: 已下架_個別方案下架已人工查證
+  ---
+  duration_ms: 0.1509
+  type: 'test'
+  ...
+# Subtest: delistedReason: 已下架_重複資料
+ok 663 - delistedReason: 已下架_重複資料
+  ---
+  duration_ms: 0.1571
+  type: 'test'
+  ...
+# Subtest: delistedReason uses the generic explanation for 已下架_測試
+ok 664 - delistedReason uses the generic explanation for 已下架_測試
+  ---
+  duration_ms: 0.222
+  type: 'test'
+  ...
+# Subtest: delistedReason uses the generic explanation for 已下架
+ok 665 - delistedReason uses the generic explanation for 已下架
+  ---
+  duration_ms: 0.1608
+  type: 'test'
+  ...
+# Subtest: delistedReason returns null for "正常"
+ok 666 - delistedReason returns null for "正常"
+  ---
+  duration_ms: 0.3278
+  type: 'test'
+  ...
+# Subtest: delistedReason returns null for "疑似已下架_平台停止服務未逐筆驗證"
+ok 667 - delistedReason returns null for "疑似已下架_平台停止服務未逐筆驗證"
+  ---
+  duration_ms: 0.1426
+  type: 'test'
+  ...
+# Subtest: delistedReason returns null for null
+ok 668 - delistedReason returns null for null
+  ---
+  duration_ms: 0.1209
+  type: 'test'
+  ...
+# Subtest: delistedReason returns null for ""
+ok 669 - delistedReason returns null for ""
+  ---
+  duration_ms: 0.0727
+  type: 'test'
+  ...
+# Subtest: sourceStatusHelp names the platform when available
+ok 670 - sourceStatusHelp names the platform when available
+  ---
+  duration_ms: 0.2613
+  type: 'test'
+  ...
+# Subtest: sourceStatusHelp omits the parentheses when the platform name is missing
+ok 671 - sourceStatusHelp omits the parentheses when the platform name is missing
+  ---
+  duration_ms: 0.177
+  type: 'test'
+  ...
+# Subtest: sourceStatusHelp describes a discontinued platform
+ok 672 - sourceStatusHelp describes a discontinued platform
+  ---
+  duration_ms: 0.1066
+  type: 'test'
+  ...
+# Subtest: sourceStatusHelp returns null for labels without help
+ok 673 - sourceStatusHelp returns null for labels without help
+  ---
+  duration_ms: 1.9169
+  type: 'test'
+  ...
+# Subtest: index.html and export-results-core.mjs return the same status labels
+    # Subtest: null
+    ok 1 - null
+      ---
+      duration_ms: 1.3077
+      type: 'test'
+      ...
+    # Subtest: ""
+    ok 2 - ""
+      ---
+      duration_ms: 0.2609
+      type: 'test'
+      ...
+    # Subtest: "正常"
+    ok 3 - "正常"
+      ---
+      duration_ms: 0.3847
+      type: 'test'
+      ...
+    # Subtest: "疑似已下架_平台停止服務未逐筆驗證"
+    ok 4 - "疑似已下架_平台停止服務未逐筆驗證"
+      ---
+      duration_ms: 0.1444
+      type: 'test'
+      ...
+    # Subtest: "疑似已下架_雲市集工業館平台方案未持續上架未逐筆驗證"
+    ok 5 - "疑似已下架_雲市集工業館平台方案未持續上架未逐筆驗證"
+      ---
+      duration_ms: 0.3131
+      type: 'test'
+      ...
+    # Subtest: "疑似已下架_SME AI平台方案未持續上架未逐筆驗證"
+    ok 6 - "疑似已下架_SME AI平台方案未持續上架未逐筆驗證"
+      ---
+      duration_ms: 0.2056
+      type: 'test'
+      ...
+    # Subtest: "疑似已下架_農業雲市集數位館方案未持續上架未逐筆驗證"
+    ok 7 - "疑似已下架_農業雲市集數位館方案未持續上架未逐筆驗證"
+      ---
+      duration_ms: 0.1894
+      type: 'test'
+      ...
+    # Subtest: "已下架_平台停止服務"
+    ok 8 - "已下架_平台停止服務"
+      ---
+      duration_ms: 0.1967
+      type: 'test'
+      ...
+    # Subtest: "已下架_資料異常"
+    ok 9 - "已下架_資料異常"
+      ---
+      duration_ms: 0.3582
+      type: 'test'
+      ...
+    # Subtest: "已下架_公司歇業佐證"
+    ok 10 - "已下架_公司歇業佐證"
+      ---
+      duration_ms: 0.2312
+      type: 'test'
+      ...
+    # Subtest: "已下架_商品頁失效已逐筆驗證"
+    ok 11 - "已下架_商品頁失效已逐筆驗證"
+      ---
+      duration_ms: 0.1653
+      type: 'test'
+      ...
+    # Subtest: "已下架_新創嚴選網官網完整清單連續三次未出現"
+    ok 12 - "已下架_新創嚴選網官網完整清單連續三次未出現"
+      ---
+      duration_ms: 0.1332
+      type: 'test'
+      ...
+    # Subtest: "已下架_個別方案下架已人工查證"
+    ok 13 - "已下架_個別方案下架已人工查證"
+      ---
+      duration_ms: 0.1052
+      type: 'test'
+      ...
+    # Subtest: "已下架_重複資料"
+    ok 14 - "已下架_重複資料"
+      ---
+      duration_ms: 0.0862
+      type: 'test'
+      ...
+    # Subtest: "已下架"
+    ok 15 - "已下架"
+      ---
+      duration_ms: 0.0789
+      type: 'test'
+      ...
+    # Subtest: "其他狀態"
+    ok 16 - "其他狀態"
+      ---
+      duration_ms: 0.1444
+      type: 'test'
+      ...
+    1..16
+ok 674 - index.html and export-results-core.mjs return the same status labels
+  ---
+  duration_ms: 25.2617
+  type: 'test'
+  ...
+# (node:3664) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/api/solutions.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: solutions: same fixture produces deep-equal JSON, requests and logs
+ok 675 - solutions: same fixture produces deep-equal JSON, requests and logs
+  ---
+  duration_ms: 31.7612
+  type: 'test'
+  ...
+# Subtest: solutions: missing SUPABASE_URL preserves 500 response
+ok 676 - solutions: missing SUPABASE_URL preserves 500 response
+  ---
+  duration_ms: 0.8078
+  type: 'test'
+  ...
+# Subtest: solutions: missing SUPABASE_ANON_KEY preserves 500 response
+ok 677 - solutions: missing SUPABASE_ANON_KEY preserves 500 response
+  ---
+  duration_ms: 0.5559
+  type: 'test'
+  ...
+# Subtest: solutions: HTTP 500 preserves error handling
+ok 678 - solutions: HTTP 500 preserves error handling
+  ---
+  duration_ms: 6.2688
+  type: 'test'
+  ...
+# Subtest: solutions: network failure preserves error handling
+ok 679 - solutions: network failure preserves error handling
+  ---
+  duration_ms: 4.1111
+  type: 'test'
+  ...
+# Subtest: solutions: ignored legacy source flag airtable still reads Supabase
+ok 680 - solutions: ignored legacy source flag airtable still reads Supabase
+  ---
+  duration_ms: 5.8597
+  type: 'test'
+  ...
+# Subtest: solutions: ignored legacy source flag unset still reads Supabase
+ok 681 - solutions: ignored legacy source flag unset still reads Supabase
+  ---
+  duration_ms: 4.9444
+  type: 'test'
+  ...
+# Subtest: solutions: ignored legacy source flag invalid-value still reads Supabase
+ok 682 - solutions: ignored legacy source flag invalid-value still reads Supabase
+  ---
+  duration_ms: 3.9235
+  type: 'test'
+  ...
+# Subtest: solutions: authentication behavior remains unchanged
+ok 683 - solutions: authentication behavior remains unchanged
+  ---
+  duration_ms: 0.875
+  type: 'test'
+  ...
+# Subtest: cases: same fixture produces deep-equal JSON, requests and logs
+ok 684 - cases: same fixture produces deep-equal JSON, requests and logs
+  ---
+  duration_ms: 2.5921
+  type: 'test'
+  ...
+# Subtest: cases: missing SUPABASE_URL preserves 500 response
+ok 685 - cases: missing SUPABASE_URL preserves 500 response
+  ---
+  duration_ms: 0.6123
+  type: 'test'
+  ...
+# Subtest: cases: missing SUPABASE_ANON_KEY preserves 500 response
+ok 686 - cases: missing SUPABASE_ANON_KEY preserves 500 response
+  ---
+  duration_ms: 0.5942
+  type: 'test'
+  ...
+# Subtest: cases: HTTP 500 preserves error handling
+ok 687 - cases: HTTP 500 preserves error handling
+  ---
+  duration_ms: 1.7308
+  type: 'test'
+  ...
+# Subtest: cases: network failure preserves error handling
+ok 688 - cases: network failure preserves error handling
+  ---
+  duration_ms: 0.8358
+  type: 'test'
+  ...
+# Subtest: cases: ignored legacy source flag airtable still reads Supabase
+ok 689 - cases: ignored legacy source flag airtable still reads Supabase
+  ---
+  duration_ms: 1.1536
+  type: 'test'
+  ...
+# Subtest: cases: ignored legacy source flag unset still reads Supabase
+ok 690 - cases: ignored legacy source flag unset still reads Supabase
+  ---
+  duration_ms: 1.2589
+  type: 'test'
+  ...
+# Subtest: cases: ignored legacy source flag invalid-value still reads Supabase
+ok 691 - cases: ignored legacy source flag invalid-value still reads Supabase
+  ---
+  duration_ms: 1.3957
+  type: 'test'
+  ...
+# Subtest: cases: authentication behavior remains unchanged
+ok 692 - cases: authentication behavior remains unchanged
+  ---
+  duration_ms: 0.5575
+  type: 'test'
+  ...
+# Subtest: stats: same fixture produces deep-equal JSON, requests and logs
+ok 693 - stats: same fixture produces deep-equal JSON, requests and logs
+  ---
+  duration_ms: 5.2543
+  type: 'test'
+  ...
+# Subtest: stats: missing SUPABASE_URL preserves 500 response
+ok 694 - stats: missing SUPABASE_URL preserves 500 response
+  ---
+  duration_ms: 0.8259
+  type: 'test'
+  ...
+# Subtest: stats: missing SUPABASE_ANON_KEY preserves 500 response
+ok 695 - stats: missing SUPABASE_ANON_KEY preserves 500 response
+  ---
+  duration_ms: 0.5376
+  type: 'test'
+  ...
+# Subtest: stats: HTTP 500 preserves error handling
+ok 696 - stats: HTTP 500 preserves error handling
+  ---
+  duration_ms: 0.9893
+  type: 'test'
+  ...
+# Subtest: stats: network failure preserves error handling
+ok 697 - stats: network failure preserves error handling
+  ---
+  duration_ms: 1.6218
+  type: 'test'
+  ...
+# Subtest: stats: ignored legacy source flag airtable still reads Supabase
+ok 698 - stats: ignored legacy source flag airtable still reads Supabase
+  ---
+  duration_ms: 4.1366
+  type: 'test'
+  ...
+# Subtest: stats: ignored legacy source flag unset still reads Supabase
+ok 699 - stats: ignored legacy source flag unset still reads Supabase
+  ---
+  duration_ms: 3.2904
+  type: 'test'
+  ...
+# Subtest: stats: ignored legacy source flag invalid-value still reads Supabase
+ok 700 - stats: ignored legacy source flag invalid-value still reads Supabase
+  ---
+  duration_ms: 2.9811
+  type: 'test'
+  ...
+# Subtest: stats: authentication behavior remains unchanged
+ok 701 - stats: authentication behavior remains unchanged
+  ---
+  duration_ms: 3.648
+  type: 'test'
+  ...
+# Subtest: companies: same fixture produces deep-equal JSON, requests and logs
+ok 702 - companies: same fixture produces deep-equal JSON, requests and logs
+  ---
+  duration_ms: 25.2623
+  type: 'test'
+  ...
+# Subtest: companies: missing SUPABASE_URL preserves 500 response
+ok 703 - companies: missing SUPABASE_URL preserves 500 response
+  ---
+  duration_ms: 1.1092
+  type: 'test'
+  ...
+# Subtest: companies: missing SUPABASE_ANON_KEY preserves 500 response
+ok 704 - companies: missing SUPABASE_ANON_KEY preserves 500 response
+  ---
+  duration_ms: 0.7968
+  type: 'test'
+  ...
+# Subtest: companies: HTTP 500 preserves error handling
+ok 705 - companies: HTTP 500 preserves error handling
+  ---
+  duration_ms: 1.1089
+  type: 'test'
+  ...
+# Subtest: companies: network failure preserves error handling
+ok 706 - companies: network failure preserves error handling
+  ---
+  duration_ms: 1.4635
+  type: 'test'
+  ...
+# Subtest: companies: ignored legacy source flag airtable still reads Supabase
+ok 707 - companies: ignored legacy source flag airtable still reads Supabase
+  ---
+  duration_ms: 2.2433
+  type: 'test'
+  ...
+# Subtest: companies: ignored legacy source flag unset still reads Supabase
+ok 708 - companies: ignored legacy source flag unset still reads Supabase
+  ---
+  duration_ms: 1.8075
+  type: 'test'
+  ...
+# Subtest: companies: ignored legacy source flag invalid-value still reads Supabase
+ok 709 - companies: ignored legacy source flag invalid-value still reads Supabase
+  ---
+  duration_ms: 1.4369
+  type: 'test'
+  ...
+# Subtest: companies: authentication behavior remains unchanged
+ok 710 - companies: authentication behavior remains unchanged
+  ---
+  duration_ms: 0.6019
+  type: 'test'
+  ...
+# Subtest: companies: filter=startup output remains identical
+ok 711 - companies: filter=startup output remains identical
+  ---
+  duration_ms: 1.5096
+  type: 'test'
+  ...
+# Subtest: companies: filter=award output remains identical
+ok 712 - companies: filter=award output remains identical
+  ---
+  duration_ms: 2.0175
+  type: 'test'
+  ...
+# Subtest: companies: filter=large output remains identical
+ok 713 - companies: filter=large output remains identical
+  ---
+  duration_ms: 15.2749
+  type: 'test'
+  ...
+# Subtest: companies: filter=ai output remains identical
+ok 714 - companies: filter=ai output remains identical
+  ---
+  duration_ms: 7.1667
+  type: 'test'
+  ...
+# Subtest: companies: filter=erp output remains identical
+ok 715 - companies: filter=erp output remains identical
+  ---
+  duration_ms: 1.8885
+  type: 'test'
+  ...
+# Subtest: companies: filter=sec output remains identical
+ok 716 - companies: filter=sec output remains identical
+  ---
+  duration_ms: 17.8845
+  type: 'test'
+  ...
+# Subtest: companies: filter=unknown output remains identical
+ok 717 - companies: filter=unknown output remains identical
+  ---
+  duration_ms: 3.8499
+  type: 'test'
+  ...
+# Subtest: companies: default 200-item limit remains identical
+ok 718 - companies: default 200-item limit remains identical
+  ---
+  duration_ms: 6.5308
+  type: 'test'
+  ...
+# Subtest: cases: non-GET still returns 405
+ok 719 - cases: non-GET still returns 405
+  ---
+  duration_ms: 0.7465
+  type: 'test'
+  ...
+# Subtest: cases: industry-code lookup failure retains raw codes
+ok 720 - cases: industry-code lookup failure retains raw codes
+  ---
+  duration_ms: 1.7652
+  type: 'test'
+  ...
+# Subtest: stats: maintenance failure remains null without failing other statistics
+ok 721 - stats: maintenance failure remains null without failing other statistics
+  ---
+  duration_ms: 2.3344
+  type: 'test'
+  ...
+# Subtest: solutions: optional data_source failure remains graceful
+ok 722 - solutions: optional data_source failure remains graceful
+  ---
+  duration_ms: 3.3551
+  type: 'test'
+  ...
+# Subtest: solutions: optional record_status HTTP failure preserves historical response
+ok 723 - solutions: optional record_status HTTP failure preserves historical response
+  ---
+  duration_ms: 3.2442
+  type: 'test'
+  ...
+# Subtest: solutions: optional record_status network failure preserves historical response
+ok 724 - solutions: optional record_status network failure preserves historical response
+  ---
+  duration_ms: 4.1739
+  type: 'test'
+  ...
+# Subtest: solutions: loaded status retains suspected status and normalizes null to normal
+ok 725 - solutions: loaded status retains suspected status and normalizes null to normal
+  ---
+  duration_ms: 7.5622
+  type: 'test'
+  ...
+# Subtest: solutions: image URLs join by solution_id and include only active rows
+ok 726 - solutions: image URLs join by solution_id and include only active rows
+  ---
+  duration_ms: 2.831
+  type: 'test'
+  ...
+# Subtest: solutions: image lookup 404 retains HTTP 200
+ok 727 - solutions: image lookup 404 retains HTTP 200
+  ---
+  duration_ms: 3.1004
+  type: 'test'
+  ...
+# Subtest: solutions: image lookup 403 retains HTTP 200
+ok 728 - solutions: image lookup 403 retains HTTP 200
+  ---
+  duration_ms: 3.1695
+  type: 'test'
+  ...
+# Subtest: solutions: image lookup network failure retains HTTP 200
+ok 729 - solutions: image lookup network failure retains HTTP 200
+  ---
+  duration_ms: 3.5696
+  type: 'test'
+  ...
+# Subtest: solutions: multi-page requests remain identical
+ok 730 - solutions: multi-page requests remain identical
+  ---
+  duration_ms: 153.3824
+  type: 'test'
+  ...
+# Subtest: stats: multi-page requests remain identical
+ok 731 - stats: multi-page requests remain identical
+  ---
+  duration_ms: 101.5668
+  type: 'test'
+  ...
+# Subtest: companies: multi-page requests remain identical
+ok 732 - companies: multi-page requests remain identical
+  ---
+  duration_ms: 66.3911
+  type: 'test'
+  ...
+# Subtest: solutions: exact-page 416 handling remains identical
+ok 733 - solutions: exact-page 416 handling remains identical
+  ---
+  duration_ms: 118.5103
+  type: 'test'
+  ...
+# Subtest: stats: exact-page 416 handling remains identical
+ok 734 - stats: exact-page 416 handling remains identical
+  ---
+  duration_ms: 27.8105
+  type: 'test'
+  ...
+# Subtest: four read APIs and public assets contain no live Airtable/source-switch references
+ok 735 - four read APIs and public assets contain no live Airtable/source-switch references
+  ---
+  duration_ms: 84.3341
+  type: 'test'
+  ...
+# Subtest: Tiffany theme defines all approved tokens
+ok 736 - Tiffany theme defines all approved tokens
+  ---
+  duration_ms: 6.9068
+  type: 'test'
+  ...
+# Subtest: index loads the theme before local CSS and uses approved text colors
+ok 737 - index loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 11.1478
+  type: 'test'
+  ...
+# Subtest: sources loads the theme before local CSS and uses approved text colors
+ok 738 - sources loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 1.7577
+  type: 'test'
+  ...
+# Subtest: dashboard loads the theme before local CSS and uses approved text colors
+ok 739 - dashboard loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 2.1713
+  type: 'test'
+  ...
+# Subtest: manufacturing loads the theme before local CSS and uses approved text colors
+ok 740 - manufacturing loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 3.4145
+  type: 'test'
+  ...
+# Subtest: compare loads the theme before local CSS and uses approved text colors
+ok 741 - compare loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 1.0299
+  type: 'test'
+  ...
+# Subtest: strategy-guide loads the theme before local CSS and uses approved text colors
+ok 742 - strategy-guide loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 1.3006
+  type: 'test'
+  ...
+# Subtest: diagnosis loads the theme before local CSS and uses approved text colors
+ok 743 - diagnosis loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 1.3891
+  type: 'test'
+  ...
+# Subtest: feedback loads the theme before local CSS and uses approved text colors
+ok 744 - feedback loads the theme before local CSS and uses approved text colors
+  ---
+  duration_ms: 1.1224
+  type: 'test'
+  ...
+# Subtest: normal solution status keeps its PR \#310 colors
+ok 745 - normal solution status keeps its PR \#310 colors
+  ---
+  duration_ms: 2.0246
+  type: 'test'
+  ...
+# Subtest: static navigation fills personal account safely with one request and no floating menu
+ok 746 - static navigation fills personal account safely with one request and no floating menu
+  ---
+  duration_ms: 30.5715
+  type: 'test'
+  ...
+# Subtest: navigation role super maps only approved labels
+ok 747 - navigation role super maps only approved labels
+  ---
+  duration_ms: 2.2466
+  type: 'test'
+  ...
+# Subtest: navigation role admin maps only approved labels
+ok 748 - navigation role admin maps only approved labels
+  ---
+  duration_ms: 1.8073
+  type: 'test'
+  ...
+# Subtest: navigation role user maps only approved labels
+ok 749 - navigation role user maps only approved labels
+  ---
+  duration_ms: 7.9198
+  type: 'test'
+  ...
+# Subtest: navigation role unknown maps only approved labels
+ok 750 - navigation role unknown maps only approved labels
+  ---
+  duration_ms: 2.4467
+  type: 'test'
+  ...
+# Subtest: navigation role constructor maps only approved labels
+ok 751 - navigation role constructor maps only approved labels
+  ---
+  duration_ms: 14.3497
+  type: 'test'
+  ...
+# Subtest: email HTML characters remain literal text without creating elements
+ok 752 - email HTML characters remain literal text without creating elements
+  ---
+  duration_ms: 16.6803
+  type: 'test'
+  ...
+# Subtest: shared password navigation has shared identity, no avatar or password change
+ok 753 - shared password navigation has shared identity, no avatar or password change
+  ---
+  duration_ms: 4.0778
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for forced change, including later mount
+ok 754 - no navigation account UI for forced change, including later mount
+  ---
+  duration_ms: 3.7484
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for 401, including later mount
+ok 755 - no navigation account UI for 401, including later mount
+  ---
+  duration_ms: 4.6082
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for 503, including later mount
+ok 756 - no navigation account UI for 503, including later mount
+  ---
+  duration_ms: 2.3915
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for network, including later mount
+ok 757 - no navigation account UI for network, including later mount
+  ---
+  duration_ms: 2.41
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for api_key, including later mount
+ok 758 - no navigation account UI for api_key, including later mount
+  ---
+  duration_ms: 1.4097
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for missing method, including later mount
+ok 759 - no navigation account UI for missing method, including later mount
+  ---
+  duration_ms: 1.555
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for missing email, including later mount
+ok 760 - no navigation account UI for missing email, including later mount
+  ---
+  duration_ms: 1.3556
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for empty email, including later mount
+ok 761 - no navigation account UI for empty email, including later mount
+  ---
+  duration_ms: 1.602
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for whitespace email, including later mount
+ok 762 - no navigation account UI for whitespace email, including later mount
+  ---
+  duration_ms: 2.2273
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for non-string email, including later mount
+ok 763 - no navigation account UI for non-string email, including later mount
+  ---
+  duration_ms: 1.7189
+  type: 'test'
+  ...
+# Subtest: no navigation account UI for unauthenticated, including later mount
+ok 764 - no navigation account UI for unauthenticated, including later mount
+  ---
+  duration_ms: 2.7445
+  type: 'test'
+  ...
+# Subtest: legacy nav missing identity falls back without partially filling other slots
+ok 765 - legacy nav missing identity falls back without partially filling other slots
+  ---
+  duration_ms: 4.2814
+  type: 'test'
+  ...
+# Subtest: legacy nav missing actions falls back without partially filling other slots
+ok 766 - legacy nav missing actions falls back without partially filling other slots
+  ---
+  duration_ms: 6.0991
+  type: 'test'
+  ...
+# Subtest: legacy nav missing avatar falls back without partially filling other slots
+ok 767 - legacy nav missing avatar falls back without partially filling other slots
+  ---
+  duration_ms: 15.3198
+  type: 'test'
+  ...
+# Subtest: feedback style page without nav or deferred marker retains floating fallback
+ok 768 - feedback style page without nav or deferred marker retains floating fallback
+  ---
+  duration_ms: 4.2386
+  type: 'test'
+  ...
+# Subtest: deferred React-first mount does nothing until eligible session arrives
+ok 769 - deferred React-first mount does nothing until eligible session arrives
+  ---
+  duration_ms: 2.3818
+  type: 'test'
+  ...
+# Subtest: deferred session-first waits for mounted navigation and mount does not fetch
+ok 770 - deferred session-first waits for mounted navigation and mount does not fetch
+  ---
+  duration_ms: 1.7537
+  type: 'test'
+  ...
+# Subtest: ineligible deferred session never mounts account contents
+ok 771 - ineligible deferred session never mounts account contents
+  ---
+  duration_ms: 1.3575
+  type: 'test'
+  ...
+# Subtest: repeated mounts and replaced navigation have one identity and one logout listener
+ok 772 - repeated mounts and replaced navigation have one identity and one logout listener
+  ---
+  duration_ms: 3.1613
+  type: 'test'
+  ...
+# Subtest: change password from open nav closes only when needed and supports cancel
+ok 773 - change password from open nav closes only when needed and supports cancel
+  ---
+  duration_ms: 3.4537
+  type: 'test'
+  ...
+# Subtest: change password from closed nav closes only when needed and supports cancel
+ok 774 - change password from closed nav closes only when needed and supports cancel
+  ---
+  duration_ms: 1.9004
+  type: 'test'
+  ...
+# Subtest: navigation logout user posts exact options, disables pending and reloads once
+ok 775 - navigation logout user posts exact options, disables pending and reloads once
+  ---
+  duration_ms: 2.5222
+  type: 'test'
+  ...
+# Subtest: navigation logout shared posts exact options, disables pending and reloads once
+ok 776 - navigation logout shared posts exact options, disables pending and reloads once
+  ---
+  duration_ms: 1.9884
+  type: 'test'
+  ...
+# Subtest: navigation logout 500 shows fixed error, enables retry and keeps page
+ok 777 - navigation logout 500 shows fixed error, enables retry and keeps page
+  ---
+  duration_ms: 1.7577
+  type: 'test'
+  ...
+# Subtest: navigation logout network shows fixed error, enables retry and keeps page
+ok 778 - navigation logout network shows fixed error, enables retry and keeps page
+  ---
+  duration_ms: 2.3113
+  type: 'test'
+  ...
+# Subtest: auth remains pure JS without polling or inline events and has a single logout request
+ok 779 - auth remains pure JS without polling or inline events and has a single logout request
+  ---
+  duration_ms: 0.6202
+  type: 'test'
+  ...
+# Subtest: homepage demo sections have numbered first children, deferred root and mount-only integration
+ok 780 - homepage demo sections have numbered first children, deferred root and mount-only integration
+  ---
+  duration_ms: 2.8242
+  type: 'test'
+  ...
+# Subtest: navigation CSS hides empty slots and preserves responsive Tiffany account styling
+ok 781 - navigation CSS hides empty slots and preserves responsive Tiffany account styling
+  ---
+  duration_ms: 2.0725
+  type: 'test'
+  ...
+1..781
+# tests 807
+# suites 0
+# pass 807
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8866.0878

@@ -11,7 +11,7 @@ const reply = (status, body = {}) => ({ status, body });
 
 // Independent DOM fixture: each element owns its children, attributes and listeners.
 // It preserves assigned HTML separately so tests can distinguish textContent writes.
-function environment(replies) {
+function environment(replies, { nav = false } = {}) {
   const documentListeners = new Map();
   const calls = [];
   let reloaded = 0;
@@ -62,13 +62,18 @@ function environment(replies) {
     querySelectorAll(selector) {
       const matches = node => selector.startsWith('#') ? node.id === selector.slice(1)
         : selector.startsWith('.') ? (node.attributes.class || '').split(/\s+/).includes(selector.slice(1))
-          : selector.startsWith('[') ? node.getAttribute('role') === /^\[role="([^"]+)"\]$/.exec(selector)?.[1]
+          : selector.startsWith('[') ? (() => {
+            const attribute = /^\[([\w-]+)(?:="([^"]*)")?\]$/.exec(selector);
+            return !!attribute && Object.hasOwn(node.attributes, attribute[1])
+              && (attribute[2] === undefined || node.getAttribute(attribute[1]) === attribute[2]);
+          })()
             : node.tag === selector;
       return this.children.flatMap(child => [...(matches(child) ? [child] : []), ...child.querySelectorAll(selector)]);
     }
     querySelector(selector) { return this.querySelectorAll(selector)[0] ?? null; }
     setAttribute(name, value) { this.attributes[name] = String(value); }
     getAttribute(name) { return this.attributes[name] ?? null; }
+    removeAttribute(name) { delete this.attributes[name]; }
     focus() { document.activeElement = this; }
     addEventListener(name, callback) {
       if (!this.listeners.has(name)) this.listeners.set(name, new Set());
@@ -79,6 +84,11 @@ function environment(replies) {
     }
   }
   document.body = new Element('body');
+  if (nav) {
+    const navigation = new Element('nav', { id: 'global-nav' });
+    navigation.innerHTML = '<button class="global-nav-toggle" aria-expanded="false"><span data-sf-account-avatar></span></button><div data-sf-account-identity></div><div data-sf-account-actions></div>';
+    document.body.append(navigation);
+  }
   vm.runInNewContext(source, { document, window: { location: { reload() { reloaded++; } } },
     fetch: async (url, options = {}) => {
       calls.push({ url, ...options });
@@ -204,12 +214,14 @@ for (const method of ['user', 'shared']) test(`logout ${method} disables while p
   const action = logout(env).fire('click'); assert.equal(logout(env).disabled, true);
   assert.deepEqual(env.calls[1], { url: '/api/logout', method: 'POST', credentials: 'same-origin' });
   resolve(reply(204)); await action; assert.equal(env.reloaded, 1);
+  assert.equal(logout(env).disabled, true);
 });
 for (const [label, response] of [['500', reply(500, { error: '<private upstream>' })], ['network', new Error('synthetic network')]]) {
   test(`logout ${label} keeps page, reports fixed text and re-enables retry`, async () => {
     const env = environment([reply(200, user), response, reply(200)]); await env.start();
     await logout(env).fire('click');
     assert.equal(env.reloaded, 0); assert.equal(logout(env).disabled, false);
+    assert.equal(logout(env).textContent, '登出');
     assert.equal(select(env, '.sf-account-error').textContent, '登出失敗，請稍後再試');
     await logout(env).fire('click'); assert.equal(env.reloaded, 1);
     assert.equal(select(env, '.sf-account-error').textContent, '');
@@ -292,4 +304,65 @@ test('scoped menu styles, fixed low stacking order, responsive width, print and 
   const markup = source.slice(source.indexOf('function accountMenuMarkup'), source.indexOf('let removeAccountListeners'));
   const style = /<style>([\s\S]*?)<\/style>/.exec(markup)[1];
   for (const line of style.trim().split('\n')) assert.ok(line.trim().startsWith('#sf-account-menu') || line.trim().startsWith('@media print'));
+});
+
+function pendingReply() {
+  let resolve;
+  const promise = new Promise(done => { resolve = done; });
+  return { promise, resolve };
+}
+function expectButton(button, disabled, text, busy) {
+  assert.equal(button.disabled, disabled); assert.equal(button.textContent, text);
+  assert.equal(button.getAttribute('aria-busy'), busy);
+}
+for (const nav of [false, true]) for (const method of ['user', 'shared']) {
+  test(`${nav ? 'navigation' : 'floating'} ${method} logout feedback stays busy while pending and disabled after reload`, async () => {
+    const pending = pendingReply();
+    const env = environment([reply(200, { ...user, method }), () => pending.promise], { nav }); await env.start();
+    const button = env.document.body.querySelector(nav ? '.global-nav-account-logout' : '.sf-account-logout');
+    expectButton(button, false, '登出', null); const action = button.fire('click');
+    expectButton(button, true, '登出中…', 'true'); assert.equal(env.reloaded, 0);
+    assert.deepEqual(env.calls[1], { url: '/api/logout', method: 'POST', credentials: 'same-origin' });
+    pending.resolve(reply(204)); await action;
+    assert.equal(env.reloaded, 1); expectButton(button, true, '已登出，重新載入中…', 'true');
+  });
+}
+for (const nav of [false, true]) for (const [label, result] of [
+  ['500', reply(500, { error: '<synthetic logout error>' })], ['network', new Error('synthetic network')],
+]) test(`${nav ? 'navigation' : 'floating'} logout ${label} restores button text and removes busy state`, async () => {
+  const pending = pendingReply();
+  const env = environment([reply(200, user), () => pending.promise], { nav }); await env.start();
+  const button = env.document.body.querySelector(nav ? '.global-nav-account-logout' : '.sf-account-logout');
+  const error = env.document.body.querySelector(nav ? '.global-nav-account-error' : '.sf-account-error');
+  const action = button.fire('click'); expectButton(button, true, '登出中…', 'true');
+  pending.resolve(result); await action;
+  expectButton(button, false, '登出', null); assert.equal(env.reloaded, 0);
+  assert.equal(error.textContent, '登出失敗，請稍後再試');
+});
+
+test('voluntary password change shows pending feedback and replaces the card on success', async () => {
+  const pending = pendingReply(); const env = await openChange([() => pending.promise]); fillChange(env);
+  const button = env.gate.querySelector('button'); const action = submit(env);
+  expectButton(button, true, '變更中…', 'true'); pending.resolve(reply(200, { ok: true })); await action;
+  assert.equal(env.reloaded, 0); assert.equal(env.gate.querySelector('form'), null);
+  const close = env.gate.querySelector('.sf-auth-close'); expectButton(close, false, '關閉', null);
+  assert.ok(env.gate.querySelector('.sf-auth-card').textContent.includes('密碼已變更。下次登入請使用新密碼。'));
+});
+for (const [label, result, message] of [
+  ['400', reply(400, { error: '<synthetic password error>' }), '<synthetic password error>'],
+  ['network', new Error('synthetic network'), unavailable],
+]) test(`voluntary password change ${label} restores button text and removes busy state`, async () => {
+  const pending = pendingReply(); const env = await openChange([() => pending.promise]); fillChange(env);
+  const button = env.gate.querySelector('button'); const action = submit(env);
+  expectButton(button, true, '變更中…', 'true'); pending.resolve(result); await action;
+  expectButton(button, false, '變更密碼', null); assert.equal(env.reloaded, 0);
+  assert.equal(env.gate.querySelector('[role="alert"]').textContent, message);
+});
+
+test('voluntary password mismatch leaves button unchanged and makes no submit request', async () => {
+  const env = await openChange(); fillChange(env, 'SyntheticMismatch!9384');
+  const button = env.gate.querySelector('button'); expectButton(button, false, '變更密碼', null);
+  await submit(env); expectButton(button, false, '變更密碼', null);
+  assert.equal(env.calls.length, 1); assert.equal(env.reloaded, 0);
+  assert.equal(env.gate.querySelector('[role="alert"]').textContent, '兩次新密碼不一致');
 });
