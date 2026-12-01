@@ -17,7 +17,13 @@ function environment(replies) {
           if (selector === '.sf-auth-switch' && !this.innerHTML.includes('<a class="sf-auth-switch"')) return null;
           if (selector.startsWith('#') && !this.innerHTML.includes(`id="${selector.slice(1)}"`)) return null;
           if (selector === 'input') selector = this.innerHTML.includes('id="sf-auth-email"') ? '#sf-auth-email' : '#sf-auth-password';
-          if (!nodes.has(selector)) nodes.set(selector, { value: '', disabled: false, textContent: '',
+          if (!nodes.has(selector)) nodes.set(selector, { value: '', disabled: false,
+            textContent: selector === 'button' ? /<button[^>]*>([^<]*)<\/button>/.exec(this.innerHTML)?.[1] ?? '' : '',
+            attributes: {},
+            setAttribute(name, value) { this.attributes[name] = String(value); },
+            getAttribute(name) { return this.attributes[name] ?? null; },
+            removeAttribute(name) { delete this.attributes[name]; },
+            set innerHTML(_) { assert.fail('button and error text must use textContent'); },
             focus() {}, addEventListener(name, callback) { this[name] = callback; } });
           return nodes.get(selector);
         },
@@ -28,7 +34,8 @@ function environment(replies) {
     fetch: async (url, options = {}) => {
       calls.push({ url, ...options });
       assert.ok(replies.length, 'all fetch calls must have a synthetic reply');
-      const reply = replies.shift();
+      let reply = replies.shift();
+      if (typeof reply === 'function') reply = await reply();
       if (reply instanceof Error) throw reply;
       return { ok: reply.status >= 200 && reply.status < 300, status: reply.status, json: async () => reply.body };
     },
@@ -97,4 +104,83 @@ test('session-check network failure gives login gate with fixed service message 
   const env = environment([new Error('network')]); await env.start();
   assert.equal(env.gate.querySelector('[role="alert"]').textContent, '登入服務暫時無法使用，請稍後再試');
   assert.equal(env.gate.querySelector('.sf-auth-switch'), null);
+});
+
+function pendingReply() {
+  let resolve;
+  const promise = new Promise(done => { resolve = done; });
+  return { promise, resolve };
+}
+function expectButton(button, disabled, text, busy) {
+  assert.equal(button.disabled, disabled); assert.equal(button.textContent, text);
+  assert.equal(button.getAttribute('aria-busy'), busy);
+}
+for (const mode of ['personal', 'shared']) test(`${mode} login feedback stays busy while pending and disabled after reload`, async () => {
+  const pending = pendingReply();
+  const env = environment([reply(401, { shared_login_enabled: true }), () => pending.promise]);
+  await env.start(); if (mode === 'shared') await env.toggle();
+  env.gate.querySelector('#sf-auth-password').value = 'Synthetic!9384';
+  if (mode === 'personal') env.gate.querySelector('#sf-auth-email').value = 'synthetic@iii.org.tw';
+  const button = env.gate.querySelector('button'); expectButton(button, false, '登入', null);
+  const action = env.submit();
+  expectButton(button, true, '登入中…', 'true'); assert.equal(env.reloaded, 0);
+  assert.equal(env.calls.length, 2); assert.equal(env.calls[1].url, '/api/login');
+  pending.resolve(reply(200, { ok: true, must_change_password: false })); await action;
+  assert.equal(env.reloaded, 1); expectButton(button, true, '登入成功，載入中…', 'true');
+});
+
+for (const [label, result, message] of [
+  ['400', reply(400, { error: '<synthetic login error>' }), '<synthetic login error>'],
+  ['network', new Error('synthetic network'), '登入服務暫時無法使用，請稍後再試'],
+]) test(`personal login ${label} restores button text and removes busy state`, async () => {
+  const pending = pendingReply();
+  const env = environment([reply(401, {}), () => pending.promise]); await env.start();
+  const button = env.gate.querySelector('button'); const action = env.submit();
+  expectButton(button, true, '登入中…', 'true'); pending.resolve(result); await action;
+  expectButton(button, false, '登入', null); assert.equal(env.reloaded, 0);
+  assert.equal(env.gate.querySelector('[role="alert"]').textContent, message);
+});
+
+test('forced password change feedback stays busy while pending and disabled after reload', async () => {
+  const pending = pendingReply();
+  const env = environment([reply(200, { authenticated: true, must_change_password: true }), () => pending.promise]);
+  await env.start();
+  for (const selector of ['#sf-auth-new-password', '#sf-auth-confirm-password']) env.gate.querySelector(selector).value = 'Synthetic!9384';
+  const button = env.gate.querySelector('button'); const action = env.submit();
+  expectButton(button, true, '變更中…', 'true'); assert.equal(env.reloaded, 0);
+  pending.resolve(reply(200, { ok: true })); await action;
+  assert.equal(env.reloaded, 1); expectButton(button, true, '密碼已變更，載入中…', 'true');
+});
+
+for (const [label, result, message] of [
+  ['400', reply(400, { error: '<synthetic password error>' }), '<synthetic password error>'],
+  ['network', new Error('synthetic network'), '登入服務暫時無法使用，請稍後再試'],
+]) test(`forced password change ${label} restores button text and removes busy state`, async () => {
+  const pending = pendingReply();
+  const env = environment([reply(200, { authenticated: true, must_change_password: true }), () => pending.promise]); await env.start();
+  for (const selector of ['#sf-auth-new-password', '#sf-auth-confirm-password']) env.gate.querySelector(selector).value = 'Synthetic!9384';
+  const button = env.gate.querySelector('button'); const action = env.submit();
+  expectButton(button, true, '變更中…', 'true'); pending.resolve(result); await action;
+  expectButton(button, false, '變更密碼', null); assert.equal(env.reloaded, 0);
+  assert.equal(env.gate.querySelector('[role="alert"]').textContent, message);
+});
+
+test('forced password mismatch leaves button unchanged and makes no submit request', async () => {
+  const env = environment([reply(200, { authenticated: true, must_change_password: true })]); await env.start();
+  env.gate.querySelector('#sf-auth-new-password').value = 'Synthetic!9384';
+  env.gate.querySelector('#sf-auth-confirm-password').value = 'SyntheticMismatch!9384';
+  const button = env.gate.querySelector('button'); expectButton(button, false, '變更密碼', null);
+  await env.submit(); expectButton(button, false, '變更密碼', null);
+  assert.equal(env.calls.length, 1); assert.equal(env.reloaded, 0);
+  assert.equal(env.gate.querySelector('[role="alert"]').textContent, '兩次新密碼不一致');
+});
+
+test('login requiring password change replaces the pending form without reloading', async () => {
+  const pending = pendingReply();
+  const env = environment([reply(401, {}), () => pending.promise]); await env.start();
+  const previousGate = env.gate, button = previousGate.querySelector('button'); const action = env.submit();
+  expectButton(button, true, '登入中…', 'true');
+  pending.resolve(reply(200, { ok: true, must_change_password: true })); await action;
+  assert.notEqual(env.gate, previousGate); assert.ok(env.gate.querySelector('#sf-auth-new-password'));
+  expectButton(env.gate.querySelector('button'), false, '變更密碼', null); assert.equal(env.reloaded, 0);
 });

@@ -245,7 +245,12 @@ function gateEnvironment(replies) {
           const first = this.innerHTML.match(/<input id="([^"]+)"/); return first ? this.querySelector(`#${first[1]}`) : null;
         } else exists = this.innerHTML.includes(`<${selector}`);
         if (!exists) return null;
-        if (!nodes.has(selector)) nodes.set(selector, { value: '', disabled: false, textContent: '',
+        if (!nodes.has(selector)) nodes.set(selector, { value: '', disabled: false,
+          textContent: selector === 'button' ? /<button[^>]*>([^<]*)<\/button>/.exec(this.innerHTML)?.[1] ?? '' : '',
+          attributes: {},
+          setAttribute(name, value) { this.attributes[name] = String(value); },
+          getAttribute(name) { return this.attributes[name] ?? null; },
+          removeAttribute(name) { delete this.attributes[name]; },
           set innerHTML(_) { assert.fail('errors must never be inserted as HTML'); },
           focus() {}, addEventListener(name, callback) { this[name] = callback; } });
         return nodes.get(selector);
@@ -255,7 +260,9 @@ function gateEnvironment(replies) {
   vm.runInNewContext(source, { document, window: { location: { reload() { reloaded++; } } },
     fetch: async (url, options = {}) => {
       calls.push({ url, ...options }); assert.ok(replies.length, 'all VM traffic mocked');
-      return response(replies.shift());
+      let value = replies.shift();
+      if (typeof value === 'function') value = await value();
+      return response(value);
     } });
   return { calls, start: () => ready(), get gate() { return gate; }, get reloaded() { return reloaded; },
     async click(selector) { await gate.querySelector(selector).click({ preventDefault() {} }); },
@@ -299,6 +306,48 @@ for (const status of [400, 409, 429, 503]) test(`gate signup ${status} uses text
 test('gate pending login displays exact server message without reload', async () => {
   const env = gateEnvironment([reply(401, {}), reply(403, pending)]); await env.start(); await env.submit();
   assert.equal(env.gate.querySelector('[role="alert"]').textContent, pending.error); assert.equal(env.reloaded, 0);
+});
+
+function pendingGateReply() {
+  let resolve;
+  const promise = new Promise(done => { resolve = done; });
+  return { promise, resolve };
+}
+function expectGateButton(button, disabled, text, busy) {
+  assert.equal(button.disabled, disabled); assert.equal(button.textContent, text);
+  assert.equal(button.getAttribute('aria-busy'), busy);
+}
+test('signup feedback stays busy while pending then replaces the form on success', async () => {
+  const pending = pendingGateReply();
+  const env = gateEnvironment([reply(401, {}), () => pending.promise]);
+  await env.start(); await env.click('.sf-auth-signup'); env.fill();
+  const previousGate = env.gate, button = previousGate.querySelector('button'); const action = env.submit();
+  expectGateButton(button, true, '送出中…', 'true'); assert.equal(env.reloaded, 0);
+  pending.resolve(reply(201, { ok: true, pending: true })); await action;
+  assert.notEqual(env.gate, previousGate); assert.equal(env.gate.querySelector('form'), null);
+  assert.ok(env.gate.innerHTML.includes('申請已送出。請通知系統管理者核准，核准後即可使用此 email 與密碼登入。'));
+  assert.equal(env.reloaded, 0); assert.equal(env.calls.length, 2);
+});
+for (const [label, result, message] of [
+  ['400', reply(400, { error: '<synthetic signup error>' }), '<synthetic signup error>'],
+  ['network', new Error('synthetic network'), '登入服務暫時無法使用，請稍後再試'],
+]) test(`signup ${label} restores button text and removes busy state`, async () => {
+  const pending = pendingGateReply();
+  const env = gateEnvironment([reply(401, {}), () => pending.promise]);
+  await env.start(); await env.click('.sf-auth-signup'); env.fill();
+  const button = env.gate.querySelector('button'); const action = env.submit();
+  expectGateButton(button, true, '送出中…', 'true'); pending.resolve(result); await action;
+  expectGateButton(button, false, '送出申請', null); assert.equal(env.reloaded, 0);
+  assert.equal(env.gate.querySelector('[role="alert"]').textContent, message);
+});
+
+test('signup password mismatch leaves button unchanged and makes no submit request', async () => {
+  const env = gateEnvironment([reply(401, {})]); await env.start(); await env.click('.sf-auth-signup'); env.fill();
+  env.gate.querySelector('#sf-auth-confirm-password').value = 'SyntheticMismatch!9384';
+  const button = env.gate.querySelector('button'); expectGateButton(button, false, '送出申請', null);
+  await env.submit(); expectGateButton(button, false, '送出申請', null);
+  assert.equal(env.calls.length, 1); assert.equal(env.reloaded, 0);
+  assert.equal(env.gate.querySelector('[role="alert"]').textContent, '兩次密碼不一致');
 });
 test('P2.1 protected sources byte-match d9f1529 and config adds exactly one signup rewrite', () => {
   const root = new URL('../', import.meta.url);

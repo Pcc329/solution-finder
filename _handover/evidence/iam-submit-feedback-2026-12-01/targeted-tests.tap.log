@@ -1,0 +1,878 @@
+TAP version 13
+# Subtest: personal session creates menu with text email, actions, one fetch and no gate
+ok 1 - personal session creates menu with text email, actions, one fetch and no gate
+  ---
+  duration_ms: 6.0062
+  type: 'test'
+  ...
+# Subtest: HTML characters in email remain literal text and never enter assigned markup
+ok 2 - HTML characters in email remain literal text and never enter assigned markup
+  ---
+  duration_ms: 1.2244
+  type: 'test'
+  ...
+# Subtest: shared session has shared label and logout without change password
+ok 3 - shared session has shared label and logout without change password
+  ---
+  duration_ms: 1.3467
+  type: 'test'
+  ...
+# Subtest: no account menu for forced password change
+ok 4 - no account menu for forced password change
+  ---
+  duration_ms: 2.9709
+  type: 'test'
+  ...
+# Subtest: no account menu for 401
+ok 5 - no account menu for 401
+  ---
+  duration_ms: 1.4748
+  type: 'test'
+  ...
+# Subtest: no account menu for 503
+ok 6 - no account menu for 503
+  ---
+  duration_ms: 0.9628
+  type: 'test'
+  ...
+# Subtest: no account menu for network error
+ok 7 - no account menu for network error
+  ---
+  duration_ms: 1.0089
+  type: 'test'
+  ...
+# Subtest: no account menu for api key
+ok 8 - no account menu for api key
+  ---
+  duration_ms: 0.6506
+  type: 'test'
+  ...
+# Subtest: no account menu for missing method
+ok 9 - no account menu for missing method
+  ---
+  duration_ms: 0.7618
+  type: 'test'
+  ...
+# Subtest: no account menu for missing email
+ok 10 - no account menu for missing email
+  ---
+  duration_ms: 0.742
+  type: 'test'
+  ...
+# Subtest: no account menu for empty email
+ok 11 - no account menu for empty email
+  ---
+  duration_ms: 0.581
+  type: 'test'
+  ...
+# Subtest: no account menu for whitespace email
+ok 12 - no account menu for whitespace email
+  ---
+  duration_ms: 0.7678
+  type: 'test'
+  ...
+# Subtest: no account menu for non-string email
+ok 13 - no account menu for non-string email
+  ---
+  duration_ms: 0.8413
+  type: 'test'
+  ...
+# Subtest: no account menu for unknown method
+ok 14 - no account menu for unknown method
+  ---
+  duration_ms: 1.0022
+  type: 'test'
+  ...
+# Subtest: no account menu for unauthenticated
+ok 15 - no account menu for unauthenticated
+  ---
+  duration_ms: 2.0202
+  type: 'test'
+  ...
+# Subtest: toggle, outside click, Escape focus and unrelated keys follow panel state
+ok 16 - toggle, outside click, Escape focus and unrelated keys follow panel state
+  ---
+  duration_ms: 1.9968
+  type: 'test'
+  ...
+# Subtest: recreating menu replaces old element and document listeners without duplicates
+ok 17 - recreating menu replaces old element and document listeners without duplicates
+  ---
+  duration_ms: 1.6199
+  type: 'test'
+  ...
+# Subtest: logout user disables while pending, posts without body and reloads on 204
+ok 18 - logout user disables while pending, posts without body and reloads on 204
+  ---
+  duration_ms: 1.074
+  type: 'test'
+  ...
+# Subtest: logout shared disables while pending, posts without body and reloads on 204
+ok 19 - logout shared disables while pending, posts without body and reloads on 204
+  ---
+  duration_ms: 1.0511
+  type: 'test'
+  ...
+# Subtest: logout 500 keeps page, reports fixed text and re-enables retry
+ok 20 - logout 500 keeps page, reports fixed text and re-enables retry
+  ---
+  duration_ms: 1.1743
+  type: 'test'
+  ...
+# Subtest: logout network keeps page, reports fixed text and re-enables retry
+ok 21 - logout network keeps page, reports fixed text and re-enables retry
+  ---
+  duration_ms: 1.8968
+  type: 'test'
+  ...
+# Subtest: voluntary change closes menu and opens three-password dialog with notice and cancel only
+ok 22 - voluntary change closes menu and opens three-password dialog with notice and cancel only
+  ---
+  duration_ms: 1.4326
+  type: 'test'
+  ...
+# Subtest: cancel removes voluntary gate with no request or reload; menu can open it again
+ok 23 - cancel removes voluntary gate with no request or reload; menu can open it again
+  ---
+  duration_ms: 0.834
+  type: 'test'
+  ...
+# Subtest: voluntary mismatched new passwords show text and do not fetch
+ok 24 - voluntary mismatched new passwords show text and do not fetch
+  ---
+  duration_ms: 1.3941
+  type: 'test'
+  ...
+# Subtest: voluntary success posts exact body, keeps page, replaces card and closes without fetch
+ok 25 - voluntary success posts exact body, keeps page, replaces card and closes without fetch
+  ---
+  duration_ms: 1.6165
+  type: 'test'
+  ...
+# Subtest: voluntary wrong current password shows literal error, keeps dialog and enables button
+ok 26 - voluntary wrong current password shows literal error, keeps dialog and enables button
+  ---
+  duration_ms: 1.1326
+  type: 'test'
+  ...
+# Subtest: voluntary HTML policy message shows literal error, keeps dialog and enables button
+ok 27 - voluntary HTML policy message shows literal error, keeps dialog and enables button
+  ---
+  duration_ms: 0.8015
+  type: 'test'
+  ...
+# Subtest: voluntary network shows literal error, keeps dialog and enables button
+ok 28 - voluntary network shows literal error, keeps dialog and enables button
+  ---
+  duration_ms: 0.9795
+  type: 'test'
+  ...
+# Subtest: forced change retains original title, explanation, notice, no cancel, reload on success
+ok 29 - forced change retains original title, explanation, notice, no cancel, reload on success
+  ---
+  duration_ms: 0.8053
+  type: 'test'
+  ...
+# Subtest: scoped menu styles, fixed low stacking order, responsive width, print and pure JS
+ok 30 - scoped menu styles, fixed low stacking order, responsive width, print and pure JS
+  ---
+  duration_ms: 0.3792
+  type: 'test'
+  ...
+# Subtest: floating user logout feedback stays busy while pending and disabled after reload
+ok 31 - floating user logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 2.0789
+  type: 'test'
+  ...
+# Subtest: floating shared logout feedback stays busy while pending and disabled after reload
+ok 32 - floating shared logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 0.715
+  type: 'test'
+  ...
+# Subtest: navigation user logout feedback stays busy while pending and disabled after reload
+ok 33 - navigation user logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 0.8637
+  type: 'test'
+  ...
+# Subtest: navigation shared logout feedback stays busy while pending and disabled after reload
+ok 34 - navigation shared logout feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 0.9165
+  type: 'test'
+  ...
+# Subtest: floating logout 500 restores button text and removes busy state
+ok 35 - floating logout 500 restores button text and removes busy state
+  ---
+  duration_ms: 1.2154
+  type: 'test'
+  ...
+# Subtest: floating logout network restores button text and removes busy state
+ok 36 - floating logout network restores button text and removes busy state
+  ---
+  duration_ms: 1.1504
+  type: 'test'
+  ...
+# Subtest: navigation logout 500 restores button text and removes busy state
+ok 37 - navigation logout 500 restores button text and removes busy state
+  ---
+  duration_ms: 0.9932
+  type: 'test'
+  ...
+# Subtest: navigation logout network restores button text and removes busy state
+ok 38 - navigation logout network restores button text and removes busy state
+  ---
+  duration_ms: 1.2154
+  type: 'test'
+  ...
+# Subtest: voluntary password change shows pending feedback and replaces the card on success
+ok 39 - voluntary password change shows pending feedback and replaces the card on success
+  ---
+  duration_ms: 1.6517
+  type: 'test'
+  ...
+# Subtest: voluntary password change 400 restores button text and removes busy state
+ok 40 - voluntary password change 400 restores button text and removes busy state
+  ---
+  duration_ms: 1.6004
+  type: 'test'
+  ...
+# Subtest: voluntary password change network restores button text and removes busy state
+ok 41 - voluntary password change network restores button text and removes busy state
+  ---
+  duration_ms: 1.7598
+  type: 'test'
+  ...
+# Subtest: voluntary password mismatch leaves button unchanged and makes no submit request
+ok 42 - voluntary password mismatch leaves button unchanged and makes no submit request
+  ---
+  duration_ms: 1.2118
+  type: 'test'
+  ...
+# Subtest: gate preserves exact notice, personal email/password form, title, pure JS and no inline events
+ok 43 - gate preserves exact notice, personal email/password form, title, pure JS and no inline events
+  ---
+  duration_ms: 4.4267
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for undefined
+ok 44 - gate does not expose shared entry for undefined
+  ---
+  duration_ms: 1.3175
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for false
+ok 45 - gate does not expose shared entry for false
+  ---
+  duration_ms: 1.1371
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for true
+ok 46 - gate does not expose shared entry for true
+  ---
+  duration_ms: 1.2574
+  type: 'test'
+  ...
+# Subtest: gate does not expose shared entry for 1
+ok 47 - gate does not expose shared entry for 1
+  ---
+  duration_ms: 1.1078
+  type: 'test'
+  ...
+# Subtest: shared entry appears only after explicit server flag; toggled request contains password only
+ok 48 - shared entry appears only after explicit server flag; toggled request contains password only
+  ---
+  duration_ms: 2.5383
+  type: 'test'
+  ...
+# Subtest: login must-change opens change form and only reloads after successful update
+ok 49 - login must-change opens change form and only reloads after successful update
+  ---
+  duration_ms: 1.3225
+  type: 'test'
+  ...
+# Subtest: session-check must-change opens change form and only reloads after successful update
+ok 50 - session-check must-change opens change form and only reloads after successful update
+  ---
+  duration_ms: 1.0795
+  type: 'test'
+  ...
+# Subtest: authenticated normal session leaves page accessible without a gate
+ok 51 - authenticated normal session leaves page accessible without a gate
+  ---
+  duration_ms: 1.0417
+  type: 'test'
+  ...
+# Subtest: server errors appear as text, including password policy errors; network errors use fixed message
+ok 52 - server errors appear as text, including password policy errors; network errors use fixed message
+  ---
+  duration_ms: 1.4996
+  type: 'test'
+  ...
+# Subtest: session-check network failure gives login gate with fixed service message and no shared entry
+ok 53 - session-check network failure gives login gate with fixed service message and no shared entry
+  ---
+  duration_ms: 1.0807
+  type: 'test'
+  ...
+# Subtest: personal login feedback stays busy while pending and disabled after reload
+ok 54 - personal login feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 0.7893
+  type: 'test'
+  ...
+# Subtest: shared login feedback stays busy while pending and disabled after reload
+ok 55 - shared login feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 0.7495
+  type: 'test'
+  ...
+# Subtest: personal login 400 restores button text and removes busy state
+ok 56 - personal login 400 restores button text and removes busy state
+  ---
+  duration_ms: 0.7968
+  type: 'test'
+  ...
+# Subtest: personal login network restores button text and removes busy state
+ok 57 - personal login network restores button text and removes busy state
+  ---
+  duration_ms: 0.6635
+  type: 'test'
+  ...
+# Subtest: forced password change feedback stays busy while pending and disabled after reload
+ok 58 - forced password change feedback stays busy while pending and disabled after reload
+  ---
+  duration_ms: 1.1128
+  type: 'test'
+  ...
+# Subtest: forced password change 400 restores button text and removes busy state
+ok 59 - forced password change 400 restores button text and removes busy state
+  ---
+  duration_ms: 0.9855
+  type: 'test'
+  ...
+# Subtest: forced password change network restores button text and removes busy state
+ok 60 - forced password change network restores button text and removes busy state
+  ---
+  duration_ms: 0.8552
+  type: 'test'
+  ...
+# Subtest: forced password mismatch leaves button unchanged and makes no submit request
+ok 61 - forced password mismatch leaves button unchanged and makes no submit request
+  ---
+  duration_ms: 1.2136
+  type: 'test'
+  ...
+# Subtest: login requiring password change replaces the pending form without reloading
+ok 62 - login requiring password change replaces the pending form without reloading
+  ---
+  duration_ms: 1.1682
+  type: 'test'
+  ...
+# (node:20464) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/S25036/OneDrive%20-%20%E6%98%93%E5%8B%9D%E8%B3%87%E8%A8%8A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/%E6%96%87%E4%BB%B6/ChatGPT/%E7%94%A2%E6%A5%AD%E8%B3%87%E6%96%99%E5%BA%AB/_iam_password_ascii_2026-12-01/api/auth.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\S25036\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: signup creates confirmed auth user then exact pending role with service role, no session or usage
+ok 63 - signup creates confirmed auth user then exact pending role with service role, no session or usage
+  ---
+  duration_ms: 7.8678
+  type: 'test'
+  ...
+# Subtest: signup rejects GET without fetch
+ok 64 - signup rejects GET without fetch
+  ---
+  duration_ms: 1.2031
+  type: 'test'
+  ...
+# Subtest: signup rejects PUT without fetch
+ok 65 - signup rejects PUT without fetch
+  ---
+  duration_ms: 0.4458
+  type: 'test'
+  ...
+# Subtest: signup rejects DELETE without fetch
+ok 66 - signup rejects DELETE without fetch
+  ---
+  duration_ms: 0.4694
+  type: 'test'
+  ...
+# Subtest: signup rejects OPTIONS without fetch
+ok 67 - signup rejects OPTIONS without fetch
+  ---
+  duration_ms: 0.3767
+  type: 'test'
+  ...
+# Subtest: signup validation: blank name returns 400 without fetch
+ok 68 - signup validation: blank name returns 400 without fetch
+  ---
+  duration_ms: 0.669
+  type: 'test'
+  ...
+# Subtest: signup validation: non-string name returns 400 without fetch
+ok 69 - signup validation: non-string name returns 400 without fetch
+  ---
+  duration_ms: 0.3633
+  type: 'test'
+  ...
+# Subtest: signup validation: 51 code points returns 400 without fetch
+ok 70 - signup validation: 51 code points returns 400 without fetch
+  ---
+  duration_ms: 0.3929
+  type: 'test'
+  ...
+# Subtest: signup validation: missing name returns 400 without fetch
+ok 71 - signup validation: missing name returns 400 without fetch
+  ---
+  duration_ms: 0.287
+  type: 'test'
+  ...
+# Subtest: signup validation: invalid email returns 400 without fetch
+ok 72 - signup validation: invalid email returns 400 without fetch
+  ---
+  duration_ms: 0.4143
+  type: 'test'
+  ...
+# Subtest: signup validation: non-string email returns 400 without fetch
+ok 73 - signup validation: non-string email returns 400 without fetch
+  ---
+  duration_ms: 0.2504
+  type: 'test'
+  ...
+# Subtest: signup validation: gmail domain returns 400 without fetch
+ok 74 - signup validation: gmail domain returns 400 without fetch
+  ---
+  duration_ms: 0.3272
+  type: 'test'
+  ...
+# Subtest: signup validation: suffix spoof returns 400 without fetch
+ok 75 - signup validation: suffix spoof returns 400 without fetch
+  ---
+  duration_ms: 0.2399
+  type: 'test'
+  ...
+# Subtest: signup validation: subdomain returns 400 without fetch
+ok 76 - signup validation: subdomain returns 400 without fetch
+  ---
+  duration_ms: 0.2956
+  type: 'test'
+  ...
+# Subtest: signup validation: seven characters returns 400 without fetch
+ok 77 - signup validation: seven characters returns 400 without fetch
+  ---
+  duration_ms: 0.2385
+  type: 'test'
+  ...
+# Subtest: signup validation: non-string password returns 400 without fetch
+ok 78 - signup validation: non-string password returns 400 without fetch
+  ---
+  duration_ms: 0.156
+  type: 'test'
+  ...
+# Subtest: signup validation: blacklist returns 400 without fetch
+ok 79 - signup validation: blacklist returns 400 without fetch
+  ---
+  duration_ms: 0.9728
+  type: 'test'
+  ...
+# Subtest: signup validation: account in password returns 400 without fetch
+ok 80 - signup validation: account in password returns 400 without fetch
+  ---
+  duration_ms: 0.1957
+  type: 'test'
+  ...
+# Subtest: signup validation: over 72 bytes returns 400 without fetch
+ok 81 - signup validation: over 72 bytes returns 400 without fetch
+  ---
+  duration_ms: 0.4969
+  type: 'test'
+  ...
+# Subtest: signup rejects a Chinese password before any fetch and exposes no password in responses or logs
+ok 82 - signup rejects a Chinese password before any fetch and exposes no password in responses or logs
+  ---
+  duration_ms: 0.4473
+  type: 'test'
+  ...
+# Subtest: signup normalizes uppercase and whitespace for iii.org.tw
+ok 83 - signup normalizes uppercase and whitespace for iii.org.tw
+  ---
+  duration_ms: 0.6029
+  type: 'test'
+  ...
+# Subtest: signup normalizes uppercase and whitespace for isd4.biz
+ok 84 - signup normalizes uppercase and whitespace for isd4.biz
+  ---
+  duration_ms: 0.3434
+  type: 'test'
+  ...
+# Subtest: signup sixth request blocked through 59:59.999, recovers at exactly 60 minutes
+ok 85 - signup sixth request blocked through 59:59.999, recovers at exactly 60 minutes
+  ---
+  duration_ms: 1.0355
+  type: 'test'
+  ...
+# Subtest: invalid signup counts; signup, login and change-password IP limits are independent
+ok 86 - invalid signup counts; signup, login and change-password IP limits are independent
+  ---
+  duration_ms: 1.7039
+  type: 'test'
+  ...
+# Subtest: signup IP extraction shares trimmed first forwarded address and socket fallback with login
+ok 87 - signup IP extraction shares trimmed first forwarded address and socket fallback with login
+  ---
+  duration_ms: 0.2139
+  type: 'test'
+  ...
+# Subtest: signup duplicate code=email_exists returns 409 without role insert
+ok 88 - signup duplicate code=email_exists returns 409 without role insert
+  ---
+  duration_ms: 0.2398
+  type: 'test'
+  ...
+# Subtest: signup duplicate error_code=email_exists returns 409 without role insert
+ok 89 - signup duplicate error_code=email_exists returns 409 without role insert
+  ---
+  duration_ms: 0.2347
+  type: 'test'
+  ...
+# Subtest: signup duplicate code=user_already_exists returns 409 without role insert
+ok 90 - signup duplicate code=user_already_exists returns 409 without role insert
+  ---
+  duration_ms: 0.2637
+  type: 'test'
+  ...
+# Subtest: signup duplicate error_code=user_already_exists returns 409 without role insert
+ok 91 - signup duplicate error_code=user_already_exists returns 409 without role insert
+  ---
+  duration_ms: 0.2683
+  type: 'test'
+  ...
+# Subtest: signup duplicate code is recognized independently of HTTP 422
+ok 92 - signup duplicate code is recognized independently of HTTP 422
+  ---
+  duration_ms: 0.262
+  type: 'test'
+  ...
+# Subtest: signup other 422 weak_password returns safe 400 without role insert
+ok 93 - signup other 422 weak_password returns safe 400 without role insert
+  ---
+  duration_ms: 0.2315
+  type: 'test'
+  ...
+# Subtest: signup other 422 validation_failed returns safe 400 without role insert
+ok 94 - signup other 422 validation_failed returns safe 400 without role insert
+  ---
+  duration_ms: 0.1873
+  type: 'test'
+  ...
+# Subtest: signup other 422 unrecognized returns safe 400 without role insert
+ok 95 - signup other 422 unrecognized returns safe 400 without role insert
+  ---
+  duration_ms: 0.1545
+  type: 'test'
+  ...
+# Subtest: signup admin 500 returns safe 503 without role insert
+ok 96 - signup admin 500 returns safe 503 without role insert
+  ---
+  duration_ms: 0.3508
+  type: 'test'
+  ...
+# Subtest: signup admin 503 returns safe 503 without role insert
+ok 97 - signup admin 503 returns safe 503 without role insert
+  ---
+  duration_ms: 0.2458
+  type: 'test'
+  ...
+# Subtest: signup admin 429 returns safe 503 without role insert
+ok 98 - signup admin 429 returns safe 503 without role insert
+  ---
+  duration_ms: 0.201
+  type: 'test'
+  ...
+# Subtest: signup admin 400 returns safe 503 without role insert
+ok 99 - signup admin 400 returns safe 503 without role insert
+  ---
+  duration_ms: 0.2416
+  type: 'test'
+  ...
+# Subtest: signup admin network returns safe 503 without role insert
+ok 100 - signup admin network returns safe 503 without role insert
+  ---
+  duration_ms: 0.3177
+  type: 'test'
+  ...
+# Subtest: signup admin invalid-uuid returns safe 503 without role insert
+ok 101 - signup admin invalid-uuid returns safe 503 without role insert
+  ---
+  duration_ms: 1.6576
+  type: 'test'
+  ...
+# Subtest: signup admin missing-id returns safe 503 without role insert
+ok 102 - signup admin missing-id returns safe 503 without role insert
+  ---
+  duration_ms: 0.5391
+  type: 'test'
+  ...
+# Subtest: signup admin null-json returns safe 503 without role insert
+ok 103 - signup admin null-json returns safe 503 without role insert
+  ---
+  duration_ms: 0.4929
+  type: 'test'
+  ...
+# Subtest: signup admin invalid-json returns safe 503 without role insert
+ok 104 - signup admin invalid-json returns safe 503 without role insert
+  ---
+  duration_ms: 0.6116
+  type: 'test'
+  ...
+# Subtest: signup admin missing-url returns safe 503 without role insert
+ok 105 - signup admin missing-url returns safe 503 without role insert
+  ---
+  duration_ms: 0.3693
+  type: 'test'
+  ...
+# Subtest: signup admin missing-key returns safe 503 without role insert
+ok 106 - signup admin missing-key returns safe 503 without role insert
+  ---
+  duration_ms: 0.6233
+  type: 'test'
+  ...
+# Subtest: role insert 500 compensates with exactly one service role DELETE
+ok 107 - role insert 500 compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.8151
+  type: 'test'
+  ...
+# Subtest: role insert network compensates with exactly one service role DELETE
+ok 108 - role insert network compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.6052
+  type: 'test'
+  ...
+# Subtest: role insert invalid-json compensates with exactly one service role DELETE
+ok 109 - role insert invalid-json compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.3327
+  type: 'test'
+  ...
+# Subtest: role insert unrelated-constraint compensates with exactly one service role DELETE
+ok 110 - role insert unrelated-constraint compensates with exactly one service role DELETE
+  ---
+  duration_ms: 0.3142
+  type: 'test'
+  ...
+# Subtest: pending queue constraint compensates and returns specific safe error
+ok 111 - pending queue constraint compensates and returns specific safe error
+  ---
+  duration_ms: 0.3444
+  type: 'test'
+  ...
+# Subtest: queue classification requires both code and message: wrong-code
+ok 112 - queue classification requires both code and message: wrong-code
+  ---
+  duration_ms: 0.2998
+  type: 'test'
+  ...
+# Subtest: queue classification requires both code and message: wrong-message
+ok 113 - queue classification requires both code and message: wrong-message
+  ---
+  duration_ms: 0.2292
+  type: 'test'
+  ...
+# Subtest: failed cleanup 500, queue-full=false: only fixed orphan code is logged
+ok 114 - failed cleanup 500, queue-full=false: only fixed orphan code is logged
+  ---
+  duration_ms: 0.3986
+  type: 'test'
+  ...
+# Subtest: failed cleanup 500, queue-full=true: only fixed orphan code is logged
+ok 115 - failed cleanup 500, queue-full=true: only fixed orphan code is logged
+  ---
+  duration_ms: 0.3718
+  type: 'test'
+  ...
+# Subtest: failed cleanup network, queue-full=false: only fixed orphan code is logged
+ok 116 - failed cleanup network, queue-full=false: only fixed orphan code is logged
+  ---
+  duration_ms: 0.3308
+  type: 'test'
+  ...
+# Subtest: failed cleanup network, queue-full=true: only fixed orphan code is logged
+ok 117 - failed cleanup network, queue-full=true: only fixed orphan code is logged
+  ---
+  duration_ms: 0.451
+  type: 'test'
+  ...
+# Subtest: login pending denies without cookie
+ok 118 - login pending denies without cookie
+  ---
+  duration_ms: 0.8475
+  type: 'test'
+  ...
+# Subtest: login suspended-self denies without cookie
+ok 119 - login suspended-self denies without cookie
+  ---
+  duration_ms: 0.5957
+  type: 'test'
+  ...
+# Subtest: login inactive-super denies without cookie
+ok 120 - login inactive-super denies without cookie
+  ---
+  duration_ms: 0.4416
+  type: 'test'
+  ...
+# Subtest: login missing denies without cookie
+ok 121 - login missing denies without cookie
+  ---
+  duration_ms: 0.4261
+  type: 'test'
+  ...
+# Subtest: getUserRole source unknown fails closed with 503 and no cache
+ok 122 - getUserRole source unknown fails closed with 503 and no cache
+  ---
+  duration_ms: 1.8627
+  type: 'test'
+  ...
+# Subtest: getUserRole source missing fails closed with 503 and no cache
+ok 123 - getUserRole source missing fails closed with 503 and no cache
+  ---
+  duration_ms: 0.8675
+  type: 'test'
+  ...
+# Subtest: getUserRole source null fails closed with 503 and no cache
+ok 124 - getUserRole source null fails closed with 503 and no cache
+  ---
+  duration_ms: 0.6354
+  type: 'test'
+  ...
+# Subtest: getUserRole approved number fails closed with 503 and no cache
+ok 125 - getUserRole approved number fails closed with 503 and no cache
+  ---
+  duration_ms: 0.3636
+  type: 'test'
+  ...
+# Subtest: getUserRole approved missing fails closed with 503 and no cache
+ok 126 - getUserRole approved missing fails closed with 503 and no cache
+  ---
+  duration_ms: 0.3932
+  type: 'test'
+  ...
+# Subtest: getUserRole approved boolean fails closed with 503 and no cache
+ok 127 - getUserRole approved boolean fails closed with 503 and no cache
+  ---
+  duration_ms: 1.1368
+  type: 'test'
+  ...
+# Subtest: getUserRole approved object fails closed with 503 and no cache
+ok 128 - getUserRole approved object fails closed with 503 and no cache
+  ---
+  duration_ms: 0.4036
+  type: 'test'
+  ...
+# Subtest: getUserRole exposes new fields while requireAuth identity remains unchanged
+ok 129 - getUserRole exposes new fields while requireAuth identity remains unchanged
+  ---
+  duration_ms: 0.2692
+  type: 'test'
+  ...
+# Subtest: pending role remains unauthorized under requireAuth and never gets identity fields
+ok 130 - pending role remains unauthorized under requireAuth and never gets identity fields
+  ---
+  duration_ms: 0.3014
+  type: 'test'
+  ...
+# Subtest: gate personal signup entry opens exact fields, title, description, policy and full notice; back restores personal
+ok 131 - gate personal signup entry opens exact fields, title, description, policy and full notice; back restores personal
+  ---
+  duration_ms: 1.8092
+  type: 'test'
+  ...
+# Subtest: gate login change-password mode has no signup entry
+ok 132 - gate login change-password mode has no signup entry
+  ---
+  duration_ms: 0.9011
+  type: 'test'
+  ...
+# Subtest: gate session-check change-password mode has no signup entry
+ok 133 - gate session-check change-password mode has no signup entry
+  ---
+  duration_ms: 0.6059
+  type: 'test'
+  ...
+# Subtest: gate password mismatch makes no request; 201 shows completion without form or reload; back restores personal
+ok 134 - gate password mismatch makes no request; 201 shows completion without form or reload; back restores personal
+  ---
+  duration_ms: 0.9453
+  type: 'test'
+  ...
+# Subtest: gate signup 400 uses textContent and keeps retry enabled
+ok 135 - gate signup 400 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 0.6941
+  type: 'test'
+  ...
+# Subtest: gate signup 409 uses textContent and keeps retry enabled
+ok 136 - gate signup 409 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 0.8651
+  type: 'test'
+  ...
+# Subtest: gate signup 429 uses textContent and keeps retry enabled
+ok 137 - gate signup 429 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 0.6696
+  type: 'test'
+  ...
+# Subtest: gate signup 503 uses textContent and keeps retry enabled
+ok 138 - gate signup 503 uses textContent and keeps retry enabled
+  ---
+  duration_ms: 0.6511
+  type: 'test'
+  ...
+# Subtest: gate pending login displays exact server message without reload
+ok 139 - gate pending login displays exact server message without reload
+  ---
+  duration_ms: 1.0738
+  type: 'test'
+  ...
+# Subtest: signup feedback stays busy while pending then replaces the form on success
+ok 140 - signup feedback stays busy while pending then replaces the form on success
+  ---
+  duration_ms: 1.507
+  type: 'test'
+  ...
+# Subtest: signup 400 restores button text and removes busy state
+ok 141 - signup 400 restores button text and removes busy state
+  ---
+  duration_ms: 1.2284
+  type: 'test'
+  ...
+# Subtest: signup network restores button text and removes busy state
+ok 142 - signup network restores button text and removes busy state
+  ---
+  duration_ms: 1.0609
+  type: 'test'
+  ...
+# Subtest: signup password mismatch leaves button unchanged and makes no submit request
+ok 143 - signup password mismatch leaves button unchanged and makes no submit request
+  ---
+  duration_ms: 1.5103
+  type: 'test'
+  ...
+# Subtest: P2.1 protected sources byte-match d9f1529 and config adds exactly one signup rewrite
+ok 144 - P2.1 protected sources byte-match d9f1529 and config adds exactly one signup rewrite
+  ---
+  duration_ms: 350.8514
+  type: 'test'
+  ...
+1..144
+# tests 144
+# suites 0
+# pass 144
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 675.0015

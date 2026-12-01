@@ -83,7 +83,11 @@
         error.textContent = '兩次密碼不一致';
         return;
       }
+      const originalText = button.textContent;
+      let reloading = false;
       button.disabled = true;
+      button.textContent = signingUp ? '送出中…' : changing ? '變更中…' : '登入中…';
+      button.setAttribute('aria-busy', 'true');
       try {
         const response = await fetch(signingUp ? '/api/signup' : changing ? '/api/change-password' : '/api/login', {
           method: 'POST', credentials: 'same-origin',
@@ -100,11 +104,19 @@
           card.querySelector('.sf-auth-close').addEventListener('click', () => gate.remove());
         } else if (signingUp) addGate('signup-success');
         else if (!changing && data.must_change_password === true) addGate('change');
-        else window.location.reload();
+        else {
+          reloading = true;
+          button.textContent = changing ? '密碼已變更，載入中…' : '登入成功，載入中…';
+          window.location.reload();
+        }
       } catch {
         error.textContent = unavailable;
       } finally {
-        button.disabled = false;
+        if (!reloading) {
+          button.disabled = false;
+          button.textContent = originalText;
+          button.removeAttribute('aria-busy');
+        }
       }
     });
   }
@@ -182,16 +194,26 @@
   }
 
   async function logoutAccount(logout, error) {
+    const originalText = logout.textContent;
+    let reloading = false;
     logout.disabled = true;
+    logout.textContent = '登出中…';
+    logout.setAttribute('aria-busy', 'true');
     error.textContent = '';
     try {
       const response = await fetch('/api/logout', { method: 'POST', credentials: 'same-origin' });
       if (!response.ok) throw new Error('logout failed');
+      reloading = true;
+      logout.textContent = '已登出，重新載入中…';
       window.location.reload();
     } catch {
       error.textContent = '登出失敗，請稍後再試';
     } finally {
-      logout.disabled = false;
+      if (!reloading) {
+        logout.disabled = false;
+        logout.textContent = originalText;
+        logout.removeAttribute('aria-busy');
+      }
     }
   }
 
