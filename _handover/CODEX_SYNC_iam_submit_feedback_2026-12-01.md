@@ -4,9 +4,9 @@
 
 - Repo：`Pcc329/solution-finder`。
 - 基準：`main` / `b032f1a3449b297636cad9ce01ded9dce6b1c775`（PR #324 squash merge 後）。
-- 分支：`fix/iam-submit-feedback-2026-12-01`。
+- 分支：`fix/iam-submit-feedback-2026-12-01`；實作 commit：`3762b9bdbe891e43cbcf5cc5d82607332053c1d7`，後續僅補記本文件的 PR 資訊。
 - 依據：`codex_spec_iam_submit_feedback_2026-12-01.md`。
-- PR：全套 807／807 通過後建立，連結於建立後補入；不合併。
+- PR：[PR #325](https://github.com/Pcc329/solution-finder/pull/325)，全套 807／807 通過後建立；保持 open、未合併。
 
 ## 修改檔案
 
