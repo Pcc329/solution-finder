@@ -70,7 +70,7 @@ for (const trigger of ['login', 'session-check']) test(`${trigger} must-change o
     assert.deepEqual(JSON.parse(env.calls[1].body), { email: 'synthetic@iii.org.tw', password: 'temporary' });
   }
   assert.equal(env.reloaded, 0); assert.equal(env.gate.querySelector('#sf-auth-email'), null);
-  assert.ok(env.gate.innerHTML.includes('至少 8 個字元，可使用中文；請勿使用常見密碼'));
+  assert.ok(env.gate.innerHTML.includes('至少 8 個字元，僅限英文、數字與符號；請勿使用常見密碼'));
   assert.equal(env.gate.querySelector('.sf-auth-switch'), null);
   env.gate.querySelector('#sf-auth-password').value = 'temporary';
   env.gate.querySelector('#sf-auth-new-password').value = 'Secure!8392';

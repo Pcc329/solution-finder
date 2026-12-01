@@ -295,7 +295,7 @@ for (const mode of ['shared', 'api_key', 'none']) test(`change-password rejects 
   assert.equal((await action('change-password', {}, options)).code, 401); assert.equal(ctx.calls.length, 0);
 });
 const policyCases = [
-  ['seven characters', 'abc!123', /8/], ['over 72 bytes', '中'.repeat(25), /72/],
+  ['seven characters', 'abc!123', /8/], ['over 72 bytes', 'Az!9'.repeat(19), /72/],
   ['same password', 'temporary', /目前密碼/], ['account name ignoring case', 'XXPERSONYY', /帳號名稱/],
   ['blacklist ignoring case', 'PaSsWoRd1', /常見密碼/],
 ];
@@ -304,12 +304,76 @@ for (const [label, value, error] of policyCases) test(`change-password rejects $
   const result = await action('change-password', { current_password: 'temporary', new_password: value });
   assert.equal(result.code, 400); assert.match(result.body.error, error); assert.equal(grantCalls().length, 0);
 });
-test('password length uses Unicode code points and accepts eight Chinese characters', async () => {
+const asciiPolicyMessage = '密碼僅限英文、數字與符號（不可使用中文、全形字元或空白）';
+test('password policy rejects non-ASCII characters', async () => {
   assert.match(passwordPolicyError('old', '😀'.repeat(7), ctx.email), /8/);
-  assert.equal(passwordPolicyError('old', '😀'.repeat(8), ctx.email), null);
   assert.equal(passwordPolicyError('old', 'abcdefgX', 'ab@iii.org.tw'), null);
-  const result = await action('change-password', { current_password: 'temporary', new_password: '春夏秋冬日月星辰' });
-  assert.equal(result.code, 200);
+  for (const next of ['😀'.repeat(8), '春夏秋冬日月星辰']) {
+    assert.equal(passwordPolicyError('old', next, ctx.email), asciiPolicyMessage);
+    const result = await action('change-password', { current_password: 'temporary', new_password: next });
+    assert.equal(result.code, 400); assert.deepEqual(result.body, { error: asciiPolicyMessage });
+    assert.equal(grantCalls().length, 0);
+    for (const value of ['temporary', next]) assert.equal(JSON.stringify(result.body).includes(value), false);
+  }
+  assert.deepEqual(ctx.logs, []);
+  assert.equal((await action('change-password', { current_password: 'temporary', new_password: 'abcdefgX' })).code, 200);
+});
+
+const nonAsciiCases = [
+  ['Chinese', '春夏秋冬日月星辰'], ['fullwidth letters and digits', 'ＡＢＣＤ１２３４'],
+  ['space', 'abcd 1234'], ['tab', 'abcd\t1234'], ['emoji', 'abcd123😀'],
+  ['mixed Chinese', 'abcd123中'], ['leading space', ' abcdefgX'], ['trailing space', 'abcdefgX '],
+  ['newline', 'abcdefgX\n'], ['carriage return', 'abcdefgX\r'], ['NUL', 'abcd\x001234'],
+  ['DEL', 'abcd\x7f1234'], ['nonbreaking space', 'abcd\u00a01234'], ['combining accent', 'abcdefgX\u0301'],
+];
+for (const [label, next] of nonAsciiCases) test(`password policy rejects ${label} without transforming input`, () => {
+  assert.equal(passwordPolicyError('old', next, ctx.email), asciiPolicyMessage);
+});
+const printableSymbols = '!"#$%&\'()*+,-./:;<=>?@[\\]^_`{|}~';
+for (const [label, next] of [['letters digits and symbol', 'Az!3456789'], ['all 32 symbols', printableSymbols], ['exactly 72 bytes', 'Az!9'.repeat(18)]]) {
+  test(`password policy accepts ${label}`, () => {
+    if (next === printableSymbols) assert.equal(next.length, 32);
+    assert.equal(passwordPolicyError('old', next, ctx.email), null);
+  });
+}
+
+test('login accepts an existing Chinese password exactly like an ASCII password (P3)', async () => {
+  const passwords = ['SyntheT!9438', '春夏秋冬日月星辰'];
+  const results = [];
+  for (const password of passwords) {
+    const result = await action('login', { email: ctx.email, password });
+    assert.equal(result.code, 200); assert.deepEqual(result.body, { ok: true, must_change_password: false });
+    assert.match(result.headers['Set-Cookie'], /^sf_session=v2\./);
+    assert.equal(grantCalls().at(-1).row.password, password);
+    results.push({ body: result.body, headers: result.headers });
+  }
+  assert.equal(grantCalls().length, 2); assert.deepEqual(results[1], results[0]);
+  for (const password of passwords) assert.equal(JSON.stringify(results).includes(password), false);
+  assert.deepEqual(ctx.logs, []);
+});
+
+for (const mustChange of [false, true]) test(`change-password accepts a Chinese current password and an ASCII new password; must-change=${mustChange} (P4)`, async () => {
+  ctx.role.must_change_password = mustChange;
+  const current = '春夏秋冬日月星辰', next = 'SyntheT!9438';
+  const result = await action('change-password', { current_password: current, new_password: next });
+  assert.equal(result.code, 200); assert.deepEqual(result.body, { ok: true });
+  assert.equal(grantCalls().length, 1); assert.deepEqual(grantCalls()[0].row, { email: ctx.email, password: current });
+  assert.deepEqual(ctx.calls.find(call => call.method === 'PUT').row, { password: next });
+  assert.deepEqual(ctx.calls.find(call => call.method === 'PATCH').row, { must_change_password: false });
+  for (const password of [current, next]) assert.equal(JSON.stringify(result.body).includes(password), false);
+  assert.deepEqual(ctx.logs, []);
+});
+
+test('legacy Chinese password grant errors expose no passwords in responses or logs', async () => {
+  ctx.grantStatus = 400;
+  const current = '春夏秋冬日月星辰', next = 'SyntheT!9438';
+  const results = [await action('login', { email: ctx.email, password: current }),
+    await action('change-password', { current_password: current, new_password: next })];
+  for (const result of results) {
+    assert.equal(result.code, 401);
+    for (const password of [current, next]) assert.equal(JSON.stringify(result.body).includes(password), false);
+  }
+  assert.equal(grantCalls().length, 2); assert.deepEqual(ctx.logs, []);
 });
 for (const password of ['12345678','123456789','1234567890','87654321','11111111','00000000','password','password1','passw0rd','qwertyui','qwerty123','abcd1234','1qaz2wsx','iloveyou','a1234567','aa123456','iii12345','iii@1234','solution','solution1','sf123456','admin123','welcome1','taiwan123']) {
   test(`required common-password blacklist: ${password}`, () => assert.match(passwordPolicyError('different', password.toUpperCase(), 'otherperson@iii.org.tw'), /常見密碼/));

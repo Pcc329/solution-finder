@@ -93,15 +93,24 @@ const invalidCases = [
   ['subdomain', { email: 'applicant@sub.iii.org.tw' }, /請使用院內 email/],
   ['seven characters', { password: 'Az!3456' }, /8 個字元/], ['non-string password', { password: 12345678 }, /8 個字元/],
   ['blacklist', { password: 'password' }, /常見密碼/], ['account in password', { password: 'APPlicant!934' }, /帳號名稱/],
-  ['over 72 bytes', { password: '密'.repeat(25) }, /72 bytes/],
+  ['over 72 bytes', { password: 'Az!9'.repeat(19) }, /72 bytes/],
 ];
 for (const [label, overrides, message] of invalidCases) test(`signup validation: ${label} returns 400 without fetch`, async () => {
   const res = await invoke('signup', { name: '測試', email, password, ...overrides });
   assert.equal(res.code, 400); assert.match(res.body.error, message); assert.equal(ctx.calls.length, 0);
 });
+test('signup rejects a Chinese password before any fetch and exposes no password in responses or logs', async () => {
+  const next = '春夏秋冬日月星辰';
+  const res = await invoke('signup', { name: '測試', email, password: next });
+  assert.equal(res.code, 400);
+  assert.deepEqual(res.body, { error: '密碼僅限英文、數字與符號（不可使用中文、全形字元或空白）' });
+  assert.equal(ctx.calls.length, 0); assert.deepEqual(ctx.logs, []);
+  assert.equal(JSON.stringify({ body: res.body, logs: ctx.logs }).includes(next), false);
+});
 for (const domain of ['iii.org.tw', 'isd4.biz']) test(`signup normalizes uppercase and whitespace for ${domain}`, async () => {
-  const res = await invoke('signup', { name: '😀'.repeat(50), email: `  APPLICANT@${domain.toUpperCase()} `, password: '密'.repeat(24) });
+  const res = await invoke('signup', { name: '😀'.repeat(50), email: `  APPLICANT@${domain.toUpperCase()} `, password: 'Az!9'.repeat(18) });
   assert.equal(res.code, 201); assert.equal(ctx.calls[0].body.email, `applicant@${domain}`);
+  assert.equal(ctx.calls[0].body.password, 'Az!9'.repeat(18));
   assert.equal(inserts()[0].body.note, `自行申請；申請人填寫姓名：${'😀'.repeat(50)}`);
 });
 test('signup sixth request blocked through 59:59.999, recovers at exactly 60 minutes', async () => {
@@ -257,7 +266,7 @@ function gateEnvironment(replies) {
 test('gate personal signup entry opens exact fields, title, description, policy and full notice; back restores personal', async () => {
   const env = gateEnvironment([reply(401, { shared_login_enabled: true })]); await env.start();
   assert.ok(env.gate.innerHTML.includes('還沒有帳號？申請帳號')); await env.click('.sf-auth-signup');
-  for (const text of ['內部系統登入', description, notice, '至少 8 個字元，可使用中文；請勿使用常見密碼', '姓名', '院內 email', '確認密碼']) assert.ok(env.gate.innerHTML.includes(text));
+  for (const text of ['內部系統登入', description, notice, '至少 8 個字元，僅限英文、數字與符號；請勿使用常見密碼', '姓名', '院內 email', '確認密碼']) assert.ok(env.gate.innerHTML.includes(text));
   for (const selector of ['#sf-auth-name', '#sf-auth-email', '#sf-auth-password', '#sf-auth-confirm-password']) assert.ok(env.gate.querySelector(selector));
   assert.equal(env.gate.querySelector('.sf-auth-switch'), null); assert.equal(env.gate.querySelector('.sf-auth-signup'), null);
   await env.click('.sf-auth-back'); assert.equal(env.gate.querySelector('#sf-auth-name'), null); assert.ok(env.gate.querySelector('.sf-auth-signup'));
