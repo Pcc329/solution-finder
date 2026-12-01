@@ -1,0 +1,126 @@
+
+> test
+> node --test sf-mcp-v1-2.test.mjs sf-mcp-v1-3-capital-sql.test.mjs sf-mcp-v1-4-quota.test.mjs sf-mcp-v1-4-quota-sql.test.mjs
+
+[sf-mcp] search_companies 失敗： 資本額涵蓋率查詢未回傳計數
+(node:12384) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ standalone Edge Function imports only npm/jsr packages, with no local or dynamic imports (4.1809ms)
+✔ browser and inline MCP definitions independently load identical placeholder lists and behavior (3.5414ms)
+✔ eight real SDK registrations advertise Chinese title and object output schemas (42.161ms)
+✔ real SDK HTTP tools/list and tools/call preserve structured/text responses (860.9731ms)
+✔ describe_data: success validates against actual outputSchema; touch exactly once before queries (54.5089ms)
+✔ search_solutions: success validates against actual outputSchema; touch exactly once before queries (62.3765ms)
+✔ search_companies: success validates against actual outputSchema; touch exactly once before queries (9.8086ms)
+✔ get_solution: success validates against actual outputSchema; touch exactly once before queries (26.7025ms)
+✔ get_solutions: success validates against actual outputSchema; touch exactly once before queries (105.9179ms)
+✔ data_status: success validates against actual outputSchema; touch exactly once before queries (84.8008ms)
+✔ whoami: success validates against actual outputSchema; touch exactly once before queries (15.2138ms)
+✔ count_solutions: success validates against actual outputSchema; touch exactly once before queries (23.3461ms)
+✔ search_solutions: one search RPC with city=undefined, global totals and page-only enrichment (13.4889ms)
+✔ search_solutions: one search RPC with city=["台北市"], global totals and page-only enrichment (59.655ms)
+✔ search_companies: one RPC, totals beyond former cap, sentinel excluded, per-company counts not five previews (11.4083ms)
+✔ company count-only sentinel preserves totals, including empty out-of-range page (12.8801ms)
+✔ normal_only wins, forwarded unchanged; notes retain city, conflict, partial failure and suspect instruction in <=3 entries (33.3267ms)
+✔ include_delisted scope does not mislabel confirmed delisted as normal in summary (52.1982ms)
+✔ no next page at final row; omit empty summary context and unknown clause (50.431ms)
+✔ zero result is not error and suggests next step: {"keyword":"入住自動化"} (14.512ms)
+✔ zero result is not error and suggests next step: {"city":["臺北市"]} (13.6051ms)
+✔ zero result is not error and suggests next step: {"category":["資安"],"program":["來源"],"max_price":0,"is_ai":false,"is_gov":true,"is_startup":false} (63.9736ms)
+✔ zero result is not error and suggests next step: {"normal_only":true} (51.4535ms)
+✔ zero companies keeps city unknown count and suggests unknown records (54.7236ms)
+✔ solution empty RPC page reports counting limitation without extra RPC (12.0552ms)
+✔ handler error is sanitized Chinese JSON; actual SDK skips output validation for isError (37.2089ms)
+✔ handler failure logs the actual error only to console, not to the user response (15.2587ms)
+✔ non-Error handler failure is logged using String(err), while response remains sanitized (10.1587ms)
+✔ touch fail-open / observe-only: {"touch":{"error":{"message":"private"},"data":null}} (25.022ms)
+✔ touch fail-open / observe-only: {"throwTouch":true} (50.0942ms)
+✔ touch fail-open / observe-only: {"touch":{"data":[{"over_limit":true,"limit_per_minute":30}],"error":null}} (28.9971ms)
+✔ injected enforce=true blocks before handler, with deterministic retry seconds (48.1485ms)
+✔ describe topics index/default, all and every section preserve v1.1 except specified edits (1962.501ms)
+✔ three handlers without capital retain query/body logic (285.4029ms)
+✔ migration hash pinned, skill exact appendix hash, old scanning removed, no business writes/private RPC (2.9337ms)
+✔ all four name outputs and actual schemas: null (36.8919ms)
+✔ all four name outputs and actual schemas: undefined (35.6482ms)
+✔ all four name outputs and actual schemas: "" (97.6049ms)
+✔ all four name outputs and actual schemas: "  " (48.6648ms)
+✔ all four name outputs and actual schemas: "缺" (147.8988ms)
+✔ all four name outputs and actual schemas: " 缺 " (82.6248ms)
+✔ all four name outputs and actual schemas: "缺漏" (31.4596ms)
+✔ all four name outputs and actual schemas: "待補" (37.1123ms)
+✔ all four name outputs and actual schemas: "無" (41.8771ms)
+✔ all four name outputs and actual schemas: "-" (56.9851ms)
+✔ all four name outputs and actual schemas: "—" (100.7665ms)
+✔ all four name outputs and actual schemas: "N/A" (29.1786ms)
+✔ all four name outputs and actual schemas: "NA" (24.7014ms)
+✔ all four name outputs and actual schemas: "null" (60.9021ms)
+✔ all four name outputs and actual schemas: "?" (62.5995ms)
+✔ all four name outputs and actual schemas: "？" (142.7161ms)
+✔ all four name outputs and actual schemas: "律果簽" (20.9112ms)
+✔ all four name outputs and actual schemas: "HackMD" (53.6528ms)
+✔ all four name outputs and actual schemas: "AI" (37.8309ms)
+✔ all four name outputs and actual schemas: " AI " (43.9355ms)
+✔ describe_data: 42501 denies access before any query or handler and logs server-side (5.5356ms)
+✔ search_solutions: 42501 denies access before any query or handler and logs server-side (66.8932ms)
+✔ search_companies: 42501 denies access before any query or handler and logs server-side (21.0513ms)
+✔ get_solution: 42501 denies access before any query or handler and logs server-side (27.6012ms)
+✔ get_solutions: 42501 denies access before any query or handler and logs server-side (8.4447ms)
+✔ data_status: 42501 denies access before any query or handler and logs server-side (5.9184ms)
+✔ whoami: 42501 denies access before any query or handler and logs server-side (4.7565ms)
+✔ count_solutions: 42501 denies access before any query or handler and logs server-side (10.528ms)
+✔ summary city text uses official 臺 while RPC parameters and keyword stay unchanged (25.966ms)
+✔ describe_data index uses the first complete sentence, not a list heading fragment (6.6763ms)
+✔ name display preserves RPC page order, scores, totals and request parameters (10.191ms)
+✔ capital schema is limited to search_companies and validates bounds (8.1461ms)
+✔ capital bounds and sorting reach the DB with city, normal_only and pagination (8.3998ms)
+✔ capital remains null through search and both detail tools (31.1091ms)
+✔ capital remains 0 through search and both detail tools (46.1822ms)
+✔ capital remains 100000000 through search and both detail tools (48.0837ms)
+✔ capital unknown count survives empty pages and counts remain server totals (9.0872ms)
+✔ coverage refreshes for every call, includes zero as known and handles empty denominator (22.8078ms)
+✔ missing coverage fails without publishing capital with fabricated disclosure (14.7192ms)
+✔ unaffected search and missing detail results do not fetch or expose capital (39.1663ms)
+✔ describe_data capital topic and index disclose definition and denominator (9.9155ms)
+▶ capital migration executes in PostgreSQL with legacy parity, DB filtering, sorting and live coverage
+  ✔ six legacy queries preserve every old column, row and order (126.0961ms)
+  ✔ bounds filter before counts and pagination; full-table scope differs (94.4934ms)
+  ✔ sorting is global, stable across pages, NULL last; previews remain capped at five (13.3145ms)
+  ✔ sentinel preserves totals and unknowns for empty and out-of-range pages (7.0214ms)
+  ✔ coverage counts all companies, counts zero, refreshes after isolated test update (4.9651ms)
+  ✔ anonymous denied, authenticated read-only invoker allowed, overload removed (13.6435ms)
+  ✔ all handoff verification queries are SELECT statements and execute before deployment (48.7063ms)
+✔ capital migration executes in PostgreSQL with legacy parity, DB filtering, sorting and live coverage (7757.3826ms)
+(node:26392) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ quota migration checks grants and defaults, isolates accounts and aggregates by Taipei day and tool (6394.3986ms)
+ℹ 自檢通過：白名單 2 筆，既有帳號預設 human／300，用量表 RLS 與函式權限正確
+ℹ 資料筆數前後一致（solutions: 2，sf_mcp_users: 2）
+▶ negative migrations fail self-check and roll back all schema changes
+  ✔ RLS (77.4659ms)
+  ✔ SECURITY DEFINER (49.053ms)
+  ✔ default table privileges (23.4057ms)
+✔ negative migrations fail self-check and roll back all schema changes (2810.5608ms)
+ℹ 自檢失敗：sf_mcp_daily_usage 未啟用 RLS
+ℹ 自檢失敗：sf_mcp_quota_check() 必須使用 SECURITY DEFINER
+ℹ 自檢失敗：anon 有 sf_mcp_daily_usage 的直接存取權
+✔ MCP calls with real local SQL stop at 300 rows and at an account-specific limit of 20 (3048.7039ms)
+ℹ 第 7 次查詢（第 301 筆）被擋。 今日查詢明細已達上限（300 筆），每日 00:00 重置。如有盤點需求，請洽資料維護者。
+ℹ 第 3 次查詢（第 21 筆）被擋。 今日查詢明細已達上限（20 筆），每日 00:00 重置。如有盤點需求，請洽資料維護者。
+(node:15036) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ over-limit check blocks all four detail handlers and skips consumption (376.837ms)
+✔ quota check 42501 blocks; other errors log and let the handler run (53.3899ms)
+✔ all eight successful handlers record exactly one call and their actual row usage (184.0843ms)
+✔ handler failures skip consumption and consume failures keep the successful result (61.5619ms)
+✔ offset caps and company page size validate, forward the limit and stop pagination at the boundary (135.3366ms)
+✔ price ranges cover every boundary, lists omit exact values and details retain them (48.2508ms)
+✔ whoami includes usage on success and omits it when quota lookup fails (14.1122ms)
+✔ per-minute enforcement is on by default and runs before the daily check (30.3392ms)
+ℹ tests 98
+ℹ suites 0
+ℹ pass 98
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15590.6519

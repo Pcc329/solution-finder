@@ -7,6 +7,7 @@ const COMMON_PASSWORDS = new Set([
 
 export function passwordPolicyError(current, next, email) {
   if (typeof next !== 'string' || [...next].length < 8) return '新密碼至少需要 8 個字元';
+  if (!/^[\x21-\x7E]+$/.test(next)) return '密碼僅限英文、數字與符號（不可使用中文、全形字元或空白）';
   if (Buffer.byteLength(next, 'utf8') > 72) return '新密碼的 UTF-8 長度不得超過 72 bytes';
   if (next === current) return '新密碼不得與目前密碼相同';
   const account = String(email).split('@')[0].toLowerCase();

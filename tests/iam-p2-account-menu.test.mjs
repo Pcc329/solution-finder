@@ -222,7 +222,7 @@ test('voluntary change closes menu and opens three-password dialog with notice a
   assert.equal(env.gate.querySelector('#sf-auth-title').textContent, '變更密碼');
   const inputs = env.gate.querySelectorAll('input'); assert.equal(inputs.length, 3);
   assert.ok(inputs.every(input => input.getAttribute('type') === 'password'));
-  assert.ok(env.gate.innerHTML.includes('至少 8 個字元，可使用中文；請勿使用常見密碼'));
+  assert.ok(env.gate.innerHTML.includes('至少 8 個字元，僅限英文、數字與符號；請勿使用常見密碼'));
   assert.equal(env.gate.innerHTML.includes('首次登入請先'), false);
   assert.ok(env.gate.innerHTML.includes(notice));
   assert.equal(env.gate.querySelector('.sf-auth-cancel').getAttribute('href'), '#');
@@ -276,7 +276,7 @@ test('forced change retains original title, explanation, notice, no cancel, relo
   const env = environment([reply(200, { ...user, must_change_password: true }), reply(200, { ok: true })]);
   await env.start();
   assert.equal(env.gate.querySelector('#sf-auth-title').textContent, '內部系統登入');
-  assert.ok(env.gate.innerHTML.includes('首次登入請先變更密碼。至少 8 個字元，可使用中文；請勿使用常見密碼'));
+  assert.ok(env.gate.innerHTML.includes('首次登入請先變更密碼。至少 8 個字元，僅限英文、數字與符號；請勿使用常見密碼'));
   assert.ok(env.gate.innerHTML.includes(notice)); assert.equal(env.gate.querySelector('.sf-auth-cancel'), null);
   assert.equal(env.menu, null); fillChange(env); await submit(env); assert.equal(env.reloaded, 1);
 });
