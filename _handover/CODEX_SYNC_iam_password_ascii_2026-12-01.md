@@ -4,8 +4,8 @@
 
 - Repo：`Pcc329/solution-finder`。
 - 基準：`main` / `a4241a4`，PR #319 squash merge 後。
-- 分支：`fix/iam-password-ascii-2026-12-01`。
-- PR：建立後補入連結；本任務不合併。
+- 分支：`fix/iam-password-ascii-2026-12-01`；實作 commit：`f146d6176b02e794e1bd44d0190142db60456de4`，後續僅補記本文件的 PR 資訊。
+- PR：[PR #324](https://github.com/Pcc329/solution-finder/pull/324)，base `main`；保持 open、未合併。
 - 依據：`codex_spec_iam_password_ascii_2026-12-01.md`。
 
 ## 修改內容與檔案
